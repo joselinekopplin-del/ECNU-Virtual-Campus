@@ -1,0 +1,285 @@
+{
+  "format": "glTF 2.0",
+  "units": "m",
+  "longitude": 121.44953,
+  "latitude": 31.03291,
+  "projection": "WGS84 / local azimuthal equidistant",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "origin": "Campus projected origin. Root node translated to the landmark pivot. Vertices are local to its pivot.",
+  "scope": "Static geometry, PBR vertex colours and embedded PNG lettering. Time-dependent shaders are browser only.",
+  "osm": "© OpenStreetMap contributors, ODbL 1.0. https://www.openstreetmap.org/copyright",
+  "references": "../../docs/LANDMARKS.md",
+  "records": {
+    "library": {
+      "file": "library.glb",
+      "name": "图书馆",
+      "position": [
+        -178.76,
+        0,
+        226.26
+      ],
+      "bounds": [
+        [
+          -205.9633,
+          -0.18,
+          113.736
+        ],
+        [
+          -80.5771,
+          52,
+          244.0684
+        ]
+      ],
+      "triangles": 32935,
+      "meshes": 4,
+      "bytes": 2615232,
+      "materials": [
+        "library-stone",
+        "library-metal",
+        "library-glass",
+        "library-lettering"
+      ],
+      "signs": [
+        "图",
+        "书",
+        "馆",
+        "图书馆"
+      ],
+      "embeddedPng": [
+        2048,
+        640
+      ]
+    },
+    "physics": {
+      "file": "physics.glb",
+      "name": "物理楼",
+      "position": [
+        -209.34,
+        0,
+        479.35
+      ],
+      "bounds": [
+        [
+          -276.3158,
+          -0.15,
+          427.2024
+        ],
+        [
+          -155.2825,
+          18.608,
+          534.3268
+        ]
+      ],
+      "triangles": 15052,
+      "meshes": 4,
+      "bytes": 1200200,
+      "materials": [
+        "physics-stone",
+        "physics-metal",
+        "physics-glass",
+        "physics-lettering"
+      ],
+      "signs": [
+        "物理楼"
+      ],
+      "embeddedPng": [
+        2048,
+        160
+      ]
+    },
+    "optics": {
+      "file": "optics.glb",
+      "name": "光学大楼",
+      "position": [
+        -351.58,
+        0,
+        -209.41
+      ],
+      "bounds": [
+        [
+          -417.3046,
+          -0.109,
+          -244.192
+        ],
+        [
+          -294.0387,
+          24.699,
+          -180.1961
+        ]
+      ],
+      "triangles": 24888,
+      "meshes": 4,
+      "bytes": 1986284,
+      "materials": [
+        "optics-stone",
+        "optics-metal",
+        "optics-glass",
+        "optics-lettering"
+      ],
+      "signs": [
+        "光学大楼",
+        "OPTICS BUILDING"
+      ],
+      "embeddedPng": [
+        2048,
+        320
+      ]
+    },
+    "southgate": {
+      "file": "southgate.glb",
+      "name": "东川路南门",
+      "position": [
+        19,
+        0,
+        659
+      ],
+      "bounds": [
+        [
+          -28.1881,
+          -0.17,
+          641.9233
+        ],
+        [
+          77.27,
+          8.355,
+          694.2485
+        ]
+      ],
+      "triangles": 12014,
+      "meshes": 5,
+      "bytes": 1068404,
+      "materials": [
+        "southgate-stone",
+        "southgate-metal",
+        "southgate-glass",
+        "southgate-lettering"
+      ],
+      "signs": [
+        "华东师范大学",
+        "东川路500号",
+        "500"
+      ],
+      "embeddedPng": [
+        2048,
+        480
+      ]
+    },
+    "westgate": {
+      "file": "westgate.glb",
+      "name": "光华门",
+      "position": [
+        -456,
+        0,
+        334
+      ],
+      "bounds": [
+        [
+          -468.9161,
+          -0.095,
+          301.3509
+        ],
+        [
+          -390.0827,
+          11.3453,
+          360.4377
+        ]
+      ],
+      "triangles": 36752,
+      "meshes": 5,
+      "bytes": 2825724,
+      "materials": [
+        "westgate-stone",
+        "westgate-metal",
+        "westgate-glass",
+        "westgate-lettering"
+      ],
+      "signs": [
+        "华东师范大学",
+        "格致诚正",
+        "知行合一"
+      ],
+      "embeddedPng": [
+        2048,
+        480
+      ]
+    },
+    "union": {
+      "file": "union.glb",
+      "name": "大学生活动中心",
+      "position": [
+        29.95,
+        0,
+        -256.3
+      ],
+      "bounds": [
+        [
+          -56.757,
+          -0.4062,
+          -310.2143
+        ],
+        [
+          90.1006,
+          14.2269,
+          -206.8284
+        ]
+      ],
+      "triangles": 20948,
+      "meshes": 4,
+      "bytes": 1624420,
+      "materials": [
+        "union-stone",
+        "union-metal",
+        "union-glass",
+        "union-lettering"
+      ],
+      "signs": [
+        "大学生活动中心"
+      ],
+      "embeddedPng": [
+        2048,
+        160
+      ]
+    },
+    "xiayu": {
+      "file": "xiayu.glb",
+      "name": "夏雨厅",
+      "position": [
+        124.8,
+        0,
+        -162.69
+      ],
+      "bounds": [
+        [
+          80.8551,
+          -0.115,
+          -187.7486
+        ],
+        [
+          168.6918,
+          15.434,
+          -134.427
+        ]
+      ],
+      "triangles": 16909,
+      "meshes": 5,
+      "bytes": 1312164,
+      "materials": [
+        "xiayu-stone",
+        "xiayu-metal",
+        "xiayu-glass",
+        "xiayu-lettering"
+      ],
+      "signs": [
+        "夏雨厅"
+      ],
+      "embeddedPng": [
+        2048,
+        160
+      ]
+    }
+  }
+}
