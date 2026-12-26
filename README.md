@@ -1,6 +1,6 @@
 # ECNU Virtual Campus
 
-**[在线进入三维校园 ↗](https://joselinekopplin-del.github.io/ECNU-Virtual-Campus/)**　·　[下载 Windows 便携版](https://github.com/joselinekopplin-del/ECNU-Virtual-Campus/releases/download/v1.0.0/ECNU-Virtual-Campus-Portable.zip)　·　[下载全校 GLB](https://github.com/joselinekopplin-del/ECNU-Virtual-Campus/releases/download/v1.0.0/ECNU-Minhang.glb)　·　[浏览实机截图](screenshots/)
+**[在线进入三维校园 ↗](https://joselinekopplin-del.github.io/ECNU-Virtual-Campus/)**　·　[下载 Windows 便携版](https://github.com/joselinekopplin-del/ECNU-Virtual-Campus/releases/download/v1.0.0/ECNU-Virtual-Campus-Portable.zip)　·　[下载全校 GLB 压缩包](https://github.com/joselinekopplin-del/ECNU-Virtual-Campus/releases/download/v1.0.0/ECNU-Minhang.glb.zip)　·　[浏览实机截图](screenshots/)
 
 华东师范大学闵行校区的独立三维重建项目。可以从空中俯瞰校园，也可以沿樱花步道散步、穿过光华门，或搜索院系和楼名规划路线。
 
@@ -43,7 +43,7 @@
 |---|---|
 | [dist/](dist/) | 可部署静态站。所有引擎、模型分区、Web Worker、转码器、纹理、照片和数据均使用相对路径 |
 | [src/](src/) · [index.html](index.html) | 引擎、鼠标键盘与触屏控制、路网、建筑组件、界面和小地图 |
-| [全校 GLB](https://github.com/joselinekopplin-del/ECNU-Virtual-Campus/releases/download/v1.0.0/ECNU-Minhang.glb) | 约 153 MiB，在 GitHub Releases 单独提供。可在 Blender 中整体打开的静态春季校园，使用真实世界尺度。保留分组、颜色与可复用植被。浏览器无需下载此文件 |
+| [全校 GLB](https://github.com/joselinekopplin-del/ECNU-Virtual-Campus/releases/download/v1.0.0/ECNU-Minhang.glb.zip) | ZIP 约 28.5 MiB，解压后约 153 MiB，在 GitHub Releases 单独提供。可在 Blender 中整体打开的静态春季校园，使用真实世界尺度。保留分组、颜色与可复用植被。浏览器无需下载此文件 |
 | [models/landmarks/](models/landmarks/) | 七份可独立维护的重点模型，均可与整体工程对齐。场景已经包含它们，导入替换时应先隐藏对应旧组 |
 | [public/models/](public/models/) · [public/textures/](public/textures/) | 按需加载的 Meshopt GLB、场地模型、KTX2 通道、树冠和地表纹理 |
 | [BUILDING_DATABASE.json](BUILDING_DATABASE.json) · [data/geodata/](data/geodata/) | 楼名与资料依据、WGS84 GeoJSON、道路和通行图。运行时读取 [campus.json](public/data/campus.json) 与 [navigation.json](public/data/navigation.json) |
