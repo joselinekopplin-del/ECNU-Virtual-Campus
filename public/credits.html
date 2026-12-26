@@ -1,0 +1,13 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>来源与许可 · ECNU Virtual Campus</title>
+<style>body{margin:60px auto;max-width:760px;line-height:1.9;color:#312d2f;font:16px/1.8 "Segoe UI","Microsoft YaHei",sans-serif;padding:0 24px}h1{letter-spacing:-1px}h2{margin-top:40px}a{color:#a0223c}img{width:116px;height:68px;object-fit:cover;border-radius:8px}section{display:flex;gap:18px;font-size:14px;margin:18px 0;align-items:center}small{color:#716769}</style>
+<a href="./">← 返回数字校园</a><h1>来源与许可</h1><p>ECNU Virtual Campus 是闵行校区的独立三维重建。地名与位置参考<a href="https://geo.ecnu.edu.cn/2c/a4/c43032a601252/page.htm">华东师范大学地理科学学院导览图</a>和各学院公开说明。官方照片和示意图仅用于核对。未获直接使用许可的照片只提供原页链接。</p>
+<h2>地理数据</h2><p>© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap 贡献者</a>。校界、建筑、水体及路网经投影、简化、补充和校正，衍生地理数据库按 <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a> 开放。<a href="./data/campus.json" download>下载场景地理数据</a> · <a href="./data/navigation.json" download>下载步行路网</a>。单位为米，原点在东经 121.44953 度、北纬 31.03291 度，平面双坐标依次为向东、向南的距离。</p>
+<p>Contains modified Copernicus Sentinel data 2025. <a href="https://dataspace.copernicus.eu/terms-and-conditions">Copernicus</a> Sentinel-2 L2A 影像经植被指数计算用于林区疏密估计。树木、灯杆和街具位置为模型示意。</p>
+<h2>纹理与工具</h2><p>树叶、路面、草地、混凝土和砖墙采用 <a href="https://polyhaven.com/license">Poly Haven</a> 的 CC0 纹理衍生。三维引擎为 Three.js，图标为 Lucide，压缩使用 meshoptimizer 与 Basis Universal。<a href="./third-party.txt">第三方软件许可</a>。</p>
+<h2>实景照片</h2><p>点击标题查看图片原页。拍摄年份、视角和名称可能与现状有差异，照片的开放许可仅适用于对应图片。</p>
+<div id="images"></div><script>
+fetch('./photos/index.json').then(r=>r.json()).then(rows=>{for(let p of rows){
+const s=document.createElement('section'),a=document.createElement('a'),img=document.createElement('img'),b=document.createElement('div'),lic=document.createElement('a')
+a.textContent=p.title;a.href=p.url;img.src='./'+p.src;img.alt=p.title;lic.textContent=p.license;lic.href=p.licenseUrl
+b.append(a,document.createElement('br'),p.author+' · ',lic,document.createElement('br'),p.changes);s.append(img,b);document.getElementById('images').append(s)}})
+</script></html>
