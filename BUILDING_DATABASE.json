@@ -1,0 +1,3679 @@
+[
+  {
+    "id": "w287716139",
+    "name": "春华阁",
+    "aliases": [
+      "秋林阁",
+      "研究生食堂",
+      "春华",
+      "春华阁食堂",
+      "研究生公寓食堂",
+      "研公食堂",
+      "春华餐厅",
+      "教育超市"
+    ],
+    "category": "餐饮",
+    "profile": "food",
+    "center": [
+      388.49,
+      -420.44
+    ],
+    "height": 13.4,
+    "levels": 3,
+    "angle": 0.924827,
+    "description": "虹梅南路东侧研究生公寓区的餐饮和生活配套楼，三楼设有招待餐厅。旧导览资料也使用秋林阁这一称呼。",
+    "source": "https://houqin.ecnu.edu.cn/28820/list.htm",
+    "osm": "w287716139",
+    "locationNote": "研究生公寓门内北侧，1 号楼西面。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4535993,
+      31.0367021
+    ],
+    "footprintAreaM2": 2829.1,
+    "osmUrl": "https://www.openstreetmap.org/way/287716139",
+    "areaReferenceM2": null,
+    "access": [
+      420.0,
+      -417.0
+    ],
+    "node": 2887
+  },
+  {
+    "id": "w287716140",
+    "name": "研究生公寓1、2号",
+    "aliases": [
+      "研究生公寓1号",
+      "研究生1号楼",
+      "研1",
+      "研究生公寓2号",
+      "研究生2号楼",
+      "研2",
+      "研究生宿舍",
+      "研公",
+      "研究生公寓北片区",
+      "研究生公寓1号楼",
+      "研公1",
+      "研公1号楼",
+      "研究生宿舍1号楼",
+      "研1号楼",
+      "研究生公寓2号楼",
+      "研公2",
+      "研公2号楼",
+      "研究生宿舍2号楼",
+      "研2号楼"
+    ],
+    "category": "住宿",
+    "profile": "grad",
+    "center": [
+      460.4,
+      -451.96
+    ],
+    "height": 20.1,
+    "levels": 6,
+    "angle": -0.140328,
+    "description": "虹梅南路东侧的研究生公寓。春华阁以东，7 号楼北侧。两栋公寓共用一处地图轮廓。",
+    "source": "https://houqin.ecnu.edu.cn/78/85/c29173a424069/page.htm",
+    "osm": "w287716140",
+    "locationNote": "春华阁以东，7 号楼北侧。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4543526,
+      31.0369864
+    ],
+    "footprintAreaM2": 1360.8,
+    "osmUrl": "https://www.openstreetmap.org/way/287716140",
+    "areaReferenceM2": null,
+    "access": [
+      462.92,
+      -471.58
+    ],
+    "node": 2955
+  },
+  {
+    "id": "w287716141",
+    "name": "研究生公寓3、4号",
+    "aliases": [
+      "研究生公寓3号",
+      "研究生3号楼",
+      "研3",
+      "研究生公寓4号",
+      "研究生4号楼",
+      "研4",
+      "研究生宿舍",
+      "研公",
+      "研究生公寓北片区",
+      "研究生公寓3号楼",
+      "研公3",
+      "研公3号楼",
+      "研究生宿舍3号楼",
+      "研3号楼",
+      "研究生公寓4号楼",
+      "研公4",
+      "研公4号楼",
+      "研究生宿舍4号楼",
+      "研4号楼"
+    ],
+    "category": "住宿",
+    "profile": "grad",
+    "center": [
+      563.64,
+      -466.1
+    ],
+    "height": 20.1,
+    "levels": 6,
+    "angle": -0.124591,
+    "description": "虹梅南路东侧的研究生公寓。北排中段，8 号楼北侧。两栋公寓共用一处地图轮廓。",
+    "source": "https://houqin.ecnu.edu.cn/78/85/c29173a424069/page.htm",
+    "osm": "w287716141",
+    "locationNote": "北排中段，8 号楼北侧。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.455434,
+      31.0371139
+    ],
+    "footprintAreaM2": 1387.4,
+    "osmUrl": "https://www.openstreetmap.org/way/287716141",
+    "areaReferenceM2": null,
+    "access": [
+      560.57,
+      -482.71
+    ],
+    "node": 3086
+  },
+  {
+    "id": "w287716142",
+    "name": "研究生公寓5、6号",
+    "aliases": [
+      "研究生公寓5号",
+      "研究生5号楼",
+      "研5",
+      "研究生公寓6号",
+      "研究生6号楼",
+      "研6",
+      "研究生宿舍",
+      "研公",
+      "研究生公寓南片区",
+      "研究生公寓5号楼",
+      "研公5",
+      "研公5号楼",
+      "研究生宿舍5号楼",
+      "研5号楼",
+      "研究生公寓6号楼",
+      "研公6",
+      "研公6号楼",
+      "研究生宿舍6号楼",
+      "研6号楼"
+    ],
+    "category": "住宿",
+    "profile": "grad",
+    "center": [
+      665.75,
+      -480.9
+    ],
+    "height": 20.1,
+    "levels": 6,
+    "angle": -0.131062,
+    "description": "虹梅南路东侧的研究生公寓。北排东端，9 号楼北侧。两栋公寓共用一处地图轮廓。",
+    "source": "https://houqin.ecnu.edu.cn/78/85/c29173a424069/page.htm",
+    "osm": "w287716142",
+    "locationNote": "北排东端，9 号楼北侧。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4565036,
+      31.0372473
+    ],
+    "footprintAreaM2": 1680.3,
+    "osmUrl": "https://www.openstreetmap.org/way/287716142",
+    "areaReferenceM2": null,
+    "access": [
+      666.29,
+      -495.43
+    ],
+    "node": 3231
+  },
+  {
+    "id": "w287716143",
+    "name": "研究生公寓7号",
+    "aliases": [
+      "研究生7号楼",
+      "研7",
+      "研究生宿舍",
+      "研公",
+      "研究生公寓北片区",
+      "研公7",
+      "研公7号楼",
+      "研究生宿舍7号楼",
+      "研7号楼"
+    ],
+    "category": "住宿",
+    "profile": "grad",
+    "center": [
+      486.75,
+      -397.06
+    ],
+    "height": 20.1,
+    "levels": 6,
+    "angle": -0.146444,
+    "description": "虹梅南路东侧的研究生公寓。1、2 号楼以南，春华阁以东。",
+    "source": "https://houqin.ecnu.edu.cn/78/85/c29173a424069/page.htm",
+    "osm": "w287716143",
+    "locationNote": "1、2 号楼以南，春华阁以东。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4546286,
+      31.0364912
+    ],
+    "footprintAreaM2": 2550.2,
+    "osmUrl": "https://www.openstreetmap.org/way/287716143",
+    "areaReferenceM2": null,
+    "access": [
+      496.0,
+      -372.0
+    ],
+    "node": 2997
+  },
+  {
+    "id": "w287716144",
+    "name": "研究生公寓8号",
+    "aliases": [
+      "研究生8号楼",
+      "研8",
+      "研究生宿舍",
+      "研公",
+      "研究生公寓北片区",
+      "研公8",
+      "研公8号楼",
+      "研究生宿舍8号楼",
+      "研8号楼"
+    ],
+    "category": "住宿",
+    "profile": "grad",
+    "center": [
+      590.78,
+      -415.1
+    ],
+    "height": 20.1,
+    "levels": 6,
+    "angle": -0.14514,
+    "description": "虹梅南路东侧的研究生公寓。7 号楼与 9 号楼之间，3、4 号楼南侧。",
+    "source": "https://houqin.ecnu.edu.cn/78/85/c29173a424069/page.htm",
+    "osm": "w287716144",
+    "locationNote": "7 号楼与 9 号楼之间，3、4 号楼南侧。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4557183,
+      31.0366539
+    ],
+    "footprintAreaM2": 2330.0,
+    "osmUrl": "https://www.openstreetmap.org/way/287716144",
+    "areaReferenceM2": null,
+    "access": [
+      594.46,
+      -385.95
+    ],
+    "node": 3132
+  },
+  {
+    "id": "w287716145",
+    "name": "研究生公寓9号",
+    "aliases": [
+      "研究生9号楼",
+      "研9",
+      "研究生宿舍",
+      "研公",
+      "研究生公寓南片区",
+      "研公9",
+      "研公9号楼",
+      "研究生宿舍9号楼",
+      "研9号楼"
+    ],
+    "category": "住宿",
+    "profile": "grad",
+    "center": [
+      694.29,
+      -428.33
+    ],
+    "height": 20.1,
+    "levels": 6,
+    "angle": -0.126035,
+    "description": "虹梅南路东侧的研究生公寓。8 号楼以东，5、6 号楼以南。",
+    "source": "https://houqin.ecnu.edu.cn/78/85/c29173a424069/page.htm",
+    "osm": "w287716145",
+    "locationNote": "8 号楼以东，5、6 号楼以南。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4568025,
+      31.0367731
+    ],
+    "footprintAreaM2": 2770.2,
+    "osmUrl": "https://www.openstreetmap.org/way/287716145",
+    "areaReferenceM2": null,
+    "access": [
+      700.0,
+      -400.0
+    ],
+    "node": 3259
+  },
+  {
+    "id": "w287716146",
+    "name": "研究生公寓14号",
+    "aliases": [
+      "研究生14号楼",
+      "研14",
+      "研究生宿舍",
+      "研公",
+      "研究生公寓南片区",
+      "研公14",
+      "研公14号楼",
+      "研究生宿舍14号楼",
+      "研14号楼",
+      "留学生宿舍14号楼"
+    ],
+    "category": "住宿",
+    "profile": "grad",
+    "center": [
+      462.91,
+      -327.38
+    ],
+    "height": 20.1,
+    "levels": 6,
+    "angle": 0.103248,
+    "description": "虹梅南路东侧的研究生公寓。公寓门内东南侧，15 号楼西面。",
+    "source": "https://houqin.ecnu.edu.cn/78/85/c29173a424069/page.htm",
+    "osm": "w287716146",
+    "locationNote": "公寓门内东南侧，15 号楼西面。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4543788,
+      31.0358627
+    ],
+    "footprintAreaM2": 1046.8,
+    "osmUrl": "https://www.openstreetmap.org/way/287716146",
+    "areaReferenceM2": null,
+    "access": [
+      461.0,
+      -343.5
+    ],
+    "node": 2953
+  },
+  {
+    "id": "w287716147",
+    "name": "研究生公寓11号",
+    "aliases": [
+      "研究生11号楼",
+      "研11",
+      "研究生宿舍",
+      "研公",
+      "研究生公寓南片区",
+      "研公11",
+      "研公11号楼",
+      "研究生宿舍11号楼",
+      "研11号楼"
+    ],
+    "category": "住宿",
+    "profile": "grad",
+    "center": [
+      538.05,
+      -346.42
+    ],
+    "height": 20.1,
+    "levels": 6,
+    "angle": 0.036665,
+    "description": "虹梅南路东侧的研究生公寓。7 号楼南面，15 号楼北侧。",
+    "source": "https://houqin.ecnu.edu.cn/78/85/c29173a424069/page.htm",
+    "osm": "w287716147",
+    "locationNote": "7 号楼南面，15 号楼北侧。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4551659,
+      31.0360344
+    ],
+    "footprintAreaM2": 1057.8,
+    "osmUrl": "https://www.openstreetmap.org/way/287716147",
+    "areaReferenceM2": null,
+    "access": [
+      570.8,
+      -337.6
+    ],
+    "node": 3102
+  },
+  {
+    "id": "w287716148",
+    "name": "研究生公寓12号",
+    "aliases": [
+      "研究生12号楼",
+      "研12",
+      "研究生宿舍",
+      "研公",
+      "研究生公寓南片区",
+      "研公12",
+      "研公12号楼",
+      "研究生宿舍12号楼",
+      "研12号楼",
+      "留学生宿舍12号楼"
+    ],
+    "category": "住宿",
+    "profile": "grad",
+    "center": [
+      610.46,
+      -350.7
+    ],
+    "height": 20.1,
+    "levels": 6,
+    "angle": 0.066378,
+    "description": "虹梅南路东侧的研究生公寓。8 号楼南面，16 号楼北侧。",
+    "source": "https://houqin.ecnu.edu.cn/78/85/c29173a424069/page.htm",
+    "osm": "w287716148",
+    "locationNote": "8 号楼南面，16 号楼北侧。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4559244,
+      31.036073
+    ],
+    "footprintAreaM2": 1080.1,
+    "osmUrl": "https://www.openstreetmap.org/way/287716148",
+    "areaReferenceM2": null,
+    "access": [
+      644.9,
+      -353.41
+    ],
+    "node": 3209
+  },
+  {
+    "id": "w287716149",
+    "name": "研究生公寓13号",
+    "aliases": [
+      "研究生13号楼",
+      "研13",
+      "研究生宿舍",
+      "研公",
+      "研究生公寓南片区",
+      "研公13",
+      "研公13号楼",
+      "研究生宿舍13号楼",
+      "研13号楼"
+    ],
+    "category": "住宿",
+    "profile": "grad",
+    "center": [
+      686.72,
+      -363.73
+    ],
+    "height": 20.1,
+    "levels": 6,
+    "angle": 0.036018,
+    "description": "虹梅南路东侧的研究生公寓。9 号楼南面，17 号楼北侧。",
+    "source": "https://houqin.ecnu.edu.cn/78/85/c29173a424069/page.htm",
+    "osm": "w287716149",
+    "locationNote": "9 号楼南面，17 号楼北侧。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4567232,
+      31.0361905
+    ],
+    "footprintAreaM2": 798.3,
+    "osmUrl": "https://www.openstreetmap.org/way/287716149",
+    "areaReferenceM2": null,
+    "access": [
+      717.4,
+      -350.4
+    ],
+    "node": 3275
+  },
+  {
+    "id": "w287716150",
+    "name": "研究生公寓15号",
+    "aliases": [
+      "研究生15号楼",
+      "研15",
+      "研究生宿舍",
+      "研公",
+      "研究生公寓南片区",
+      "研公15",
+      "研公15号楼",
+      "研究生宿舍15号楼",
+      "研15号楼"
+    ],
+    "category": "住宿",
+    "profile": "grad",
+    "center": [
+      528.76,
+      -305.65
+    ],
+    "height": 20.1,
+    "levels": 6,
+    "angle": 0.027795,
+    "description": "虹梅南路东侧的研究生公寓。11 号楼南面，背靠河道。",
+    "source": "https://houqin.ecnu.edu.cn/78/85/c29173a424069/page.htm",
+    "osm": "w287716150",
+    "locationNote": "11 号楼南面，背靠河道。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4550686,
+      31.0356667
+    ],
+    "footprintAreaM2": 1188.0,
+    "osmUrl": "https://www.openstreetmap.org/way/287716150",
+    "areaReferenceM2": null,
+    "access": [
+      493.0,
+      -296.0
+    ],
+    "node": 2991
+  },
+  {
+    "id": "w287716151",
+    "name": "研究生公寓16号",
+    "aliases": [
+      "研究生16号楼",
+      "研16",
+      "研究生宿舍",
+      "研公",
+      "研究生公寓南片区",
+      "研公16",
+      "研公16号楼",
+      "研究生宿舍16号楼",
+      "研16号楼"
+    ],
+    "category": "住宿",
+    "profile": "grad",
+    "center": [
+      603.43,
+      -307.88
+    ],
+    "height": 20.1,
+    "levels": 6,
+    "angle": 0.0,
+    "description": "虹梅南路东侧的研究生公寓。12 号楼南面，15 号楼与 17 号楼之间。",
+    "source": "https://houqin.ecnu.edu.cn/78/85/c29173a424069/page.htm",
+    "osm": "w287716151",
+    "locationNote": "12 号楼南面，15 号楼与 17 号楼之间。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4558507,
+      31.0356868
+    ],
+    "footprintAreaM2": 1028.6,
+    "osmUrl": "https://www.openstreetmap.org/way/287716151",
+    "areaReferenceM2": null,
+    "access": [
+      567.6,
+      -311.8
+    ],
+    "node": 3096
+  },
+  {
+    "id": "w287716152",
+    "name": "研究生公寓17号",
+    "aliases": [
+      "研究生17号楼",
+      "研17",
+      "研究生宿舍",
+      "研公",
+      "研究生公寓南片区",
+      "研公17",
+      "研公17号楼",
+      "研究生宿舍17号楼",
+      "研17号楼"
+    ],
+    "category": "住宿",
+    "profile": "grad",
+    "center": [
+      678.71,
+      -318.77
+    ],
+    "height": 20.1,
+    "levels": 6,
+    "angle": 0.0,
+    "description": "虹梅南路东侧的研究生公寓。13 号楼以南，南排东端。",
+    "source": "https://houqin.ecnu.edu.cn/78/85/c29173a424069/page.htm",
+    "osm": "w287716152",
+    "locationNote": "13 号楼以南，南排东端。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4566392,
+      31.035785
+    ],
+    "footprintAreaM2": 958.2,
+    "osmUrl": "https://www.openstreetmap.org/way/287716152",
+    "areaReferenceM2": null,
+    "access": [
+      643.5,
+      -312.0
+    ],
+    "node": 3203
+  },
+  {
+    "id": "w287716153",
+    "name": "教师之家",
+    "aliases": [
+      "教师之家宾馆",
+      "宾馆",
+      "教师之家酒店",
+      "教师宾馆",
+      "教师公寓宾馆"
+    ],
+    "category": "服务",
+    "profile": "guest",
+    "center": [
+      496.75,
+      -217.56
+    ],
+    "height": 23,
+    "levels": 6,
+    "angle": 0.230021,
+    "description": "位于虹梅南路东侧独立住宿片区，靠近青年教师公寓，北面与研究生公寓隔河相望。",
+    "source": "https://math.ecnu.edu.cn/academia/lie2015/information.html",
+    "osm": "w287716153",
+    "locationNote": "虹梅南路旁，研究生公寓南侧河道以南。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4547332,
+      31.0348722
+    ],
+    "footprintAreaM2": 1895.6,
+    "osmUrl": "https://www.openstreetmap.org/way/287716153",
+    "areaReferenceM2": null,
+    "access": [
+      493.8,
+      -186.2
+    ],
+    "node": 2994
+  },
+  {
+    "id": "w287716154",
+    "name": "青年教师公寓13~15号",
+    "aliases": [
+      "青教公寓",
+      "教工公寓",
+      "青年教师公寓",
+      "青年教工公寓",
+      "青年教师公寓13号",
+      "青年教师公寓14号",
+      "青年教师公寓15号"
+    ],
+    "category": "住宿",
+    "profile": "faculty",
+    "center": [
+      566.23,
+      -240.88
+    ],
+    "height": 17,
+    "levels": 5,
+    "angle": -0.0,
+    "description": "青年教师公寓北排西侧。公寓组团位于教师之家宾馆东侧，与研究生宿舍之间隔着河道。",
+    "source": "https://geo.ecnu.edu.cn/2c/a4/c43032a601252/page.htm",
+    "osm": "w287716154",
+    "locationNote": "青年教师公寓北排西侧。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 3,
+    "coordinatesWGS84": [
+      121.455461,
+      31.0350825
+    ],
+    "footprintAreaM2": 426.2,
+    "osmUrl": "https://www.openstreetmap.org/way/287716154",
+    "areaReferenceM2": null,
+    "access": [
+      553.83,
+      -257.67
+    ],
+    "node": 3080
+  },
+  {
+    "id": "w287716155",
+    "name": "青年教师公寓10~12号",
+    "aliases": [
+      "青教公寓",
+      "教工公寓",
+      "青年教师公寓",
+      "青年教工公寓",
+      "青年教师公寓10号",
+      "青年教师公寓11号",
+      "青年教师公寓12号"
+    ],
+    "category": "住宿",
+    "profile": "faculty",
+    "center": [
+      625.99,
+      -243.61
+    ],
+    "height": 17,
+    "levels": 5,
+    "angle": -0.000104,
+    "description": "青年教师公寓北排中部。公寓组团位于教师之家宾馆东侧，与研究生宿舍之间隔着河道。",
+    "source": "https://geo.ecnu.edu.cn/2c/a4/c43032a601252/page.htm",
+    "osm": "w287716155",
+    "locationNote": "青年教师公寓北排中部。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 3,
+    "coordinatesWGS84": [
+      121.456087,
+      31.0351071
+    ],
+    "footprintAreaM2": 557.1,
+    "osmUrl": "https://www.openstreetmap.org/way/287716155",
+    "areaReferenceM2": null,
+    "access": [
+      619.56,
+      -263.22
+    ],
+    "node": 3155
+  },
+  {
+    "id": "w287716156",
+    "name": "青年教师公寓7~9号",
+    "aliases": [
+      "青教公寓",
+      "教工公寓",
+      "青年教师公寓",
+      "青年教工公寓",
+      "青年教师公寓7号",
+      "青年教师公寓8号",
+      "青年教师公寓9号"
+    ],
+    "category": "住宿",
+    "profile": "faculty",
+    "center": [
+      686.26,
+      -250.25
+    ],
+    "height": 17,
+    "levels": 5,
+    "angle": -0.157117,
+    "description": "青年教师公寓北排东侧。公寓组团位于教师之家宾馆东侧，与研究生宿舍之间隔着河道。",
+    "source": "https://geo.ecnu.edu.cn/2c/a4/c43032a601252/page.htm",
+    "osm": "w287716156",
+    "locationNote": "青年教师公寓北排东侧。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 3,
+    "coordinatesWGS84": [
+      121.4567183,
+      31.0351669
+    ],
+    "footprintAreaM2": 447.8,
+    "osmUrl": "https://www.openstreetmap.org/way/287716156",
+    "areaReferenceM2": null,
+    "access": [
+      698.38,
+      -265.38
+    ],
+    "node": 3258
+  },
+  {
+    "id": "w287716157",
+    "name": "青年教师公寓1~3号",
+    "aliases": [
+      "青教公寓",
+      "教工公寓",
+      "青年教师公寓",
+      "青年教工公寓",
+      "青年教师公寓1号",
+      "青年教师公寓2号",
+      "青年教师公寓3号"
+    ],
+    "category": "住宿",
+    "profile": "faculty",
+    "center": [
+      670.38,
+      -220.38
+    ],
+    "height": 17,
+    "levels": 5,
+    "angle": -0.125203,
+    "description": "青年教师公寓南排东侧。公寓组团位于教师之家宾馆东侧，与研究生宿舍之间隔着河道。",
+    "source": "https://geo.ecnu.edu.cn/2c/a4/c43032a601252/page.htm",
+    "osm": "w287716157",
+    "locationNote": "青年教师公寓南排东侧。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 3,
+    "coordinatesWGS84": [
+      121.4565519,
+      31.0348975
+    ],
+    "footprintAreaM2": 376.9,
+    "osmUrl": "https://www.openstreetmap.org/way/287716157",
+    "areaReferenceM2": null,
+    "access": [
+      645.7,
+      -201.44
+    ],
+    "node": 3211
+  },
+  {
+    "id": "w287716158",
+    "name": "青年教师公寓4~6号",
+    "aliases": [
+      "青教公寓",
+      "教工公寓",
+      "青年教师公寓",
+      "青年教工公寓",
+      "青年教师公寓4号",
+      "青年教师公寓5号",
+      "青年教师公寓6号"
+    ],
+    "category": "住宿",
+    "profile": "faculty",
+    "center": [
+      607.29,
+      -211.48
+    ],
+    "height": 17,
+    "levels": 5,
+    "angle": -0.144219,
+    "description": "青年教师公寓南排西侧。公寓组团位于教师之家宾馆东侧，与研究生宿舍之间隔着河道。",
+    "source": "https://geo.ecnu.edu.cn/2c/a4/c43032a601252/page.htm",
+    "osm": "w287716158",
+    "locationNote": "青年教师公寓南排西侧。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 3,
+    "coordinatesWGS84": [
+      121.4558911,
+      31.0348173
+    ],
+    "footprintAreaM2": 412.7,
+    "osmUrl": "https://www.openstreetmap.org/way/287716158",
+    "areaReferenceM2": null,
+    "access": [
+      607.62,
+      -198.57
+    ],
+    "node": 3144
+  },
+  {
+    "id": "w288190683",
+    "name": "第三教学楼",
+    "aliases": [
+      "三教",
+      "3教",
+      "三教楼",
+      "公共教学楼",
+      "教三",
+      "教3",
+      "第三公共教学楼"
+    ],
+    "category": "教学",
+    "profile": "teaching",
+    "center": [
+      -323.59,
+      225.66
+    ],
+    "height": 17.2,
+    "levels": 4,
+    "angle": -0.129826,
+    "description": "图书馆西侧的公共教学楼，和北面的四教并列。由西门进校后向东北走可到。",
+    "source": "https://geo.ecnu.edu.cn/2c/a4/c43032a601252/page.htm",
+    "osm": "w288190683",
+    "locationNote": "四教与数统楼之间。",
+    "basis": "OSM 标注层数，按用途估算层高",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 1,
+    "coordinatesWGS84": [
+      121.4461407,
+      31.0308746
+    ],
+    "footprintAreaM2": 2300.8,
+    "osmUrl": "https://www.openstreetmap.org/way/288190683",
+    "areaReferenceM2": 9748.3,
+    "access": [
+      -348.63,
+      205.53
+    ],
+    "node": 507
+  },
+  {
+    "id": "w288190684",
+    "name": "第四教学楼",
+    "aliases": [
+      "四教",
+      "4教",
+      "四教楼",
+      "公共教学楼",
+      "教四",
+      "教4",
+      "第四公共教学楼"
+    ],
+    "category": "教学",
+    "profile": "teaching",
+    "center": [
+      -365.68,
+      167.35
+    ],
+    "height": 17.2,
+    "levels": 4,
+    "angle": -0.134131,
+    "description": "位于樱桃河南岸的公共教学楼。与三教之间有步道连接，向东可到图书馆。",
+    "source": "https://geo.ecnu.edu.cn/2c/a4/c43032a601252/page.htm",
+    "osm": "w288190684",
+    "locationNote": "三教北面，隔樱桃河与化学楼相望。",
+    "basis": "OSM 标注层数，按用途估算层高",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 1,
+    "coordinatesWGS84": [
+      121.4456998,
+      31.0314005
+    ],
+    "footprintAreaM2": 2273.9,
+    "osmUrl": "https://www.openstreetmap.org/way/288190684",
+    "areaReferenceM2": 9747.3,
+    "access": [
+      -356.93,
+      184.55
+    ],
+    "node": 493
+  },
+  {
+    "id": "w288190685",
+    "name": "化学楼",
+    "aliases": [
+      "化学系",
+      "老化学楼",
+      "化学与分子工程学院",
+      "化学学院"
+    ],
+    "category": "科研",
+    "profile": "science",
+    "center": [
+      -355.11,
+      35.0
+    ],
+    "height": 21.4,
+    "levels": 5,
+    "angle": 0.094078,
+    "description": "樱桃河北岸的化学教学科研楼，南面隔河是四教。东川路附近的绿色化学材料大楼是另一组新楼。",
+    "source": "https://geo.ecnu.edu.cn/2c/a4/c43032a601252/page.htm",
+    "osm": "w288190685",
+    "locationNote": "生科楼以南、四教以北。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4458105,
+      31.0325943
+    ],
+    "footprintAreaM2": 3072.4,
+    "osmUrl": "https://www.openstreetmap.org/way/288190685",
+    "areaReferenceM2": 14915.4,
+    "access": [
+      -337.87,
+      13.8
+    ],
+    "node": 533
+  },
+  {
+    "id": "w288190686",
+    "name": "实验D楼",
+    "aliases": [
+      "实验楼D",
+      "D楼",
+      "实验D",
+      "实验楼D座"
+    ],
+    "category": "科研",
+    "profile": "lab",
+    "center": [
+      -360.07,
+      -272.38
+    ],
+    "height": 22.1,
+    "levels": 5,
+    "angle": -0.005573,
+    "description": "实验楼群西端的楼栋。北面与本科生公寓隔河相望，往南是光学大楼。",
+    "source": "https://geo.ecnu.edu.cn/ce/82/c42634a773762/page.htm",
+    "osm": "w288190686",
+    "locationNote": "光学大楼北面、校医院以东。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4457584,
+      31.0353667
+    ],
+    "footprintAreaM2": 1649.6,
+    "osmUrl": "https://www.openstreetmap.org/way/288190686",
+    "areaReferenceM2": 9542,
+    "access": [
+      -373.4,
+      -242.0
+    ],
+    "node": 464
+  },
+  {
+    "id": "w288190687",
+    "name": "实验B楼",
+    "aliases": [
+      "实验楼B",
+      "B楼",
+      "实验B",
+      "实验楼B座"
+    ],
+    "category": "科研",
+    "profile": "lab",
+    "center": [
+      -187.45,
+      -232.39
+    ],
+    "height": 21.8,
+    "levels": 5,
+    "angle": -1.160159,
+    "description": "实验楼群中部的教学科研楼，分为相互呼应的两翼。向东南沿道路可到实验 A 楼。",
+    "source": "https://geo.ecnu.edu.cn/2c/a4/c43032a601252/page.htm",
+    "osm": "w288190687",
+    "locationNote": "实验 C 楼与实验 A 楼之间。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4475665,
+      31.035006
+    ],
+    "footprintAreaM2": 2652.0,
+    "osmUrl": "https://www.openstreetmap.org/way/288190687",
+    "areaReferenceM2": 12732,
+    "access": [
+      -212.72,
+      -194.97
+    ],
+    "node": 1006
+  },
+  {
+    "id": "w288190688",
+    "name": "实验C楼",
+    "aliases": [
+      "实验楼C",
+      "C楼",
+      "实验C",
+      "实验楼C座",
+      "地理科学学院机房"
+    ],
+    "category": "科研",
+    "profile": "lab",
+    "center": [
+      -262.45,
+      -249.42
+    ],
+    "height": 21.8,
+    "levels": 5,
+    "angle": -1.450512,
+    "description": "地理科学学院等单位在这里设有实验和学习空间。楼北临河，西面与实验 D 楼相邻。",
+    "source": "https://geo.ecnu.edu.cn/ce/82/c42634a773762/page.htm",
+    "osm": "w288190688",
+    "locationNote": "实验 B 楼西北面、实验 D 楼以东。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4467809,
+      31.0351596
+    ],
+    "footprintAreaM2": 2164.6,
+    "osmUrl": "https://www.openstreetmap.org/way/288190688",
+    "areaReferenceM2": 10079,
+    "access": [
+      -282.0,
+      -249.0
+    ],
+    "node": 705
+  },
+  {
+    "id": "w288190689",
+    "name": "实验A楼",
+    "aliases": [
+      "实验楼A",
+      "A楼",
+      "实验A",
+      "实验楼A座",
+      "生态与环境科学学院实验室"
+    ],
+    "category": "科研",
+    "profile": "lab",
+    "center": [
+      -133.48,
+      -157.91
+    ],
+    "height": 22.4,
+    "levels": 5,
+    "angle": -0.731059,
+    "description": "多翼教学科研楼，设有生态与环境科学等学科的科研办公空间。南面与艺术传播楼相邻。",
+    "source": "https://faculty.ecnu.edu.cn/_s31/xjy2/main.psp",
+    "osm": "w288190689",
+    "locationNote": "实验 B 楼东南侧，樱桃河北岸。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4481319,
+      31.0343343
+    ],
+    "footprintAreaM2": 5200.6,
+    "osmUrl": "https://www.openstreetmap.org/way/288190689",
+    "areaReferenceM2": 21711,
+    "access": [
+      -195.35,
+      -156.51
+    ],
+    "node": 1088
+  },
+  {
+    "id": "w288190690",
+    "name": "艺术楼",
+    "aliases": [
+      "艺术学院",
+      "美术学院",
+      "艺术传媒楼",
+      "艺术传播楼",
+      "美院",
+      "艺术与传播楼"
+    ],
+    "category": "教学",
+    "profile": "arts",
+    "center": [
+      -98.82,
+      -71.25
+    ],
+    "height": 17.5,
+    "levels": 4,
+    "angle": 0.058545,
+    "description": "靠近樱桃河的艺术教学楼，东端呈圆形。与北侧实验 A 楼、东北侧传播区共同围出滨河教学片区。",
+    "source": "https://geo.ecnu.edu.cn/2c/a4/c43032a601252/page.htm",
+    "osm": "w288190690",
+    "locationNote": "校图 18 号楼群南侧，按轮廓分区。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4484949,
+      31.0335526
+    ],
+    "footprintAreaM2": 2068.4,
+    "osmUrl": "https://www.openstreetmap.org/way/288190690",
+    "areaReferenceM2": null,
+    "access": [
+      -150.53,
+      -80.05
+    ],
+    "node": 1276
+  },
+  {
+    "id": "w288190691",
+    "name": "传播楼",
+    "aliases": [
+      "传播学院",
+      "艺术传媒楼",
+      "艺术传播楼",
+      "艺术与传播楼",
+      "传院"
+    ],
+    "category": "教学",
+    "profile": "arts",
+    "center": [
+      -47.8,
+      -108.62
+    ],
+    "height": 17.5,
+    "levels": 4,
+    "angle": 0.468216,
+    "description": "传播学院所在的楼区，几段斜向翼楼围合成院，东南面临河。沿河可到大夏路和夏雨厅。",
+    "source": "https://geo.ecnu.edu.cn/2c/a4/c43032a601252/page.htm",
+    "osm": "w288190691",
+    "locationNote": "校图 18 号楼群东北侧，按轮廓分区。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4490293,
+      31.0338897
+    ],
+    "footprintAreaM2": 2866.7,
+    "osmUrl": "https://www.openstreetmap.org/way/288190691",
+    "areaReferenceM2": null,
+    "access": [
+      5.0,
+      -134.0
+    ],
+    "node": 2008
+  },
+  {
+    "id": "w288190692",
+    "name": "第二教学楼",
+    "aliases": [
+      "二教",
+      "2教",
+      "二教楼",
+      "公共教学楼",
+      "教二",
+      "第二教室楼",
+      "教2",
+      "第二公共教学楼"
+    ],
+    "category": "教学",
+    "profile": "teaching",
+    "center": [
+      1.75,
+      25.73
+    ],
+    "height": 17.2,
+    "levels": 4,
+    "angle": -0.447718,
+    "description": "沿樱桃河南岸展开的公共教学楼。楼北隔河可望艺术传播楼，向东可前往夏雨厅。",
+    "source": "https://geo.ecnu.edu.cn/2c/a4/c43032a601252/page.htm",
+    "osm": "w288190692",
+    "locationNote": "一教北面，北侧临河。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 1,
+    "coordinatesWGS84": [
+      121.4495483,
+      31.0326779
+    ],
+    "footprintAreaM2": 2998.7,
+    "osmUrl": "https://www.openstreetmap.org/way/288190692",
+    "areaReferenceM2": 10930.6,
+    "access": [
+      7.6,
+      40.8
+    ],
+    "node": 2021
+  },
+  {
+    "id": "w288190693",
+    "name": "第一教学楼",
+    "aliases": [
+      "一教",
+      "1教",
+      "一教楼",
+      "公共教学楼",
+      "教一",
+      "第一教室楼",
+      "教1",
+      "第一公共教学楼"
+    ],
+    "category": "教学",
+    "profile": "teaching",
+    "center": [
+      55.03,
+      99.43
+    ],
+    "height": 17.8,
+    "levels": 4,
+    "angle": -0.320306,
+    "description": "靠近人文楼的大型公共教学楼，教学楼两翼转折围合出院前空间。沿北侧步道可到二教。",
+    "source": "https://geo.ecnu.edu.cn/ce/82/c42634a773762/page.htm",
+    "osm": "w288190693",
+    "locationNote": "图书馆东侧，二教以南、人文楼以北。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 1,
+    "coordinatesWGS84": [
+      121.4501064,
+      31.0320132
+    ],
+    "footprintAreaM2": 4400.1,
+    "osmUrl": "https://www.openstreetmap.org/way/288190693",
+    "areaReferenceM2": 17083.3,
+    "access": [
+      32.98,
+      102.95
+    ],
+    "node": 2165
+  },
+  {
+    "id": "w288190696",
+    "name": "外语楼",
+    "aliases": [
+      "外语学院",
+      "外国语学院",
+      "外语学院楼",
+      "外语大楼"
+    ],
+    "category": "教学",
+    "profile": "language",
+    "center": [
+      104.84,
+      410.83
+    ],
+    "height": 20.4,
+    "levels": 5,
+    "angle": -0.210775,
+    "description": "外语学院的教学办公场所。南临河道，向北经过法商楼可到人文楼。",
+    "source": "https://www.fl.ecnu.edu.cn/_t2030/2f/b0/c11678a143280/page.htm",
+    "osm": "w288190696",
+    "locationNote": "中轴东侧，法商楼南面。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4506281,
+      31.0292045
+    ],
+    "footprintAreaM2": 1427.6,
+    "osmUrl": "https://www.openstreetmap.org/way/288190696",
+    "areaReferenceM2": 6272,
+    "access": [
+      97.25,
+      388.98
+    ],
+    "node": 2423
+  },
+  {
+    "id": "w288190697",
+    "name": "物理楼",
+    "aliases": [
+      "物理学院",
+      "物理学系",
+      "物理系",
+      "物理与电子科学学院",
+      "物理信息楼",
+      "物理与材料科学学院",
+      "物理大楼",
+      "物理楼裙楼",
+      "物理实验教学中心"
+    ],
+    "category": "科研",
+    "profile": "physics",
+    "center": [
+      -209.34,
+      479.35
+    ],
+    "height": 18.8,
+    "levels": 4,
+    "angle": -0.317,
+    "description": "物理学院的教学科研楼。长条形主楼南面临水，北侧连着裙楼。精密光谱研究院所在的光学大楼位于西操场东侧。",
+    "source": "https://phy.ecnu.edu.cn/5831/list.htm",
+    "osm": "w288190697",
+    "locationNote": "信息楼南侧，光华路以东，河道北岸。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 定位，按公开实景重建体块与立面，细部近似",
+    "degree": 1,
+    "coordinatesWGS84": [
+      121.4473374,
+      31.0285864
+    ],
+    "footprintAreaM2": 3954.3,
+    "osmUrl": "https://www.openstreetmap.org/way/288190697",
+    "areaReferenceM2": 11392,
+    "access": [
+      -192.94,
+      512.52
+    ],
+    "node": 1103
+  },
+  {
+    "id": "w288190699",
+    "name": "数统楼北楼",
+    "aliases": [
+      "数学系",
+      "数学科学学院",
+      "数学楼",
+      "数统楼",
+      "数学与统计楼",
+      "数学统计楼",
+      "数学学院",
+      "数统北楼"
+    ],
+    "category": "教学",
+    "profile": "math",
+    "center": [
+      -264.37,
+      320.19
+    ],
+    "height": 17.2,
+    "levels": 4,
+    "angle": -0.053276,
+    "description": "数统楼北侧教学办公楼，毗邻西门进入校内后的东西向主路，可由此向西前往秋实阁。",
+    "source": "https://geo.ecnu.edu.cn/2c/a4/c43032a601252/page.htm",
+    "osm": "w288190699",
+    "locationNote": "第三教学楼以南，北翼与南翼相连。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.446761,
+      31.030022
+    ],
+    "footprintAreaM2": 1387.8,
+    "osmUrl": "https://www.openstreetmap.org/way/288190699",
+    "areaReferenceM2": null,
+    "access": [
+      -270.54,
+      288.79
+    ],
+    "node": 766
+  },
+  {
+    "id": "w288190700",
+    "name": "数统楼南楼",
+    "aliases": [
+      "统计学院",
+      "统计楼",
+      "金融与统计学院",
+      "数统楼",
+      "统计学系",
+      "数学统计楼",
+      "数统南楼"
+    ],
+    "category": "教学",
+    "profile": "math",
+    "center": [
+      -248.17,
+      350.72
+    ],
+    "height": 17.2,
+    "levels": 4,
+    "angle": -0.20834,
+    "description": "数统楼南翼，与北翼相连。南面依次为信息楼和物理楼。",
+    "source": "https://geo.ecnu.edu.cn/2c/a4/c43032a601252/page.htm",
+    "osm": "w288190700",
+    "locationNote": "数统楼靠近信息楼的一翼。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4469307,
+      31.0297466
+    ],
+    "footprintAreaM2": 1078.7,
+    "osmUrl": "https://www.openstreetmap.org/way/288190700",
+    "areaReferenceM2": null,
+    "access": [
+      -189.37,
+      348.38
+    ],
+    "node": 1113
+  },
+  {
+    "id": "w288190701",
+    "name": "行政办公楼",
+    "aliases": [
+      "行政楼",
+      "行政大楼",
+      "办公楼",
+      "办公大楼",
+      "校办",
+      "学校办公室"
+    ],
+    "category": "行政",
+    "profile": "admin",
+    "center": [
+      130,
+      524.8
+    ],
+    "height": 47.2,
+    "levels": 12,
+    "angle": -0.01,
+    "description": "东川路正门东北侧的弧形办公楼，学校办公室等部门在此办公。环路围合入口，西侧小桥通向校园中轴。",
+    "source": "https://nt.shejis.com/page147?article_id=29611",
+    "osm": "w288190701",
+    "locationNote": "办公楼环路内，隔水与杏林东路相接。",
+    "basis": "项目公告总高 47.2 米，楼层按楼宇房间号及立面推定",
+    "shapeBasis": "OSM 弧形底座，依校园导览及照片区分高层办公体量和低层会议翼",
+    "degree": 1,
+    "coordinatesWGS84": [
+      121.4508916,
+      31.0281765
+    ],
+    "footprintAreaM2": 2247.7,
+    "osmUrl": "https://www.openstreetmap.org/way/288190701",
+    "areaReferenceM2": 14432,
+    "access": [
+      99.11,
+      556.29
+    ],
+    "node": 2433
+  },
+  {
+    "id": "w288190702",
+    "name": "体育馆",
+    "aliases": [
+      "体育中心",
+      "体健楼",
+      "体育与健康学院",
+      "游泳馆",
+      "体健学院",
+      "闵行体育馆",
+      "体育学院",
+      "室内游泳馆"
+    ],
+    "category": "体育",
+    "profile": "gym",
+    "center": [
+      16.56,
+      -361.08
+    ],
+    "height": 19,
+    "levels": 3,
+    "angle": -0.024894,
+    "description": "体育与健康学院和室内体育场馆所在建筑群。东侧分布室外球场和田径场，南面与大学生活动中心相望。",
+    "source": "https://www.ecnu.edu.cn/info/1094/59560.htm",
+    "osm": "w288190702",
+    "locationNote": "东操场看台以西、铁路南侧。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 1,
+    "coordinatesWGS84": [
+      121.4497035,
+      31.0361668
+    ],
+    "footprintAreaM2": 8117.4,
+    "osmUrl": "https://www.openstreetmap.org/way/288190702",
+    "areaReferenceM2": 16939,
+    "access": [
+      10.6,
+      -314.4
+    ],
+    "node": 2041
+  },
+  {
+    "id": "w288190703",
+    "name": "大学生活动中心",
+    "aliases": [
+      "大活",
+      "学生活动中心",
+      "学活",
+      "学生之家",
+      "大学生活动中心C区报告厅",
+      "学生资助管理中心",
+      "学生之家B区"
+    ],
+    "category": "文化",
+    "profile": "union",
+    "center": [
+      29.95,
+      -256.3
+    ],
+    "height": 14,
+    "levels": 3,
+    "angle": -0.413143,
+    "description": "学生社团与校园活动场所，设有报告厅和学生服务空间。体育馆在北面，向东南过桥可到夏雨厅。",
+    "source": "https://zhwx.ecnu.edu.cn/9d/f6/c28386a761334/page.htm",
+    "osm": "w288190703",
+    "locationNote": "体育馆南侧，东操场西南。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 定位，按公开实景重建体块与立面，细部近似",
+    "degree": 1,
+    "coordinatesWGS84": [
+      121.4498437,
+      31.0352217
+    ],
+    "footprintAreaM2": 6212.1,
+    "osmUrl": "https://www.openstreetmap.org/way/288190703",
+    "areaReferenceM2": 9287,
+    "access": [
+      6.19,
+      -310.35
+    ],
+    "node": 2011
+  },
+  {
+    "id": "w288190707",
+    "name": "冬月厅",
+    "aliases": [
+      "河东食堂",
+      "第四食堂",
+      "四食堂",
+      "冬月",
+      "冬月餐厅",
+      "冬月食堂",
+      "河东餐厅",
+      "伊源餐厅",
+      "河东冬月厅"
+    ],
+    "category": "餐饮",
+    "profile": "food",
+    "center": [
+      -339.2,
+      -431.85
+    ],
+    "height": 13.8,
+    "levels": 3,
+    "angle": 1.299566,
+    "description": "河东本科生公寓区的食堂，二楼设有伊源餐厅。东侧邻近快递驿站和 8 号楼。",
+    "source": "https://houqin.ecnu.edu.cn/28820/list.htm",
+    "osm": "w288190707",
+    "locationNote": "本科生公寓河东，学生共享空间以南。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.445977,
+      31.0368051
+    ],
+    "footprintAreaM2": 1136.1,
+    "osmUrl": "https://www.openstreetmap.org/way/288190707",
+    "areaReferenceM2": 5671.61,
+    "access": [
+      -306.15,
+      -430.45
+    ],
+    "node": 628
+  },
+  {
+    "id": "w288190708",
+    "name": "学生共享空间",
+    "aliases": [
+      "孟宪承书院",
+      "孟院",
+      "河东共享空间",
+      "河东学生共享空间",
+      "涵芬楼阅读体验中心"
+    ],
+    "category": "服务",
+    "profile": "activity",
+    "center": [
+      -368.44,
+      -518.33
+    ],
+    "height": 19,
+    "levels": 5,
+    "angle": 1.291294,
+    "description": "本科生公寓河东片区的公共服务与活动空间，孟宪承书院曾在这里举办学生活动。",
+    "source": "https://mxcsy.ecnu.edu.cn/09/32/c29519a330034/page.htm",
+    "osm": "w288190708",
+    "locationNote": "冬月厅北侧，河东。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4456706,
+      31.0375851
+    ],
+    "footprintAreaM2": 810.2,
+    "osmUrl": "https://www.openstreetmap.org/way/288190708",
+    "areaReferenceM2": null,
+    "access": [
+      -335.36,
+      -521.06
+    ],
+    "node": 540
+  },
+  {
+    "id": "w288194899",
+    "name": "本科生公寓7号楼",
+    "aliases": [
+      "本科生公寓7",
+      "7号楼",
+      "本科宿舍7",
+      "本7",
+      "河东公寓7",
+      "舍7",
+      "本科7号楼",
+      "河东7号楼",
+      "河东7号宿舍",
+      "河东宿舍",
+      "本科生宿舍7号楼",
+      "本科生公寓二片区"
+    ],
+    "category": "住宿",
+    "profile": "dorm",
+    "center": [
+      -304.56,
+      -554.77
+    ],
+    "height": 19.8,
+    "levels": 6,
+    "angle": -1.014246,
+    "description": "河东公寓二片区的学生宿舍。学生共享空间东侧，8 号楼北面。",
+    "source": "https://houqin.ecnu.edu.cn/78/85/c29173a424069/page.htm",
+    "osm": "w288194899",
+    "locationNote": "学生共享空间东侧，8 号楼北面。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4463398,
+      31.0379137
+    ],
+    "footprintAreaM2": 1079.7,
+    "osmUrl": "https://www.openstreetmap.org/way/288194899",
+    "areaReferenceM2": 7546,
+    "access": [
+      -337.8,
+      -527.9
+    ],
+    "node": 534
+  },
+  {
+    "id": "w288194903",
+    "name": "本科生公寓8号楼",
+    "aliases": [
+      "本科生公寓8",
+      "8号楼",
+      "本科宿舍8",
+      "本8",
+      "河东公寓8",
+      "舍8",
+      "本科8号楼",
+      "河东8号楼",
+      "河东8号宿舍",
+      "河东宿舍",
+      "本科生宿舍8号楼",
+      "本科生公寓二片区"
+    ],
+    "category": "住宿",
+    "profile": "dorm",
+    "center": [
+      -269.83,
+      -436.35
+    ],
+    "height": 19.8,
+    "levels": 6,
+    "angle": 0.475922,
+    "description": "河东公寓二片区的学生宿舍。冬月厅东侧，靠近快递驿站。",
+    "source": "https://houqin.ecnu.edu.cn/78/85/c29173a424069/page.htm",
+    "osm": "w288194903",
+    "locationNote": "冬月厅东侧，靠近快递驿站。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4467036,
+      31.0368457
+    ],
+    "footprintAreaM2": 1095.6,
+    "osmUrl": "https://www.openstreetmap.org/way/288194903",
+    "areaReferenceM2": 7506,
+    "access": [
+      -310.32,
+      -444.62
+    ],
+    "node": 613
+  },
+  {
+    "id": "w288194906",
+    "name": "本科生公寓9号楼",
+    "aliases": [
+      "本科生公寓9",
+      "9号楼",
+      "本科宿舍9",
+      "本9",
+      "河东公寓9",
+      "舍9",
+      "本科9号楼",
+      "河东9号楼",
+      "河东9号宿舍",
+      "河东宿舍",
+      "本科生宿舍9号楼",
+      "本科生公寓二片区"
+    ],
+    "category": "住宿",
+    "profile": "dorm",
+    "center": [
+      -223.0,
+      -587.12
+    ],
+    "height": 19.8,
+    "levels": 6,
+    "angle": -0.814525,
+    "description": "河东公寓二片区的学生宿舍。7 号楼与 13 号楼之间，10 号楼北面。",
+    "source": "https://houqin.ecnu.edu.cn/78/85/c29173a424069/page.htm",
+    "osm": "w288194906",
+    "locationNote": "7 号楼与 13 号楼之间，10 号楼北面。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4471941,
+      31.0382055
+    ],
+    "footprintAreaM2": 1056.7,
+    "osmUrl": "https://www.openstreetmap.org/way/288194906",
+    "areaReferenceM2": 7517,
+    "access": [
+      -201.94,
+      -574.41
+    ],
+    "node": 1060
+  },
+  {
+    "id": "w288194907",
+    "name": "本科生公寓10号楼",
+    "aliases": [
+      "本科生公寓10",
+      "10号楼",
+      "本科宿舍10",
+      "本10",
+      "河东公寓10",
+      "舍10",
+      "本科10号楼",
+      "河东10号楼",
+      "河东10号宿舍",
+      "河东宿舍",
+      "本科生宿舍10号楼",
+      "本科生公寓二片区"
+    ],
+    "category": "住宿",
+    "profile": "dorm",
+    "center": [
+      -212.13,
+      -534.61
+    ],
+    "height": 19.8,
+    "levels": 6,
+    "angle": -0.320259,
+    "description": "河东公寓二片区的学生宿舍。9 号楼南侧，11 号楼西北面。",
+    "source": "https://houqin.ecnu.edu.cn/78/85/c29173a424069/page.htm",
+    "osm": "w288194907",
+    "locationNote": "9 号楼南侧，11 号楼西北面。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.447308,
+      31.0377319
+    ],
+    "footprintAreaM2": 771.2,
+    "osmUrl": "https://www.openstreetmap.org/way/288194907",
+    "areaReferenceM2": 5721,
+    "access": [
+      -207.31,
+      -552.5
+    ],
+    "node": 1033
+  },
+  {
+    "id": "w288194908",
+    "name": "本科生公寓12号楼",
+    "aliases": [
+      "本科生公寓12",
+      "12号楼",
+      "本科宿舍12",
+      "本12",
+      "河东公寓12",
+      "舍12",
+      "本科12号楼",
+      "河东12号楼",
+      "河东12号宿舍",
+      "河东宿舍",
+      "本科生宿舍12号楼",
+      "本科生公寓二片区"
+    ],
+    "category": "住宿",
+    "profile": "dorm",
+    "center": [
+      -187.13,
+      -442.54
+    ],
+    "height": 19.8,
+    "levels": 6,
+    "angle": 0.505875,
+    "description": "河东公寓二片区的学生宿舍。11 号楼以南，位于 8 号楼和 16 号楼之间。",
+    "source": "https://houqin.ecnu.edu.cn/78/85/c29173a424069/page.htm",
+    "osm": "w288194908",
+    "locationNote": "11 号楼以南，位于 8 号楼和 16 号楼之间。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4475699,
+      31.0369015
+    ],
+    "footprintAreaM2": 1001.1,
+    "osmUrl": "https://www.openstreetmap.org/way/288194908",
+    "areaReferenceM2": 7506,
+    "access": [
+      -177.04,
+      -422.99
+    ],
+    "node": 1167
+  },
+  {
+    "id": "w288194909",
+    "name": "本科生公寓11号楼",
+    "aliases": [
+      "本科生公寓11",
+      "11号楼",
+      "本科宿舍11",
+      "本11",
+      "河东公寓11",
+      "舍11",
+      "本科11号楼",
+      "河东11号楼",
+      "河东11号宿舍",
+      "河东宿舍",
+      "本科生宿舍11号楼",
+      "本科生公寓二片区"
+    ],
+    "category": "住宿",
+    "profile": "dorm",
+    "center": [
+      -175.14,
+      -494.77
+    ],
+    "height": 19.8,
+    "levels": 6,
+    "angle": 0.487051,
+    "description": "河东公寓二片区的学生宿舍。12 号楼北侧，与 15 号楼相邻。",
+    "source": "https://houqin.ecnu.edu.cn/78/85/c29173a424069/page.htm",
+    "osm": "w288194909",
+    "locationNote": "12 号楼北侧，与 15 号楼相邻。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4476954,
+      31.0373726
+    ],
+    "footprintAreaM2": 818.8,
+    "osmUrl": "https://www.openstreetmap.org/way/288194909",
+    "areaReferenceM2": 5745,
+    "access": [
+      -142.29,
+      -495.02
+    ],
+    "node": 1318
+  },
+  {
+    "id": "w288194910",
+    "name": "本科生公寓16号楼",
+    "aliases": [
+      "本科生公寓16",
+      "16号楼",
+      "本科宿舍16",
+      "本16",
+      "河东公寓16",
+      "舍16",
+      "本科16号楼",
+      "河东16号楼",
+      "河东16号宿舍",
+      "河东宿舍",
+      "本科生宿舍16号楼",
+      "本科生公寓三片区"
+    ],
+    "category": "住宿",
+    "profile": "dorm",
+    "center": [
+      -103.82,
+      -454.64
+    ],
+    "height": 19.8,
+    "levels": 6,
+    "angle": 0.419223,
+    "description": "河东公寓三片区的学生宿舍。15 号楼南侧，靠近铁路。",
+    "source": "https://houqin.ecnu.edu.cn/78/85/c29173a424069/page.htm",
+    "osm": "w288194910",
+    "locationNote": "15 号楼南侧，靠近铁路。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4484425,
+      31.0370107
+    ],
+    "footprintAreaM2": 909.4,
+    "osmUrl": "https://www.openstreetmap.org/way/288194910",
+    "areaReferenceM2": 7506,
+    "access": [
+      -93.82,
+      -434.39
+    ],
+    "node": 1489
+  },
+  {
+    "id": "w288194911",
+    "name": "本科生公寓19号楼",
+    "aliases": [
+      "本科生公寓19",
+      "19号楼",
+      "本科宿舍19",
+      "本19",
+      "河东公寓19",
+      "舍19",
+      "本科19号楼",
+      "河东19号楼",
+      "河东19号宿舍",
+      "河东宿舍",
+      "本科生宿舍19号楼",
+      "本科生公寓三片区"
+    ],
+    "category": "住宿",
+    "profile": "dorm",
+    "center": [
+      -28.26,
+      -530.12
+    ],
+    "height": 19.8,
+    "levels": 6,
+    "angle": 0.510191,
+    "description": "河东公寓三片区的学生宿舍。北门进校道路东侧，20 号楼以北。",
+    "source": "https://houqin.ecnu.edu.cn/78/85/c29173a424069/page.htm",
+    "osm": "w288194911",
+    "locationNote": "北门进校道路东侧，20 号楼以北。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.449234,
+      31.0376915
+    ],
+    "footprintAreaM2": 922.5,
+    "osmUrl": "https://www.openstreetmap.org/way/288194911",
+    "areaReferenceM2": 6464,
+    "access": [
+      -23.72,
+      -510.45
+    ],
+    "node": 1863
+  },
+  {
+    "id": "w288194912",
+    "name": "本科生公寓20号楼",
+    "aliases": [
+      "本科生公寓20",
+      "20号楼",
+      "本科宿舍20",
+      "本20",
+      "河东公寓20",
+      "舍20",
+      "本科20号楼",
+      "河东20号楼",
+      "河东20号宿舍",
+      "河东宿舍",
+      "本科生宿舍20号楼",
+      "本科生公寓三片区"
+    ],
+    "category": "住宿",
+    "profile": "dorm",
+    "center": [
+      -10.96,
+      -468.61
+    ],
+    "height": 19.8,
+    "levels": 6,
+    "angle": 0.495756,
+    "description": "河东公寓三片区的学生宿舍。19 号楼以南、22 号楼以西。",
+    "source": "https://houqin.ecnu.edu.cn/78/85/c29173a424069/page.htm",
+    "osm": "w288194912",
+    "locationNote": "19 号楼以南、22 号楼以西。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4494152,
+      31.0371367
+    ],
+    "footprintAreaM2": 1010.2,
+    "osmUrl": "https://www.openstreetmap.org/way/288194912",
+    "areaReferenceM2": 7468,
+    "access": [
+      -11.94,
+      -481.4
+    ],
+    "node": 1917
+  },
+  {
+    "id": "w288194913",
+    "name": "本科生公寓21号楼",
+    "aliases": [
+      "本科生公寓21",
+      "21号楼",
+      "本科宿舍21",
+      "本21",
+      "河东公寓21",
+      "舍21",
+      "本科21号楼",
+      "河东21号楼",
+      "河东21号宿舍",
+      "河东宿舍",
+      "本科生宿舍21号楼",
+      "本科生公寓三片区"
+    ],
+    "category": "住宿",
+    "profile": "dorm",
+    "center": [
+      40.84,
+      -544.69
+    ],
+    "height": 19.8,
+    "levels": 6,
+    "angle": 0.352498,
+    "description": "河东公寓三片区的学生宿舍。本科生公寓片区东端，22 号楼以北。",
+    "source": "https://houqin.ecnu.edu.cn/78/85/c29173a424069/page.htm",
+    "osm": "w288194913",
+    "locationNote": "本科生公寓片区东端，22 号楼以北。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4499578,
+      31.0378229
+    ],
+    "footprintAreaM2": 963.9,
+    "osmUrl": "https://www.openstreetmap.org/way/288194913",
+    "areaReferenceM2": 6423,
+    "access": [
+      9.95,
+      -537.71
+    ],
+    "node": 2036
+  },
+  {
+    "id": "w288194914",
+    "name": "本科生公寓22号楼",
+    "aliases": [
+      "本科生公寓22",
+      "22号楼",
+      "本科宿舍22",
+      "本22",
+      "河东公寓22",
+      "舍22",
+      "本科22号楼",
+      "河东22号楼",
+      "河东22号宿舍",
+      "河东宿舍",
+      "本科生宿舍22号楼",
+      "本科生公寓三片区"
+    ],
+    "category": "住宿",
+    "profile": "dorm",
+    "center": [
+      67.23,
+      -480.1
+    ],
+    "height": 19.8,
+    "levels": 6,
+    "angle": 0.392448,
+    "description": "河东公寓三片区的学生宿舍。21 号楼南面，靠近铁路。",
+    "source": "https://houqin.ecnu.edu.cn/78/85/c29173a424069/page.htm",
+    "osm": "w288194914",
+    "locationNote": "21 号楼南面，靠近铁路。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4502342,
+      31.0372403
+    ],
+    "footprintAreaM2": 1037.2,
+    "osmUrl": "https://www.openstreetmap.org/way/288194914",
+    "areaReferenceM2": 7481,
+    "access": [
+      57.97,
+      -494.9
+    ],
+    "node": 2283
+  },
+  {
+    "id": "w288194915",
+    "name": "学生发展空间",
+    "aliases": [
+      "河西综合楼",
+      "河西学生发展空间"
+    ],
+    "category": "服务",
+    "profile": "activity",
+    "center": [
+      -459.1,
+      -488.16
+    ],
+    "height": 18.8,
+    "levels": 5,
+    "angle": 1.203259,
+    "description": "本科生公寓河西片区的学生公共空间，南面邻近冬日厅。",
+    "source": "https://geo.ecnu.edu.cn/2c/a4/c43032a601252/page.htm",
+    "osm": "w288194915",
+    "locationNote": "本科生公寓 5、6 号楼东侧，河西。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.444721,
+      31.0373129
+    ],
+    "footprintAreaM2": 784.9,
+    "osmUrl": "https://www.openstreetmap.org/way/288194915",
+    "areaReferenceM2": null,
+    "access": [
+      -450.55,
+      -456.61
+    ],
+    "node": 207
+  },
+  {
+    "id": "w288194917",
+    "name": "冬日厅",
+    "aliases": [
+      "河西食堂",
+      "第三食堂",
+      "三食堂",
+      "冬日",
+      "冬日餐厅",
+      "冬日食堂",
+      "河西餐厅",
+      "河西冬日厅"
+    ],
+    "category": "餐饮",
+    "profile": "food",
+    "center": [
+      -450.8,
+      -407.14
+    ],
+    "height": 13.8,
+    "levels": 3,
+    "angle": -0.136174,
+    "description": "河西本科生公寓区的食堂。东侧是通往河东公寓和冬月厅的桥，西面邻近 6 号楼。",
+    "source": "https://houqin.ecnu.edu.cn/28820/list.htm",
+    "osm": "w288194917",
+    "locationNote": "本科生公寓河西，学生发展空间南侧。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.444808,
+      31.0365821
+    ],
+    "footprintAreaM2": 1384.3,
+    "osmUrl": "https://www.openstreetmap.org/way/288194917",
+    "areaReferenceM2": 5223.22,
+    "access": [
+      -434.0,
+      -437.33
+    ],
+    "node": 289
+  },
+  {
+    "id": "w288194918",
+    "name": "本科生公寓1号楼",
+    "aliases": [
+      "本科生公寓1",
+      "1号楼",
+      "本科宿舍1",
+      "本1",
+      "河西公寓1",
+      "舍1",
+      "本科1号楼",
+      "河西1号楼",
+      "河西1号宿舍",
+      "河西宿舍",
+      "本科生宿舍1号楼",
+      "本科生公寓一片区"
+    ],
+    "category": "住宿",
+    "profile": "dorm",
+    "center": [
+      -690.91,
+      -419.58
+    ],
+    "height": 19.8,
+    "levels": 6,
+    "angle": -0.392825,
+    "description": "河西公寓一片区的学生宿舍。本科生公寓片区西北端，南面是 2 号楼。",
+    "source": "https://houqin.ecnu.edu.cn/78/85/c29173a424069/page.htm",
+    "osm": "w288194918",
+    "locationNote": "本科生公寓片区西北端，南面是 2 号楼。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4422929,
+      31.0366942
+    ],
+    "footprintAreaM2": 769.4,
+    "osmUrl": "https://www.openstreetmap.org/way/288194918",
+    "areaReferenceM2": 5473,
+    "access": [
+      -658.0,
+      -435.0
+    ],
+    "node": 14
+  },
+  {
+    "id": "w288194919",
+    "name": "本科生公寓2号楼",
+    "aliases": [
+      "本科生公寓2",
+      "2号楼",
+      "本科宿舍2",
+      "本2",
+      "河西公寓2",
+      "舍2",
+      "本科2号楼",
+      "河西2号楼",
+      "河西2号宿舍",
+      "河西宿舍",
+      "本科生宿舍2号楼",
+      "本科生公寓一片区"
+    ],
+    "category": "住宿",
+    "profile": "dorm",
+    "center": [
+      -677.6,
+      -366.98
+    ],
+    "height": 19.8,
+    "levels": 6,
+    "angle": -0.065289,
+    "description": "河西公寓一片区的学生宿舍。铁路以北，紧靠 1 号楼南侧。",
+    "source": "https://houqin.ecnu.edu.cn/78/85/c29173a424069/page.htm",
+    "osm": "w288194919",
+    "locationNote": "铁路以北，紧靠 1 号楼南侧。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4424323,
+      31.0362198
+    ],
+    "footprintAreaM2": 766.9,
+    "osmUrl": "https://www.openstreetmap.org/way/288194919",
+    "areaReferenceM2": 5473,
+    "access": [
+      -697.14,
+      -386.43
+    ],
+    "node": 4
+  },
+  {
+    "id": "w288194920",
+    "name": "本科生公寓3号楼",
+    "aliases": [
+      "本科生公寓3",
+      "3号楼",
+      "本科宿舍3",
+      "本3",
+      "河西公寓3",
+      "舍3",
+      "本科3号楼",
+      "河西3号楼",
+      "河西3号宿舍",
+      "河西宿舍",
+      "本科生宿舍3号楼",
+      "本科生公寓一片区"
+    ],
+    "category": "住宿",
+    "profile": "dorm",
+    "center": [
+      -617.45,
+      -442.86
+    ],
+    "height": 19.8,
+    "levels": 6,
+    "angle": -0.775465,
+    "description": "河西公寓一片区的学生宿舍。1 号楼与 5 号楼之间，南侧是 4 号楼。",
+    "source": "https://houqin.ecnu.edu.cn/78/85/c29173a424069/page.htm",
+    "osm": "w288194920",
+    "locationNote": "1 号楼与 5 号楼之间，南侧是 4 号楼。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4430624,
+      31.0369042
+    ],
+    "footprintAreaM2": 973.9,
+    "osmUrl": "https://www.openstreetmap.org/way/288194920",
+    "areaReferenceM2": 6789,
+    "access": [
+      -594.5,
+      -425.75
+    ],
+    "node": 31
+  },
+  {
+    "id": "w288194921",
+    "name": "本科生公寓4号楼",
+    "aliases": [
+      "本科生公寓4",
+      "4号楼",
+      "本科宿舍4",
+      "本4",
+      "河西公寓4",
+      "舍4",
+      "本科4号楼",
+      "河西4号楼",
+      "河西4号宿舍",
+      "河西宿舍",
+      "本科生宿舍4号楼",
+      "本科生公寓一片区"
+    ],
+    "category": "住宿",
+    "profile": "dorm",
+    "center": [
+      -603.63,
+      -381.25
+    ],
+    "height": 19.8,
+    "levels": 6,
+    "angle": -0.135142,
+    "description": "河西公寓一片区的学生宿舍。3 号楼以南，2 号楼与 6 号楼之间。",
+    "source": "https://houqin.ecnu.edu.cn/78/85/c29173a424069/page.htm",
+    "osm": "w288194921",
+    "locationNote": "3 号楼以南，2 号楼与 6 号楼之间。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4432071,
+      31.0363486
+    ],
+    "footprintAreaM2": 843.2,
+    "osmUrl": "https://www.openstreetmap.org/way/288194921",
+    "areaReferenceM2": 6747,
+    "access": [
+      -572.0,
+      -395.0
+    ],
+    "node": 35
+  },
+  {
+    "id": "w288194922",
+    "name": "本科生公寓5号楼",
+    "aliases": [
+      "本科生公寓5",
+      "5号楼",
+      "本科宿舍5",
+      "本5",
+      "河西公寓5",
+      "舍5",
+      "本科5号楼",
+      "河西5号楼",
+      "河西5号宿舍",
+      "河西宿舍",
+      "本科生宿舍5号楼",
+      "本科生公寓一片区"
+    ],
+    "category": "住宿",
+    "profile": "dorm",
+    "center": [
+      -537.4,
+      -470.45
+    ],
+    "height": 19.8,
+    "levels": 6,
+    "angle": -0.801772,
+    "description": "河西公寓一片区的学生宿舍。学生发展空间西侧，6 号楼以北。",
+    "source": "https://houqin.ecnu.edu.cn/78/85/c29173a424069/page.htm",
+    "osm": "w288194922",
+    "locationNote": "学生发展空间西侧，6 号楼以北。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4439008,
+      31.0371531
+    ],
+    "footprintAreaM2": 1224.9,
+    "osmUrl": "https://www.openstreetmap.org/way/288194922",
+    "areaReferenceM2": 8192,
+    "access": [
+      -560.78,
+      -432.67
+    ],
+    "node": 45
+  },
+  {
+    "id": "w288194923",
+    "name": "本科生公寓6号楼",
+    "aliases": [
+      "本科生公寓6",
+      "6号楼",
+      "本科宿舍6",
+      "本6",
+      "河西公寓6",
+      "舍6",
+      "本科6号楼",
+      "河西6号楼",
+      "河西6号宿舍",
+      "河西宿舍",
+      "本科生宿舍6号楼",
+      "本科生公寓一片区"
+    ],
+    "category": "住宿",
+    "profile": "dorm",
+    "center": [
+      -523.42,
+      -396.36
+    ],
+    "height": 19.8,
+    "levels": 6,
+    "angle": -0.06891,
+    "description": "河西公寓一片区的学生宿舍。冬日厅西侧，5 号楼以南。",
+    "source": "https://houqin.ecnu.edu.cn/78/85/c29173a424069/page.htm",
+    "osm": "w288194923",
+    "locationNote": "冬日厅西侧，5 号楼以南。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4440473,
+      31.0364849
+    ],
+    "footprintAreaM2": 1104.0,
+    "osmUrl": "https://www.openstreetmap.org/way/288194923",
+    "areaReferenceM2": 8156,
+    "access": [
+      -569.75,
+      -401.25
+    ],
+    "node": 39
+  },
+  {
+    "id": "w288194924",
+    "name": "秋实阁",
+    "aliases": [
+      "秋实",
+      "秋实餐厅",
+      "秋实阁食堂",
+      "秋实食堂",
+      "西门食堂"
+    ],
+    "category": "餐饮",
+    "profile": "food",
+    "center": [
+      -357.26,
+      389.05
+    ],
+    "height": 10.3,
+    "levels": 2,
+    "angle": 1.461301,
+    "description": "光华门南侧、光华路旁的食堂，临近数统楼、信息楼和物理楼。楼西侧隔河是莲花南路。",
+    "source": "https://houqin.ecnu.edu.cn/28820/list.htm",
+    "osm": "w288194924",
+    "locationNote": "光华路以西、校车站北侧。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4457881,
+      31.0294009
+    ],
+    "footprintAreaM2": 1738.6,
+    "osmUrl": "https://www.openstreetmap.org/way/288194924",
+    "areaReferenceM2": 2965,
+    "access": [
+      -325.78,
+      385.38
+    ],
+    "node": 566
+  },
+  {
+    "id": "w293675409",
+    "name": "东操场看台",
+    "aliases": [
+      "东体育场看台",
+      "东田径场看台"
+    ],
+    "category": "体育",
+    "profile": "stand",
+    "center": [
+      150.04,
+      -349.33
+    ],
+    "height": 14,
+    "levels": 2,
+    "angle": -1.569845,
+    "description": "沿东操场西侧直道布置，朝向田径场和足球场。看台后方是室外球场。",
+    "source": "https://geo.ecnu.edu.cn/2c/a4/c43032a601252/page.htm",
+    "osm": "w293675409",
+    "locationNote": "东操场西侧。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 1,
+    "coordinatesWGS84": [
+      121.4511016,
+      31.0360608
+    ],
+    "footprintAreaM2": 2419.8,
+    "osmUrl": "https://www.openstreetmap.org/way/293675409",
+    "areaReferenceM2": null,
+    "access": [
+      137.0,
+      -319.0
+    ],
+    "node": 2541
+  },
+  {
+    "id": "w293675413",
+    "name": "夏雨厅",
+    "aliases": [
+      "夏雨食堂",
+      "夏雨",
+      "夏雨餐厅",
+      "华闵餐厅",
+      "华闵食堂",
+      "夏雨厅食堂",
+      "教工餐厅"
+    ],
+    "category": "餐饮",
+    "profile": "xiayu",
+    "center": [
+      124.8,
+      -162.69
+    ],
+    "height": 15.4,
+    "levels": 3,
+    "angle": -0.419224,
+    "description": "大夏门与教学区之间的食堂，楼内有学生餐厅和教工餐厅。往北过河可到大学生活动中心与东操场。",
+    "source": "https://houqin.ecnu.edu.cn/28820/list.htm",
+    "osm": "w293675413",
+    "locationNote": "东操场西南方，河道南岸。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 定位，按公开实景重建体块与立面，细部近似",
+    "degree": 1,
+    "coordinatesWGS84": [
+      121.4508372,
+      31.0343774
+    ],
+    "footprintAreaM2": 2869.7,
+    "osmUrl": "https://www.openstreetmap.org/way/293675413",
+    "areaReferenceM2": null,
+    "access": [
+      89.0,
+      -139.0
+    ],
+    "node": 2402
+  },
+  {
+    "id": "w293675414",
+    "name": "西门附属用房",
+    "aliases": [],
+    "category": "服务",
+    "profile": "service",
+    "center": [
+      -433.7,
+      355.09
+    ],
+    "height": 4,
+    "levels": 1,
+    "angle": 1.230858,
+    "description": "西门南侧的小型附属建筑，沿用开放地图位置。改造后的用途待核实。",
+    "source": "https://www.openstreetmap.org/way/293675414",
+    "osm": "w293675414",
+    "locationNote": "西门出入口南面。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 3,
+    "coordinatesWGS84": [
+      121.4449874,
+      31.0297072
+    ],
+    "footprintAreaM2": 109.1,
+    "osmUrl": "https://www.openstreetmap.org/way/293675414",
+    "areaReferenceM2": null,
+    "access": [
+      -440.52,
+      340.96
+    ],
+    "node": 263
+  },
+  {
+    "id": "w305096510",
+    "name": "本科生公寓15号楼",
+    "aliases": [
+      "本科生公寓15",
+      "15号楼",
+      "本科宿舍15",
+      "本15",
+      "河东公寓15",
+      "舍15",
+      "本科15号楼",
+      "河东15号楼",
+      "河东15号宿舍",
+      "河东宿舍",
+      "本科生宿舍15号楼",
+      "本科生公寓三片区"
+    ],
+    "category": "住宿",
+    "profile": "dorm",
+    "center": [
+      -102.89,
+      -506.08
+    ],
+    "height": 19.8,
+    "levels": 6,
+    "angle": 0.554861,
+    "description": "河东公寓三片区的学生宿舍。14 号楼南侧，16 号楼以北。",
+    "source": "https://houqin.ecnu.edu.cn/78/85/c29173a424069/page.htm",
+    "osm": "w305096510",
+    "locationNote": "14 号楼南侧，16 号楼以北。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4484522,
+      31.0374746
+    ],
+    "footprintAreaM2": 873.4,
+    "osmUrl": "https://www.openstreetmap.org/way/305096510",
+    "areaReferenceM2": 5411,
+    "access": [
+      -96.53,
+      -490.4
+    ],
+    "node": 1473
+  },
+  {
+    "id": "w406357877",
+    "name": "本科生公寓13号楼",
+    "aliases": [
+      "本科生公寓13",
+      "13号楼",
+      "本科宿舍13",
+      "本13",
+      "河东公寓13",
+      "舍13",
+      "本科13号楼",
+      "河东13号楼",
+      "河东13号宿舍",
+      "河东宿舍",
+      "本科生宿舍13号楼",
+      "本科生公寓三片区"
+    ],
+    "category": "住宿",
+    "profile": "dorm",
+    "center": [
+      -151.92,
+      -630.76
+    ],
+    "height": 19.8,
+    "levels": 6,
+    "angle": -0.346576,
+    "description": "河东公寓三片区的学生宿舍。靠近剑川路北门，14 号楼以北。",
+    "source": "https://houqin.ecnu.edu.cn/78/85/c29173a424069/page.htm",
+    "osm": "w406357877",
+    "locationNote": "靠近剑川路北门，14 号楼以北。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4479386,
+      31.0385992
+    ],
+    "footprintAreaM2": 1382.7,
+    "osmUrl": "https://www.openstreetmap.org/way/406357877",
+    "areaReferenceM2": 7618,
+    "access": [
+      -110.35,
+      -658.32
+    ],
+    "node": 1420
+  },
+  {
+    "id": "w406357878",
+    "name": "本科生公寓14号楼",
+    "aliases": [
+      "本科生公寓14",
+      "14号楼",
+      "本科宿舍14",
+      "本14",
+      "河东公寓14",
+      "舍14",
+      "本科14号楼",
+      "河东14号楼",
+      "河东14号宿舍",
+      "河东宿舍",
+      "本科生宿舍14号楼",
+      "本科生公寓三片区"
+    ],
+    "category": "住宿",
+    "profile": "dorm",
+    "center": [
+      -139.09,
+      -588.88
+    ],
+    "height": 19.8,
+    "levels": 6,
+    "angle": -0.380325,
+    "description": "河东公寓三片区的学生宿舍。北门内侧，位于 13 号楼与室外球场之间。",
+    "source": "https://houqin.ecnu.edu.cn/78/85/c29173a424069/page.htm",
+    "osm": "w406357878",
+    "locationNote": "北门内侧，位于 13 号楼与室外球场之间。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.448073,
+      31.0382214
+    ],
+    "footprintAreaM2": 1370.4,
+    "osmUrl": "https://www.openstreetmap.org/way/406357878",
+    "areaReferenceM2": 7618,
+    "access": [
+      -171.0,
+      -574.55
+    ],
+    "node": 1193
+  },
+  {
+    "id": "w443577553",
+    "name": "校医院",
+    "aliases": [
+      "医院",
+      "医务室",
+      "闵行校医院",
+      "校医院闵行分部",
+      "门诊部"
+    ],
+    "category": "服务",
+    "profile": "service",
+    "center": [
+      -436.21,
+      -302.55
+    ],
+    "height": 12.4,
+    "levels": 3,
+    "angle": 1.397443,
+    "description": "校内医疗服务点，位于西操场东北侧，沿路过桥可前往本科生公寓。",
+    "source": "https://houqin.ecnu.edu.cn/dd/29/c40831a515369/page.htm",
+    "osm": "w443577553",
+    "locationNote": "法学楼和实验 D 楼之间，河道交汇处以南。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 3,
+    "coordinatesWGS84": [
+      121.4449609,
+      31.0356388
+    ],
+    "footprintAreaM2": 565.1,
+    "osmUrl": "https://www.openstreetmap.org/way/443577553",
+    "areaReferenceM2": null,
+    "access": [
+      -449.0,
+      -307.0
+    ],
+    "node": 218
+  },
+  {
+    "id": "w445063532",
+    "name": "资环楼",
+    "aliases": [
+      "资源与环境楼",
+      "资源与环境科学学院",
+      "地理科学学院",
+      "资环大楼",
+      "生态与环境科学学院",
+      "地理科学学院实验室",
+      "资环学院"
+    ],
+    "category": "科研",
+    "profile": "research",
+    "center": [
+      -366.63,
+      -138.47
+    ],
+    "height": 25.6,
+    "levels": 6,
+    "angle": 0.139018,
+    "description": "生态与环境科学学院办公教学场所，地理科学学院也在此设有实验室和机房。地理科学学院办公室在河口海岸大楼。",
+    "source": "https://sees.ecnu.edu.cn/41140/list.htm",
+    "osm": "w445063532",
+    "locationNote": "同一 OSM 轮廓的北区，南面与生科楼相接。",
+    "basis": "OSM 标注层数，按用途估算层高",
+    "shapeBasis": "联体建筑按校图分区，北段为资环楼",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4456897,
+      31.0341589
+    ],
+    "footprintAreaM2": 6831.5,
+    "osmUrl": "https://www.openstreetmap.org/way/445063532",
+    "areaReferenceM2": null,
+    "access": [
+      -443.37,
+      -182.64
+    ],
+    "node": 250
+  },
+  {
+    "id": "w445063532-life",
+    "name": "生科楼",
+    "aliases": [
+      "生物楼",
+      "生命科学学院",
+      "生命科学楼",
+      "生科院大楼",
+      "生科院"
+    ],
+    "category": "科研",
+    "profile": "research",
+    "center": [
+      -357.3,
+      -51.94
+    ],
+    "height": 21.7,
+    "levels": 5,
+    "angle": 0.196875,
+    "description": "资环楼以南的生命科学教学科研空间，两部分沿西侧连成一体。",
+    "source": "https://life.ecnu.edu.cn/18262/list.htm",
+    "osm": "w445063532",
+    "locationNote": "同一 OSM 轮廓的南区，分界为近似。",
+    "basis": "OSM 标注层数，按用途估算层高",
+    "shapeBasis": "按校方功能分区分割相连楼体，分界约为 z=-89 m",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4457875,
+      31.0333784
+    ],
+    "footprintAreaM2": 4612.7,
+    "osmUrl": "https://www.openstreetmap.org/way/445063532",
+    "areaReferenceM2": null,
+    "access": [
+      -337.87,
+      13.8
+    ],
+    "node": 533
+  },
+  {
+    "id": "w446630729",
+    "name": "体育馆西侧附楼",
+    "aliases": [],
+    "category": "服务",
+    "profile": "service",
+    "center": [
+      -88.46,
+      -394.92
+    ],
+    "height": 8.4,
+    "levels": 2,
+    "angle": 0.149673,
+    "description": "开放地图记录的附属建筑组，校方导览图未标注独立名称。",
+    "source": "https://www.openstreetmap.org/way/446630729",
+    "osm": "w446630729",
+    "locationNote": "生物实验室以东、体育馆西北方。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 3,
+    "coordinatesWGS84": [
+      121.4486034,
+      31.036472
+    ],
+    "footprintAreaM2": 826.9,
+    "osmUrl": "https://www.openstreetmap.org/way/446630729",
+    "areaReferenceM2": null,
+    "access": [
+      -51.28,
+      -403.01
+    ],
+    "node": 1734
+  },
+  {
+    "id": "w517197781",
+    "name": "生物实验室",
+    "aliases": [
+      "生物实验楼",
+      "华东师范大学生物实验室"
+    ],
+    "category": "科研",
+    "profile": "lab",
+    "center": [
+      -203.24,
+      -379.76
+    ],
+    "height": 9.8,
+    "levels": 2,
+    "angle": -0.139497,
+    "description": "铁路与河道之间的实验建筑，位于体育馆西北。校图未单独标注名称，此处沿用开放地图记录。",
+    "source": "https://www.openstreetmap.org/way/517197781",
+    "osm": "w517197781",
+    "locationNote": "实验 B 楼的河对岸，铁路以南。",
+    "basis": "OSM 标注层数，按用途估算层高",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4474011,
+      31.0363353
+    ],
+    "footprintAreaM2": 1522.8,
+    "osmUrl": "https://www.openstreetmap.org/way/517197781",
+    "areaReferenceM2": null,
+    "access": [
+      -174.65,
+      -370.81
+    ],
+    "node": 1177
+  },
+  {
+    "id": "w535583343",
+    "name": "光学大楼",
+    "aliases": [
+      "精密光谱",
+      "精谱",
+      "光学楼",
+      "理科实验大楼",
+      "精密光谱科学与技术高等研究院",
+      "精密光谱科学与技术国家重点实验室",
+      "精密光谱实验室",
+      "光谱楼",
+      "理科实验楼",
+      "光学大楼A座",
+      "LPS"
+    ],
+    "category": "科研",
+    "profile": "optics",
+    "center": [
+      -351.58,
+      -209.41
+    ],
+    "height": 24.7,
+    "levels": 6,
+    "angle": 0,
+    "description": "精密光谱科学与技术高等研究院及相关实验室位于此楼。大楼在西操场东侧，向南可到资环楼，向北是实验 D 楼。",
+    "source": "https://www.lps.ecnu.edu.cn/_t5993/35935/list.htm",
+    "osm": "w535583343",
+    "locationNote": "资环楼以北、实验 D 楼以南。",
+    "basis": "OSM 标注层数，按用途估算层高",
+    "shapeBasis": "OSM 定位，按公开实景重建体块与立面，细部近似",
+    "degree": 1,
+    "coordinatesWGS84": [
+      121.4458474,
+      31.0347987
+    ],
+    "footprintAreaM2": 5907.1,
+    "osmUrl": "https://www.openstreetmap.org/way/535583343",
+    "areaReferenceM2": 23817.2,
+    "access": [
+      -365.8,
+      -242.0
+    ],
+    "node": 479
+  },
+  {
+    "id": "w539852471",
+    "name": "河口海岸大楼 A 楼",
+    "aliases": [
+      "河口海岸楼A",
+      "河口海岸研究院",
+      "地理科学学院",
+      "空间人工智能学院",
+      "河口海岸大楼",
+      "河口海岸楼A座",
+      "河口海岸A楼",
+      "地科院",
+      "河口楼"
+    ],
+    "category": "科研",
+    "profile": "coast",
+    "center": [
+      -270.62,
+      625.74
+    ],
+    "height": 46.5,
+    "levels": 11,
+    "angle": -0.448828,
+    "description": "地理科学学院行政办公室和读书区在 A 楼六层，空间人工智能学院也在此办公。东侧可见尚义桥。",
+    "source": "https://geo.ecnu.edu.cn/ce/82/c42634a773762/page.htm",
+    "osm": "w539852471",
+    "locationNote": "校区西南角，靠近莲花南路和东川路。",
+    "basis": "OSM 标注层数，按用途估算层高",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4466956,
+      31.0272661
+    ],
+    "footprintAreaM2": 3053.2,
+    "osmUrl": "https://www.openstreetmap.org/way/539852471",
+    "areaReferenceM2": null,
+    "access": [
+      -262.0,
+      596.0
+    ],
+    "node": 802
+  },
+  {
+    "id": "w539852472",
+    "name": "河口海岸大楼 B 楼",
+    "aliases": [
+      "河口海岸楼B",
+      "河口海岸研究院",
+      "空间人工智能学院",
+      "河口海岸楼B座",
+      "河口海岸B楼",
+      "地理科学学院"
+    ],
+    "category": "科研",
+    "profile": "coast",
+    "center": [
+      -256.13,
+      682.66
+    ],
+    "height": 22.4,
+    "levels": 5,
+    "angle": -0.367114,
+    "description": "河口海岸大楼南侧楼栋，与 A 楼围成内院。这里设有地理与空间信息相关的研究办公空间。",
+    "source": "https://faculty.ecnu.edu.cn/_s52/xf2/main.psp",
+    "osm": "w539852472",
+    "locationNote": "河口海岸 A 楼南侧，靠近东川路。",
+    "basis": "OSM 标注层数，按用途估算层高",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4468474,
+      31.0267527
+    ],
+    "footprintAreaM2": 1766.9,
+    "osmUrl": "https://www.openstreetmap.org/way/539852472",
+    "areaReferenceM2": null,
+    "access": [
+      -210.22,
+      682.69
+    ],
+    "node": 1018
+  },
+  {
+    "id": "w541887328",
+    "name": "法学楼",
+    "aliases": [
+      "法学院",
+      "后勤楼",
+      "设备处",
+      "法学院楼",
+      "法律系"
+    ],
+    "category": "教学",
+    "profile": "law",
+    "center": [
+      -490.49,
+      -303.12
+    ],
+    "height": 16.8,
+    "levels": 4,
+    "angle": -0.174888,
+    "description": "法学院在此开展教学、研讨和学术活动。楼北临河，校医院在东侧，西操场在南面。",
+    "source": "https://law.ecnu.edu.cn/f6/69/c45055a718441/page.htm",
+    "osm": "w541887328",
+    "locationNote": "校图 23 号，区别于校图 3 号法商楼。",
+    "basis": "OSM 标注层数，按用途估算层高",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4443923,
+      31.0356439
+    ],
+    "footprintAreaM2": 1402.6,
+    "osmUrl": "https://www.openstreetmap.org/way/541887328",
+    "areaReferenceM2": null,
+    "access": [
+      -449.0,
+      -307.0
+    ],
+    "node": 218
+  },
+  {
+    "id": "w544282891",
+    "name": "图书馆",
+    "aliases": [
+      "闵行校区图书馆",
+      "闵行图书馆",
+      "图文信息中心",
+      "图书馆主楼",
+      "图书馆裙楼",
+      "图书馆大草坪",
+      "校图",
+      "library",
+      "图书馆大楼",
+      "图书馆主馆",
+      "图书馆主楼大厅",
+      "Library"
+    ],
+    "category": "文化",
+    "profile": "library",
+    "center": [
+      -178.76,
+      226.26
+    ],
+    "height": 52,
+    "levels": 12,
+    "angle": -0.317,
+    "description": "沿中央草坪向北，圆弧形玻璃主楼与向西敞开的裙楼围出入口。主楼 12 层、裙楼 4 层，总高 52 米，由同济大学建筑设计研究院设计。",
+    "source": "https://jjc.ecnu.edu.cn/a1/cb/c19424a238027/page.htm",
+    "osm": "w544282891",
+    "locationNote": "图书馆裙楼西南方，面向校园中轴。",
+    "basis": "校基建处公布主楼 12 层、裙楼 4 层，总高 52 米",
+    "shapeBasis": "OSM 定位，按公开实景重建体块与立面，细部近似",
+    "degree": 1,
+    "coordinatesWGS84": [
+      121.4476576,
+      31.0308692
+    ],
+    "footprintAreaM2": 9574.5,
+    "osmUrl": "https://www.openstreetmap.org/way/544282891",
+    "areaReferenceM2": 40377,
+    "access": [
+      -138.0,
+      226.0
+    ],
+    "node": 1337
+  },
+  {
+    "id": "w1165002247",
+    "name": "绿色化学材料大楼",
+    "aliases": [
+      "新化学楼",
+      "绿化楼",
+      "绿色化学",
+      "绿化学楼",
+      "绿色化学材料大楼南楼",
+      "绿色化学材料大楼北楼",
+      "绿色化学大楼",
+      "化学与分子工程学院"
+    ],
+    "category": "科研",
+    "profile": "greenchem",
+    "center": [
+      -117,
+      615
+    ],
+    "height": 46.5,
+    "levels": 10,
+    "angle": -0.317,
+    "description": "校园南部的新科研楼。两栋十层实验楼沿东川路平行布置，低层连体围合出入口空间。与樱桃河畔的化学楼分开建档。",
+    "source": "https://www.thepaper.cn/newsDetail_forward_32553603",
+    "osm": "w1165002247",
+    "locationNote": "地图出版后建成。OSM 轮廓覆盖建设用地，不能视为精确楼身。",
+    "basis": "两栋 10 层，按施工单位照片和实验楼层高估算",
+    "shapeBasis": "OSM 旧建设用地内，按竣工航拍重建南北双塔与裙房，边线估算",
+    "degree": 1,
+    "coordinatesWGS84": [
+      121.4483046,
+      31.027363
+    ],
+    "footprintAreaM2": 8735.5,
+    "osmUrl": "https://www.openstreetmap.org/way/1165002247",
+    "areaReferenceM2": null,
+    "access": [
+      -64.0,
+      594.0
+    ],
+    "node": 1646
+  },
+  {
+    "id": "w1580412780",
+    "name": "大零号湾文化艺术中心",
+    "aliases": [
+      "剧场",
+      "文化艺术中心",
+      "文化中心",
+      "大零号湾",
+      "艺术中心",
+      "大零号湾剧场",
+      "大剧场"
+    ],
+    "category": "文化",
+    "profile": "theatre",
+    "center": [
+      113.37,
+      -680.78
+    ],
+    "height": 25,
+    "levels": 4,
+    "angle": -0.276654,
+    "description": "剑川路与虹梅南路交会处的银色剧场，设有音乐会和舞台演出空间，建筑面积约 2.75 万平方米。",
+    "source": "https://www.ecnu.edu.cn/info/1094/64705.htm",
+    "osm": "w1580412780",
+    "locationNote": "校区东北角，铁路北侧。",
+    "basis": "开幕实拍的玻璃门厅、立柱和檐口比例估算，东向主立面据虹梅南路入口推定",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4507176,
+      31.0390503
+    ],
+    "footprintAreaM2": 7945.0,
+    "osmUrl": "https://www.openstreetmap.org/way/1580412780",
+    "areaReferenceM2": null,
+    "access": [
+      102.0,
+      -624.5
+    ],
+    "node": 2437
+  },
+  {
+    "id": "r3900454",
+    "name": "人文楼",
+    "aliases": [
+      "人文学院楼",
+      "文史楼",
+      "人文学院",
+      "中文系",
+      "中国语言文学系",
+      "历史学系",
+      "哲学系",
+      "文史哲楼",
+      "文史哲大楼",
+      "人文大楼"
+    ],
+    "category": "教学",
+    "profile": "humanities",
+    "center": [
+      79.61,
+      244.62
+    ],
+    "height": 17.4,
+    "levels": 4,
+    "angle": -0.260884,
+    "description": "院落和弧形东翼围成文史哲教学科研楼群。中文系等院系在此开展教学及学术活动。",
+    "source": "https://zhwx.ecnu.edu.cn/9d/f6/c28386a761334/page.htm",
+    "osm": "r3900454",
+    "locationNote": "图书馆前广场东侧，法商楼以北。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4503638,
+      31.0307036
+    ],
+    "footprintAreaM2": 4949.6,
+    "osmUrl": "https://www.openstreetmap.org/relation/3900454",
+    "areaReferenceM2": 17107,
+    "access": [
+      0.29,
+      256.3
+    ],
+    "node": 1980
+  },
+  {
+    "id": "r7102102",
+    "name": "法商楼",
+    "aliases": [
+      "法商学院",
+      "经济与管理学院",
+      "社会发展学院",
+      "法商北楼",
+      "法商南楼",
+      "政治与国际关系学院",
+      "法商学院楼"
+    ],
+    "category": "教学",
+    "profile": "finance",
+    "center": [
+      90.22,
+      349.7
+    ],
+    "height": 20.8,
+    "levels": 5,
+    "angle": -0.218923,
+    "description": "南北两翼以连廊相接。政治与国际关系学院在法商南楼设有办公室，法学院的法学楼则在西操场北侧。",
+    "source": "https://polis.ecnu.edu.cn/a/91",
+    "osm": "r7102102",
+    "locationNote": "外语楼与人文楼之间。",
+    "basis": "按社会发展学院北楼、南楼五层房间号推定，层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.450475,
+      31.0297559
+    ],
+    "footprintAreaM2": 3866.6,
+    "osmUrl": "https://www.openstreetmap.org/relation/7102102",
+    "areaReferenceM2": 14944,
+    "access": [
+      27.99,
+      354.35
+    ],
+    "node": 2141
+  },
+  {
+    "id": "r8209808",
+    "name": "信息楼",
+    "aliases": [
+      "信息科学技术学院",
+      "信息与电子工程学院",
+      "集成电路科学与工程学院",
+      "物理信息楼",
+      "通信与电子工程学院",
+      "信息大楼",
+      "电子系"
+    ],
+    "category": "科研",
+    "profile": "info",
+    "center": [
+      -246.81,
+      420.92
+    ],
+    "height": 21.4,
+    "levels": 5,
+    "angle": -0.270676,
+    "description": "信息与电子工程学院的教学科研场所。主体和东北侧斜向翼楼相接，向南可到物理楼。",
+    "source": "https://faculty.ecnu.edu.cn/_s15/yz/main.psp",
+    "osm": "r8209808",
+    "locationNote": "数统楼和物理楼之间。",
+    "basis": "按楼层与同类建筑层高估算",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4469449,
+      31.0291135
+    ],
+    "footprintAreaM2": 3220.5,
+    "osmUrl": "https://www.openstreetmap.org/relation/8209808",
+    "areaReferenceM2": 21305,
+    "access": [
+      -178.22,
+      388.59
+    ],
+    "node": 1162
+  },
+  {
+    "id": "r9119286",
+    "name": "河口海岸大楼裙楼",
+    "aliases": [
+      "河口海岸楼裙楼",
+      "河口海岸楼裙房",
+      "河口海岸裙楼"
+    ],
+    "category": "科研",
+    "profile": "coast",
+    "center": [
+      -264.85,
+      656.95
+    ],
+    "height": 9.6,
+    "levels": 2,
+    "angle": -0.373376,
+    "description": "低层翼楼位于 A、B 两栋楼之间，分列院落两侧。",
+    "source": "https://geo.ecnu.edu.cn/ce/82/c42634a773762/page.htm",
+    "osm": "r9119286",
+    "locationNote": "A、B 楼之间，两个低层体块。",
+    "basis": "OSM 标注层数，按用途估算层高",
+    "shapeBasis": "OSM 建筑外轮廓，分层、立面和屋顶近似",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.446756,
+      31.0269846
+    ],
+    "footprintAreaM2": 1101.0,
+    "osmUrl": "https://www.openstreetmap.org/relation/9119286",
+    "areaReferenceM2": null,
+    "access": [
+      -214.1,
+      653.81
+    ],
+    "node": 1001
+  },
+  {
+    "id": "southgate",
+    "name": "南门",
+    "aliases": [
+      "正门",
+      "东川路500号",
+      "东川路",
+      "南大门",
+      "校门",
+      "华东师范大学正门",
+      "主校门",
+      "东川路门",
+      "华师大南门",
+      "学校大门"
+    ],
+    "category": "校门",
+    "profile": "southgate",
+    "center": [
+      19,
+      659
+    ],
+    "height": 8.6,
+    "levels": 1,
+    "angle": -0.317,
+    "description": "东川路 500 号，校区正门。沿杏林路进入校园，可见中央草坪与图书馆。",
+    "source": "https://geo.ecnu.edu.cn/2c/a4/c43032a601252/page.htm",
+    "osm": null,
+    "locationNote": "东川路北侧，双向门道与南广场交界处。",
+    "basis": "按门洞、行人与邻近道路比例估算",
+    "shapeBasis": "校方导览与 OSM 路口定位，门体按照片或示意图估算",
+    "degree": 1,
+    "coordinatesWGS84": [
+      121.449729,
+      31.0269661
+    ],
+    "footprintAreaM2": 335.5,
+    "osmUrl": null,
+    "areaReferenceM2": null,
+    "access": [
+      -3.99,
+      665.14
+    ],
+    "node": 1955
+  },
+  {
+    "id": "westgate",
+    "name": "光华门",
+    "aliases": [
+      "西门",
+      "西大门",
+      "莲花南路5005号",
+      "牌楼",
+      "莲花南路门",
+      "华师大西门"
+    ],
+    "category": "校门",
+    "profile": "westgate",
+    "center": [
+      -456,
+      334
+    ],
+    "height": 11.8,
+    "levels": 1,
+    "angle": 1.208,
+    "description": "莲花南路 5005 号。2026 年更新后的西门以光华门为标志，穿过桥面与三孔牌楼可向图书馆方向前行。",
+    "source": "https://www.ecnu.edu.cn/info/1094/73052.htm",
+    "osm": null,
+    "locationNote": "莲花南路东侧，西门过河桥口。",
+    "basis": "按门洞、行人与邻近道路比例估算",
+    "shapeBasis": "校方导览与 OSM 路口定位，门体按照片或示意图估算",
+    "degree": 1,
+    "coordinatesWGS84": [
+      121.4447539,
+      31.0298974
+    ],
+    "footprintAreaM2": 149.9,
+    "osmUrl": null,
+    "areaReferenceM2": null,
+    "access": [
+      -446.65,
+      330.45
+    ],
+    "node": 233
+  },
+  {
+    "id": "eastgate",
+    "name": "大夏门",
+    "aliases": [
+      "东门",
+      "东大门",
+      "虹梅南路5777号",
+      "虹梅南路门",
+      "华师大东门"
+    ],
+    "category": "校门",
+    "profile": "eastgate",
+    "center": [
+      352,
+      -168
+    ],
+    "height": 6.3,
+    "levels": 1,
+    "angle": -1.884,
+    "description": "虹梅南路 5777 号。2021 年重建的大夏门以石柱和弧形铁艺门扇为特征。",
+    "source": "https://www.ecnu.edu.cn/info/1094/57963.htm",
+    "osm": null,
+    "locationNote": "虹梅南路西侧，与研究生公寓门分属不同地块。",
+    "basis": "按门洞、行人与邻近道路比例估算",
+    "shapeBasis": "校方导览与 OSM 路口定位，门体按照片或示意图估算",
+    "degree": 1,
+    "coordinatesWGS84": [
+      121.453217,
+      31.0344252
+    ],
+    "footprintAreaM2": 9.3,
+    "osmUrl": null,
+    "areaReferenceM2": null,
+    "access": [
+      349.7,
+      -175.3
+    ],
+    "node": 2788
+  },
+  {
+    "id": "northgate",
+    "name": "北门",
+    "aliases": [
+      "剑川路399号",
+      "北大门",
+      "剑川路门",
+      "华师大北门"
+    ],
+    "category": "校门",
+    "profile": "northgate",
+    "center": [
+      -117.8,
+      -673.8
+    ],
+    "height": 5.3,
+    "levels": 1,
+    "angle": 2.8,
+    "description": "剑川路 399 号，靠近本科生公寓和北侧文化设施。",
+    "source": "https://geo.ecnu.edu.cn/2c/a4/c43032a601252/page.htm",
+    "osm": null,
+    "locationNote": "本科生公寓 13 号楼东北侧。",
+    "basis": "按门洞、行人与邻近道路比例估算",
+    "shapeBasis": "校方导览与 OSM 路口定位，门体按照片或示意图估算",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.448296,
+      31.0389874
+    ],
+    "footprintAreaM2": 4.8,
+    "osmUrl": null,
+    "areaReferenceM2": null,
+    "access": [
+      -115.49,
+      -669.72
+    ],
+    "node": 1405
+  },
+  {
+    "id": "gradgate",
+    "name": "研究生公寓门",
+    "aliases": [
+      "研究生公寓大门",
+      "虹梅南路5800号",
+      "研公门",
+      "研究生宿舍门",
+      "研公西门"
+    ],
+    "category": "校门",
+    "profile": "gradgate",
+    "center": [
+      364,
+      -349.5
+    ],
+    "height": 4.6,
+    "levels": 1,
+    "angle": 1.45,
+    "description": "虹梅南路 5800 号，通往研究生公寓片区。",
+    "source": "https://geo.ecnu.edu.cn/2c/a4/c43032a601252/page.htm",
+    "osm": null,
+    "locationNote": "与大夏门隔虹梅南路，位于大夏门偏北处。",
+    "basis": "按门洞、行人与邻近道路比例估算",
+    "shapeBasis": "校方导览与 OSM 路口定位，门体按照片或示意图估算",
+    "degree": 2,
+    "coordinatesWGS84": [
+      121.4533428,
+      31.0360623
+    ],
+    "footprintAreaM2": 4.8,
+    "osmUrl": null,
+    "areaReferenceM2": null,
+    "access": [
+      365.0,
+      -350.0
+    ],
+    "node": 2804
+  }
+]

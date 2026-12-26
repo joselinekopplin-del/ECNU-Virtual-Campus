@@ -1,0 +1,20 @@
+{
+  "sites": 123,
+  "buildings": 87,
+  "accessible": 120,
+  "networkNodes": 3331,
+  "networkEdges": 3429,
+  "verifiedAliases": 21,
+  "allPairs": 7140,
+  "maxShortestDifferenceM": 0,
+  "longestRouteM": 2054.66,
+  "routeSamples": 135450,
+  "samplesAboveWater": 2104,
+  "maxStepM": 0.148,
+  "obstructions": 0,
+  "obstructionTypes": {},
+  "wallStops": 1128,
+  "mapBoundaryChecks": 4,
+  "bridgeHeightSamples": 5000,
+  "maxDeckSampleStepM": 0.148
+}

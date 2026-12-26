@@ -1,0 +1,39 @@
+{
+  "name": "ecnu-virtual-campus",
+  "version": "1.0.0",
+  "description": "ECNU Virtual Campus · 华东师范大学闵行校区",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "preview": "node scripts/serve.mjs",
+    "geo": "python scripts/prepare_geo.py",
+    "models": "node scripts/bake.mjs",
+    "test": "node --test tests/routes.test.mjs",
+    "check": "tsc --noEmit",
+    "format": "prettier --write src tests scripts/*.mjs scripts/*.ts vite.config.ts",
+    "audit:geometry": "node tests/site-audit.mjs",
+    "export:glb": "node scripts/export-campus.mjs",
+    "rebuild": "python scripts/rebuild.py"
+  },
+  "dependencies": {
+    "lucide": "0.544.0",
+    "meshoptimizer": "0.24.0",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.2.1",
+    "@gltf-transform/extensions": "^4.2.1",
+    "@gltf-transform/functions": "^4.2.1",
+    "@gpu-tex-enc/basis": "1.16.4",
+    "@playwright/test": "^1.56.0",
+    "@types/node": "^24.5.2",
+    "@types/three": "0.180.0",
+    "esbuild": "^0.25.10",
+    "playwright": "^1.56.0",
+    "prettier": "3.6.2",
+    "typescript": "~5.9.3",
+    "vite": "^7.1.7"
+  }
+}

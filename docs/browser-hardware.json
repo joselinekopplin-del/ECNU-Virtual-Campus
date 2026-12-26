@@ -1,0 +1,18 @@
+[
+  {
+    "name": "edge",
+    "version": "159.0.4402.78",
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vendor": "Google Inc. (NVIDIA)",
+    "maxTexture": 16384,
+    "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+  },
+  {
+    "name": "chrome",
+    "version": "159.0.8154.112",
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vendor": "Google Inc. (NVIDIA)",
+    "maxTexture": 16384,
+    "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+  }
+]

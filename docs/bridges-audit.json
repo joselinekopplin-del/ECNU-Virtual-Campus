@@ -1,0 +1,41 @@
+{
+  "decks": 50,
+  "bridgeObstacles": 178,
+  "bankObstacles": 24,
+  "edges": 3429,
+  "minimumClearanceM": 1.16927964729547,
+  "detail": [
+    {
+      "lod": 0,
+      "batches": 5,
+      "triangles": 51716,
+      "geometryBytes": 3941476,
+      "bridges": {
+        "samples": 8538,
+        "maxDifferenceM": 0.024708251822514085,
+        "rmsM": 0.0063995156751718366
+      },
+      "waterfront": {
+        "samples": 4406,
+        "headroomSamples": 801,
+        "maxDifferenceM": 0.028000003218650815
+      }
+    },
+    {
+      "lod": 1,
+      "batches": 18,
+      "triangles": 169344,
+      "geometryBytes": 13386392,
+      "bridges": {
+        "samples": 8538,
+        "maxDifferenceM": 0.024999985694885263,
+        "rmsM": 0.005935466937168867
+      },
+      "waterfront": {
+        "samples": 4406,
+        "headroomSamples": 801,
+        "maxDifferenceM": 0.028000003218650843
+      }
+    }
+  ]
+}

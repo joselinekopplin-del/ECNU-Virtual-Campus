@@ -1,0 +1,7 @@
+library 8251 far 32935 near
+physics 2392 far 15052 near
+optics 5016 far 24888 near
+southgate 3066 far 12014 near
+westgate 7074 far 36752 near
+union 4806 far 20948 near
+xiayu 3737 far 16909 near

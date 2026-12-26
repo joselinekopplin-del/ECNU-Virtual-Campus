@@ -1,0 +1,278 @@
+{
+  "scope": "仅列观察参考与地理依据。未把观察用的校方或第三方影像裁成贴图、导出为图库或打入 GLB。可直接展示的照片及条件另见 public/photos/index.json。",
+  "date": "2026-12-26",
+  "units": "m",
+  "originWgs84": [
+    121.44953,
+    31.03291
+  ],
+  "sourcePolicy": "OpenStreetMap contributors / ODbL 1.0，其他网页与图像由各原发布者保留相应权利。仅记录链接与独立观察结论。",
+  "sites": [
+    {
+      "location": "共同底图",
+      "title": "OpenStreetMap 贡献者",
+      "url": "https://www.openstreetmap.org/copyright",
+      "facts": "建筑位置、方向与边界。对应 OSM 要素见 inputs.json 和项目数据来源表。",
+      "use": "ODbL 1.0"
+    },
+    {
+      "location": "共同底图",
+      "title": "华东师范大学地理科学学院校图",
+      "url": "https://geo.ecnu.edu.cn/2c/a4/c43032a601252/page.htm",
+      "facts": "院楼与校门的平面关系及名称，尤其南门两侧展开的门翼、图书馆双体、光学大楼及物理楼的内院。",
+      "images": [
+        "https://geo.ecnu.edu.cn/_upload/article/images/be/35/357df8a14476b6bbe6d166d55864/bacb58b1-08d6-4aa2-aafb-517cd3e04772.jpg"
+      ],
+      "use": "仅观察、核实"
+    },
+    {
+      "location": "共同底图",
+      "title": "NCML 2025 会议手册第 10 页，印刷页 8",
+      "url": "https://www.ncml.org.cn/sites/2025/wp-content/uploads/sites/2/2025/11/NCML-2025%E4%BC%9A%E8%AE%AE%E6%89%8B%E5%86%8Clite-2.pdf#page=10",
+      "facts": "校园立体示意，用于交叉判断南门、物理楼与图书馆体块。图中绿色化学材料楼和新西门等并非最新状态。",
+      "use": "仅观察、核实"
+    },
+    {
+      "location": "共同底图",
+      "title": "学校 2024 年能源管理采购 H2024294 第 15 页",
+      "url": "https://cgxx.ecnu.edu.cn/cms/contentwh/download.htm?attachmentid=1887500682444bf79b17da998d14e331#page=15",
+      "facts": "图文信息中心 40377 平方米、物理楼 11392 平方米、理科实验楼 23817.20 平方米，仅校核体量，未据此认定单层尺寸。",
+      "use": "仅观察、核实"
+    },
+    {
+      "location": "library",
+      "title": "华东师范大学基建处，闵行图书馆",
+      "url": "https://jjc.ecnu.edu.cn/a1/cb/c19424a238027/page.htm",
+      "facts": "总高 52 米，12 层主楼与 4 层裙楼，建筑面积 40377 平方米。正面圆塔、错层格栅、幕墙椭圆装饰与石材立面。",
+      "images": [
+        "https://jjc.ecnu.edu.cn/_upload/article/images/9e/36/4787c0204a7095da2a3ec99975c3/2e344beb-9273-4a14-a251-843f89c527b7.jpg"
+      ],
+      "use": "仅观察、核实"
+    },
+    {
+      "location": "library",
+      "title": "图书馆，闵行图书馆布局",
+      "url": "https://lib.ecnu.edu.cn/gnbj_455/list.htm",
+      "facts": "以馆方平面示意对照圆塔、裙楼内凹面、连接部位和入口台阶。页面同时列出裙楼五楼图，基建处的统计口径为裙楼 4 层。",
+      "images": [
+        "https://lib.ecnu.edu.cn/_upload/article/images/12/f6/6be977524a7285533cb85cbbcf15/1ec5d7e0-2bdf-4b89-8a08-93786bc757a6.jpg",
+        "https://lib.ecnu.edu.cn/_upload/article/images/12/f6/6be977524a7285533cb85cbbcf15/b22dc57d-1bc7-412d-87b7-b56614332cf2.jpg",
+        "https://lib.ecnu.edu.cn/_upload/article/images/12/f6/6be977524a7285533cb85cbbcf15/c1736794-5304-45fb-8d42-32511085b79f.jpg",
+        "https://lib.ecnu.edu.cn/_upload/article/images/12/f6/6be977524a7285533cb85cbbcf15/aa45b340-57bc-4788-90a0-0b93a8a08e1b.jpg",
+        "https://lib.ecnu.edu.cn/_upload/article/images/12/f6/6be977524a7285533cb85cbbcf15/cd4bcd66-4c15-4741-9cd5-21b815f18de7.jpg"
+      ],
+      "use": "仅观察、核实"
+    },
+    {
+      "location": "library",
+      "title": "华东师范大学首页校园景观",
+      "url": "https://www.ecnu.edu.cn/index.htm",
+      "facts": "大草坪方向的正面环境。",
+      "images": [
+        "https://www.ecnu.edu.cn/images/tushuguanm.jpg"
+      ],
+      "use": "仅观察、核实"
+    },
+    {
+      "location": "library",
+      "title": "校英文网，Welcome to ECNU",
+      "url": "https://english.ecnu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbnewsid=1309&wbtreeid=1599",
+      "facts": "偏东的俯视外观、顶部格栅与中部玻璃门厅。",
+      "images": [
+        "https://english.ecnu.edu.cn/__local/8/F8/F7/EA3485343048E4A232941E7D4E4_DEDBBEC1_17441.jpg?e=.jpg"
+      ],
+      "use": "仅观察、核实"
+    },
+    {
+      "location": "library",
+      "title": "Wikimedia Commons 多视角实景",
+      "url": "https://commons.wikimedia.org/wiki/Category:East_China_Normal_University",
+      "facts": "六张实景对应 public/photos/index.json 中 library 前缀的图项，分别对照玻璃分格、侧面、内凹檐下、台阶与草坪。",
+      "use": "各图授权及改动见 docs/PHOTO_LICENSES.md"
+    },
+    {
+      "location": "physics",
+      "title": "华东师范大学物理学院，联系方式",
+      "url": "https://phy.ecnu.edu.cn/5833/list.htm",
+      "facts": "核实物理学院的当前地址为闵行区东川路 500 号物理楼。",
+      "use": "仅观察、核实"
+    },
+    {
+      "location": "physics",
+      "title": "物理与电子科学学院 2021 年名师工作室活动",
+      "url": "https://phy.ecnu.edu.cn/a7/57/c5681a370519/page.htm",
+      "facts": "正门照片可见圆柱、金色物理楼三字、深色玻璃门、蓝条及灰石台阶。仅据近景复原入口。",
+      "images": [
+        "https://phy.ecnu.edu.cn/_upload/article/images/b3/a5/50b9bd224a98ad1b8a3a597bcff6/ed5c2637-3655-421a-9b3b-92c7053f7210.jpg"
+      ],
+      "use": "仅观察、核实"
+    },
+    {
+      "location": "physics",
+      "title": "校信息公开，物理楼裙楼改造公告",
+      "url": "https://xxgk.ecnu.edu.cn/98/25/c11937a432165/page.htm",
+      "facts": "交叉核实物理楼裙楼是独立于光学大楼的物理楼组成部分。",
+      "use": "仅观察、核实"
+    },
+    {
+      "location": "physics",
+      "title": "华东师范大学教师名录，闵行物理楼 441 室",
+      "url": "https://faculty.ecnu.edu.cn/_s41/hm2/main.psp",
+      "facts": "可确认存在第四层，主楼四层、后部两层的整体体量仍属近似。",
+      "use": "仅观察、核实"
+    },
+    {
+      "location": "optics",
+      "title": "精密光谱科学与技术高等研究院，联系方式",
+      "url": "https://www.lps.ecnu.edu.cn/35935/list.htm",
+      "facts": "东川路 500 号光学大楼。",
+      "use": "仅观察、核实"
+    },
+    {
+      "location": "optics",
+      "title": "校内课题组联系方式及地图",
+      "url": "https://iphoton.ecnu.edu.cn/lxwm/list.htm",
+      "facts": "核实西操场东侧、资环楼北侧、实验 D 楼南侧的区位。",
+      "images": [
+        "https://iphoton.ecnu.edu.cn/_upload/article/images/6c/cd/bb707e724d15a67fbad4c7f9a79c/094f6585-f25b-4d46-b226-2ceb064a70b6.png"
+      ],
+      "use": "仅观察、核实"
+    },
+    {
+      "location": "optics",
+      "title": "保研通知网转载，光学大楼西南角实景",
+      "url": "https://www.baoyantongzhi.com/notice/detail/134087",
+      "facts": "目视核对中英文楼名、土褐色竖肋、深色横窗、白色挑出墙框与交错竖窗。",
+      "images": [
+        "https://ajqwsiasyqyi.sealosgzg.site/detail/image/download/87bde3005ab16e20893c0bbc.jpg"
+      ],
+      "use": "仅观察、核实"
+    },
+    {
+      "location": "optics",
+      "title": "学校樱花步道导览",
+      "url": "https://www.ecnu.edu.cn/info/1094/69110.htm",
+      "facts": "从北向南的导览立体图可见 B 翼北面大面积深色玻璃和两翼高度关系。",
+      "images": [
+        "https://www.ecnu.edu.cn/__local/6/1F/1C/D952923CD00F78F8C798B4B0D79_E484E9E8_F3F95.png"
+      ],
+      "use": "仅观察、核实"
+    },
+    {
+      "location": "optics",
+      "title": "高校教师名录，光学大楼 A513",
+      "url": "https://faculty.ecnu.edu.cn/_s29/lzh2/main.psp",
+      "facts": "可确认存在第五层。OSM 标注 6 层，立面可辨 5 个主要层次，另有屋面机房。",
+      "use": "仅观察、核实"
+    },
+    {
+      "location": "southgate",
+      "title": "上观号，2021 年 6 月校园导览",
+      "url": "https://sghexport.shobserver.com/html/baijiahao/2021/06/07/454047.html",
+      "facts": "南门正面浅色石墙、两侧各三个圆形深色嵌件、校名镏金字、黑灰色短墙、东川路 500 号、红花带和两侧灯杆。",
+      "images": [
+        "https://sghimages.shobserver.com/img/catch/2021/06/07/15080f20-0012-4c1e-a4b2-faf41960bb97.jpg"
+      ],
+      "use": "仅观察、核实"
+    },
+    {
+      "location": "westgate",
+      "title": "华东师范大学，光华门启用",
+      "url": "https://www.ecnu.edu.cn/info/1094/73052.htm",
+      "facts": "2026 年 9 月启用。两组航拍、典礼正面及牌楼中部细节，可辨棕红柱、青灰砖、三孔拱、白色洞口、斗拱、青筒瓦与知行合一题字。",
+      "images": [
+        "https://www.ecnu.edu.cn/__local/1/8D/4E/01EB0D4387D27164701F3E999B7_DD4B3715_4D50C.jpg",
+        "https://www.ecnu.edu.cn/__local/4/B7/E1/4A08963A91FB65AB053B16E11FD_9AD80861_29DC2.jpg",
+        "https://www.ecnu.edu.cn/__local/8/AC/87/9F7E0D81FAD564871237219144C_21FE0C42_25375.jpg",
+        "https://www.ecnu.edu.cn/__local/1/62/E7/12AAE6A3919F8C7E096911AA11E_7A4BCA21_4FABC.jpg"
+      ],
+      "use": "仅观察、核实"
+    },
+    {
+      "location": "westgate",
+      "title": "华东师范大学，改建前后对照",
+      "url": "https://www.ecnu.edu.cn/info/1426/73055.htm",
+      "facts": "校名石牌在外侧，三孔牌楼在桥的内侧，内外题字分别为格致诚正与知行合一。西门东望的航拍还可核对图书馆侧墙和塔顶。",
+      "images": [
+        "https://www.ecnu.edu.cn/__local/9/8D/24/9F3CF8ADA4CFAB0739CBA867C34_BC11424B_204031.png",
+        "https://www.ecnu.edu.cn/__local/C/B1/00/D9A7D988CF45D9D6F60E7A3AF36_644944FD_92120.png",
+        "https://www.ecnu.edu.cn/__local/9/38/11/01255A0D7D9161B658C28BE9B74_AB184C9B_46AEB.jpg"
+      ],
+      "use": "仅观察、核实"
+    },
+    {
+      "location": "union",
+      "title": "大学生活动中心轮廓",
+      "url": "https://www.openstreetmap.org/way/288190703",
+      "facts": "使用项目 OSM 快照中的 24 个轮廓点，保留长、短翼、室内庭院区域和后部弧形体的整体投影。",
+      "use": "ODbL 1.0"
+    },
+    {
+      "location": "xiayu",
+      "title": "夏雨厅轮廓",
+      "url": "https://www.openstreetmap.org/way/293675413",
+      "facts": "以 18 个轮廓点区分临水退台、弧形门厅和后勤区。校内资料明确保留原建筑结构。",
+      "use": "ODbL 1.0"
+    },
+    {
+      "location": "union, xiayu",
+      "title": "华东师范大学，航拍！闵行校区樱花步道",
+      "url": "https://www.ecnu.edu.cn/info/1099/55539.htm",
+      "facts": "2021 年 6 月 4 日发布。项目视频采样序号 001、004、037 至 041 及 050 可见两岸相对位置、屋顶斜坡、廊柱、临水玻璃和外台阶。视频发布早于夏雨厅修缮完成公告。",
+      "use": "仅观察、核实"
+    },
+    {
+      "location": "union",
+      "title": "上观号，航拍华东师大最美天台，还有星空和远方！",
+      "url": "https://sghexport.shobserver.com/html/baijiahao/2021/03/04/374082.html",
+      "facts": "2021 年 3 月公布屋顶花园改造情况。斜向、近垂直实景与鸟瞰方案共同确认长短翼之间关系、带花坛台阶、木平台、连桥和东侧报告厅。",
+      "images": [
+        "https://sghimages.shobserver.com/img/catch/2021/03/04/4c3a84f6-31cc-4806-a4e6-ddb234a8b782.gif",
+        "https://sghimages.shobserver.com/img/catch/2021/03/04/5fc73af4-6d27-45dc-87f5-db499d0be608.jpg",
+        "https://sghimages.shobserver.com/img/catch/2021/03/04/98f44b3a-180c-4f09-b355-3314252ea917.jpg",
+        "https://sghimages.shobserver.com/img/catch/2021/03/04/8fcece7d-857b-4cfa-9341-7635003aedc9.gif",
+        "https://sghimages.shobserver.com/img/catch/2021/03/04/35a71959-4c38-4d1e-9fdc-68481c5d9561.gif",
+        "https://sghimages.shobserver.com/img/catch/2021/03/04/e495f34f-aacf-4a7a-bdf0-1e7e0a055567.jpg",
+        "https://sghimages.shobserver.com/img/catch/2021/03/04/8d44214b-0545-4810-b84c-278eee554686.jpg",
+        "https://sghimages.shobserver.com/img/catch/2021/03/04/749155b9-a594-41c4-9e7d-d39568e94a76.jpg",
+        "https://sghimages.shobserver.com/img/catch/2021/03/04/87986f4c-97e6-4069-a006-b3912b6a8c01.gif",
+        "https://sghimages.shobserver.com/img/catch/2021/03/04/e24649ed-f0c6-4e81-891b-257fcd7d8b44.jpg",
+        "https://sghimages.shobserver.com/img/catch/2021/03/04/20b453f7-6bd6-49f8-a382-c451bac4a3d9.jpg",
+        "https://sghimages.shobserver.com/img/catch/2021/03/04/f5b61b38-fcfc-4831-93b1-af78dd6a0fc7.jpg",
+        "https://sghimages.shobserver.com/img/catch/2021/03/04/2c279090-72be-4f17-8a7b-6cd7d6a10434.jpg",
+        "https://sghimages.shobserver.com/img/catch/2021/03/04/7bc4e2f8-a44d-41f5-a442-85613b155781.jpg",
+        "https://sghimages.shobserver.com/img/catch/2021/03/04/01a17e5a-061b-4742-af36-ce555da4ccfd.jpg",
+        "https://sghimages.shobserver.com/img/catch/2021/03/04/b3265b0e-7ec4-401f-8717-3cc69af66b9a.jpg"
+      ],
+      "use": "仅观察、核实"
+    },
+    {
+      "location": "xiayu",
+      "title": "华东师范大学，夏雨厅修缮完工实拍",
+      "url": "https://www.ecnu.edu.cn/info/1094/57577.htm",
+      "facts": "2021 年 8 月 28 日发布。竣工照片与末尾效果图用于确认灰黄外墙、二层双跑楼梯、深灰格栅、低层横向玻璃和露台。未将效果图规划中的露台餐位当成已安装设施。",
+      "images": [
+        "https://www.ecnu.edu.cn/__local/2/65/07/33FEB28D88FAAD9FE41AFDDC1F6_79957769_A7C07.jpg",
+        "https://www.ecnu.edu.cn/__local/7/DF/E6/21D5CEADD4B5F303B3F9BD904E4_C86C1F77_91C90.jpg",
+        "https://www.ecnu.edu.cn/__local/F/D9/4B/4B4AAEEF8A69A0B3FD3B3D62530_847F3CDA_5D25E.gif",
+        "https://www.ecnu.edu.cn/__local/5/C0/F1/691C234CEB502D133D149464B63_5C5B0AC8_AED9D.jpg",
+        "https://www.ecnu.edu.cn/__local/B/E6/F1/3E4937725B14FCE77A0086F106B_3C490900_8C6A0.jpg",
+        "https://www.ecnu.edu.cn/__local/3/83/3D/2D0397F510B864193A4F0DB7B68_6353E519_922C6.jpg",
+        "https://www.ecnu.edu.cn/__local/A/25/6F/50D5766EEAC40DFAEC4EDAC16DB_8182F525_44714.jpg",
+        "https://www.ecnu.edu.cn/__local/0/63/F3/5BB93D98520DF4016F6EB194900_6C56838E_B3148.jpg",
+        "https://www.ecnu.edu.cn/__local/3/D8/B2/E6F77B104C78962AD19EE6E022E_F0E31D19_314E6.jpg"
+      ],
+      "use": "仅观察、核实"
+    },
+    {
+      "location": "union, xiayu",
+      "title": "华东师范大学，樱桃河步行路线与两岸景观",
+      "url": "https://www.ecnu.edu.cn/info/1094/69110.htm",
+      "facts": "2025 年学校导览的三维示意核对东操场、两岸建筑及桥梁相对方位。导览图楼体用色比较概括，门面细节优先参照修缮后照片。",
+      "images": [
+        "https://www.ecnu.edu.cn/__local/6/1F/1C/D952923CD00F78F8C798B4B0D79_E484E9E8_F3F95.png"
+      ],
+      "use": "仅观察、核实"
+    }
+  ]
+}

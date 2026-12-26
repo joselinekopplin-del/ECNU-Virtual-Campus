@@ -1,0 +1,28 @@
+{
+  "sizes": {
+    "1024x768": {
+      "warnings": [],
+      "errors": []
+    },
+    "390x844": {
+      "warnings": [],
+      "errors": []
+    },
+    "768x1024": {
+      "warnings": [],
+      "errors": []
+    },
+    "844x390": {
+      "warnings": [],
+      "errors": []
+    }
+  },
+  "log": [
+    "390x844 pass 0 errors 0 warnings",
+    "1024x768 pass 0 errors 0 warnings",
+    "768x1024 pass 0 errors 0 warnings",
+    "844x390 pass 0 errors 0 warnings"
+  ],
+  "test": "tests/touch.mjs",
+  "browser": "Chrome for Testing 159.0.8154.112 on Windows 11, touch emulation"
+}

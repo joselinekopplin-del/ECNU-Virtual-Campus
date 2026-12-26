@@ -1,0 +1,14 @@
+{
+  "runtime": "Windows Playwright WebKit",
+  "device": "1024 x 768 CSS pixels, touch emulation",
+  "browser": "27.2",
+  "renderer": "Apple GPU",
+  "load": true,
+  "steps": [
+    "图书馆",
+    "476 米\n步行约 7 分钟",
+    "walk"
+  ],
+  "warnings": [],
+  "errors": []
+}

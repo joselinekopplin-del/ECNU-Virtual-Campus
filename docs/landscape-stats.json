@@ -1,0 +1,12 @@
+{
+  "trees": 6739,
+  "shrubs": 2665,
+  "lamps": 764,
+  "streetFurniture": {
+    "sign": 56,
+    "bench": 254,
+    "bin": 155
+  },
+  "treeOrigin": "generated from corridor, shoreline and land cover rules",
+  "ambientOcclusion": "synthetic contact occlusion, local metric domain +/-1024 m"
+}

@@ -1,0 +1,5045 @@
+{
+  "version": "159.0.8154.112",
+  "count": 123,
+  "failure": [],
+  "offCentre": [
+    "westgate",
+    "blossom"
+  ],
+  "othersAtSightCentre": [],
+  "errors": [],
+  "warnings": [],
+  "result": [
+    {
+      "id": "w287716139",
+      "name": "春华阁",
+      "overview": {
+        "eye": [
+          473.69,
+          51.11,
+          -437.58
+        ],
+        "height": 4.556,
+        "range": 98.92259999999999,
+        "centreVisible": true,
+        "centreHit": "w287716139",
+        "blocked": "",
+        "span": [
+          1092,
+          505
+        ]
+      },
+      "near": {
+        "eye": [
+          442.4,
+          2.99,
+          -417.5
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w287716139",
+        "blocked": "",
+        "span": [
+          2798,
+          661
+        ]
+      },
+      "landing": [
+        420,
+        -417
+      ],
+      "legal": true
+    },
+    {
+      "id": "w287716140",
+      "name": "研究生公寓1、2号",
+      "overview": {
+        "eye": [
+          419.05,
+          63.32,
+          -538.79
+        ],
+        "height": 6.834000000000001,
+        "range": 120.02759999999999,
+        "centreVisible": true,
+        "centreHit": "w287716140",
+        "blocked": "",
+        "span": [
+          1001,
+          390
+        ]
+      },
+      "near": {
+        "eye": [
+          461.29,
+          2.99,
+          -484.95
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w287716140",
+        "blocked": "",
+        "span": [
+          4764,
+          1148
+        ]
+      },
+      "landing": [
+        462.92,
+        -471.58
+      ],
+      "legal": true
+    },
+    {
+      "id": "w287716141",
+      "name": "研究生公寓3、4号",
+      "overview": {
+        "eye": [
+          498.8,
+          64.83,
+          -539.01
+        ],
+        "height": 6.834000000000001,
+        "range": 123.22799999999994,
+        "centreVisible": true,
+        "centreHit": "w287716141",
+        "blocked": "",
+        "span": [
+          941,
+          501
+        ]
+      },
+      "near": {
+        "eye": [
+          580.14,
+          2.99,
+          -498.35
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w287716141",
+        "blocked": "",
+        "span": [
+          152416,
+          61507
+        ]
+      },
+      "landing": [
+        560.57,
+        -482.71
+      ],
+      "legal": true
+    },
+    {
+      "id": "w287716142",
+      "name": "研究生公寓5、6号",
+      "overview": {
+        "eye": [
+          608.27,
+          64.08,
+          -559.4
+        ],
+        "height": 6.834000000000001,
+        "range": 121.62779999999997,
+        "centreVisible": true,
+        "centreHit": "w287716142",
+        "blocked": "",
+        "span": [
+          974,
+          475
+        ]
+      },
+      "near": {
+        "eye": [
+          668.32,
+          2.99,
+          -515.87
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w287716142",
+        "blocked": "",
+        "span": [
+          4864,
+          1154
+        ]
+      },
+      "landing": [
+        666.29,
+        -495.43
+      ],
+      "legal": true
+    },
+    {
+      "id": "w287716143",
+      "name": "研究生公寓7号",
+      "overview": {
+        "eye": [
+          551.34,
+          59.15,
+          -327.73
+        ],
+        "height": 6.834000000000001,
+        "range": 111.15719999999996,
+        "centreVisible": true,
+        "centreHit": "w287716143",
+        "blocked": "",
+        "span": [
+          1037,
+          639
+        ]
+      },
+      "near": {
+        "eye": [
+          489.79,
+          2.99,
+          -389.76
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": false,
+        "centreHit": "w287716143",
+        "blocked": "",
+        "span": [
+          213516,
+          22929
+        ]
+      },
+      "landing": [
+        496,
+        -372
+      ],
+      "legal": true
+    },
+    {
+      "id": "w287716144",
+      "name": "研究生公寓8号",
+      "overview": {
+        "eye": [
+          636.86,
+          56.49,
+          -336.08
+        ],
+        "height": 6.834000000000001,
+        "range": 105.51240000000001,
+        "centreVisible": true,
+        "centreHit": "w287716144",
+        "blocked": "",
+        "span": [
+          1076,
+          596
+        ]
+      },
+      "near": {
+        "eye": [
+          594.01,
+          2.99,
+          -367.05
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w287716144",
+        "blocked": "",
+        "span": [
+          4075,
+          1108
+        ]
+      },
+      "landing": [
+        594.46,
+        -385.95
+      ],
+      "legal": true
+    },
+    {
+      "id": "w287716145",
+      "name": "研究生公寓9号",
+      "overview": {
+        "eye": [
+          748.83,
+          58.77,
+          -352.63
+        ],
+        "height": 6.834000000000001,
+        "range": 110.35079999999991,
+        "centreVisible": true,
+        "centreHit": "w287716145",
+        "blocked": "",
+        "span": [
+          1068,
+          639
+        ]
+      },
+      "near": {
+        "eye": [
+          694.69,
+          10.73,
+          -420.63
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w287716145",
+        "blocked": "",
+        "span": [
+          212554,
+          44822
+        ]
+      },
+      "landing": [
+        700,
+        -400
+      ],
+      "legal": true
+    },
+    {
+      "id": "w287716146",
+      "name": "研究生公寓14号",
+      "overview": {
+        "eye": [
+          432.38,
+          44.74,
+          -391.52
+        ],
+        "height": 6.834000000000001,
+        "range": 80.53920000000002,
+        "centreVisible": true,
+        "centreHit": "w287716146",
+        "blocked": "",
+        "span": [
+          941,
+          558
+        ]
+      },
+      "near": {
+        "eye": [
+          472.73,
+          2.99,
+          -357.9
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w287716146",
+        "blocked": "",
+        "span": [
+          3218,
+          1335
+        ]
+      },
+      "landing": [
+        461,
+        -343.5
+      ],
+      "legal": true
+    },
+    {
+      "id": "w287716147",
+      "name": "研究生公寓11号",
+      "overview": {
+        "eye": [
+          605.14,
+          42.85,
+          -349.88
+        ],
+        "height": 6.834000000000001,
+        "range": 76.51980000000002,
+        "centreVisible": true,
+        "centreHit": "w287716147",
+        "blocked": "",
+        "span": [
+          453,
+          729
+        ]
+      },
+      "near": {
+        "eye": [
+          518.75,
+          2.99,
+          -324.08
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w287716147",
+        "blocked": "",
+        "span": [
+          156355,
+          127786
+        ]
+      },
+      "landing": [
+        570.8,
+        -337.6
+      ],
+      "legal": true
+    },
+    {
+      "id": "w287716148",
+      "name": "研究生公寓12号",
+      "overview": {
+        "eye": [
+          676.34,
+          44.74,
+          -377.29
+        ],
+        "height": 6.834000000000001,
+        "range": 80.55179999999994,
+        "centreVisible": true,
+        "centreHit": "w287716148",
+        "blocked": "",
+        "span": [
+          643,
+          718
+        ]
+      },
+      "near": {
+        "eye": [
+          665.21,
+          2.99,
+          -350.48
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w287716148",
+        "blocked": "",
+        "span": [
+          787,
+          938
+        ]
+      },
+      "landing": [
+        643.79,
+        -360.82
+      ],
+      "legal": true
+    },
+    {
+      "id": "w287716149",
+      "name": "研究生公寓13号",
+      "overview": {
+        "eye": [
+          752.78,
+          42.46,
+          -357.06
+        ],
+        "height": 6.834000000000001,
+        "range": 75.70079999999992,
+        "centreVisible": true,
+        "centreHit": "w287716149",
+        "blocked": "",
+        "span": [
+          365,
+          732
+        ]
+      },
+      "near": {
+        "eye": [
+          702.57,
+          2.99,
+          -334.84
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w287716149",
+        "blocked": "",
+        "span": [
+          2605,
+          1182
+        ]
+      },
+      "landing": [
+        717.4,
+        -350.4
+      ],
+      "legal": true
+    },
+    {
+      "id": "w287716150",
+      "name": "研究生公寓15号",
+      "overview": {
+        "eye": [
+          470.47,
+          43.98,
+          -266.99
+        ],
+        "height": 6.834000000000001,
+        "range": 78.93899999999998,
+        "centreVisible": true,
+        "centreHit": "w287716150",
+        "blocked": "",
+        "span": [
+          779,
+          727
+        ]
+      },
+      "near": {
+        "eye": [
+          477.78,
+          2.99,
+          -316.4
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w287716150",
+        "blocked": "",
+        "span": [
+          1202,
+          1089
+        ]
+      },
+      "landing": [
+        493,
+        -296
+      ],
+      "legal": true
+    },
+    {
+      "id": "w287716151",
+      "name": "研究生公寓16号",
+      "overview": {
+        "eye": [
+          535.57,
+          43.61,
+          -293.72
+        ],
+        "height": 6.834000000000001,
+        "range": 78.14520000000012,
+        "centreVisible": true,
+        "centreHit": "w287716151",
+        "blocked": "",
+        "span": [
+          486,
+          745
+        ]
+      },
+      "near": {
+        "eye": [
+          560.64,
+          2.99,
+          -326.09
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": false,
+        "centreHit": "w287716151",
+        "blocked": "",
+        "span": [
+          1552,
+          1277
+        ]
+      },
+      "landing": [
+        567.6,
+        -311.8
+      ],
+      "legal": true
+    },
+    {
+      "id": "w287716152",
+      "name": "研究生公寓17号",
+      "overview": {
+        "eye": [
+          618.21,
+          43.99,
+          -286.07
+        ],
+        "height": 6.834000000000001,
+        "range": 78.95159999999996,
+        "centreVisible": true,
+        "centreHit": "w287716152",
+        "blocked": "",
+        "span": [
+          668,
+          733
+        ]
+      },
+      "near": {
+        "eye": [
+          625.93,
+          2.99,
+          -320.22
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w287716152",
+        "blocked": "",
+        "span": [
+          849,
+          930
+        ]
+      },
+      "landing": [
+        643.5,
+        -312
+      ],
+      "legal": true
+    },
+    {
+      "id": "w287716153",
+      "name": "教师之家",
+      "overview": {
+        "eye": [
+          523.05,
+          56.72,
+          -133.6
+        ],
+        "height": 7.82,
+        "range": 103.91220000000004,
+        "centreVisible": true,
+        "centreHit": "w287716153",
+        "blocked": "",
+        "span": [
+          819,
+          619
+        ]
+      },
+      "near": {
+        "eye": [
+          516.36,
+          2.99,
+          -171.04
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w287716153",
+        "blocked": "",
+        "span": [
+          2191,
+          1143
+        ]
+      },
+      "landing": [
+        493.8,
+        -186.2
+      ],
+      "legal": true
+    },
+    {
+      "id": "w287716154",
+      "name": "青年教师公寓13~15号",
+      "overview": {
+        "eye": [
+          524.9,
+          32.96,
+          -269.06
+        ],
+        "height": 5.78,
+        "range": 57.74580000000005,
+        "centreVisible": true,
+        "centreHit": "w287716154",
+        "blocked": "",
+        "span": [
+          768,
+          723
+        ]
+      },
+      "near": {
+        "eye": [
+          573.63,
+          2.99,
+          -268.27
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w287716154",
+        "blocked": "",
+        "span": [
+          2259,
+          1015
+        ]
+      },
+      "landing": [
+        553.83,
+        -257.67
+      ],
+      "legal": true
+    },
+    {
+      "id": "w287716155",
+      "name": "青年教师公寓10~12号",
+      "overview": {
+        "eye": [
+          594.21,
+          34.87,
+          -288.24
+        ],
+        "height": 5.78,
+        "range": 61.80299999999994,
+        "centreVisible": true,
+        "centreHit": "w287716155",
+        "blocked": "",
+        "span": [
+          943,
+          588
+        ]
+      },
+      "near": {
+        "eye": [
+          623.66,
+          2.99,
+          -272.89
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w287716155",
+        "blocked": "",
+        "span": [
+          2286,
+          861
+        ]
+      },
+      "landing": [
+        619.56,
+        -263.22
+      ],
+      "legal": true
+    },
+    {
+      "id": "w287716156",
+      "name": "青年教师公寓7~9号",
+      "overview": {
+        "eye": [
+          703.38,
+          31.06,
+          -294.53
+        ],
+        "height": 5.78,
+        "range": 53.71379999999999,
+        "centreVisible": true,
+        "centreHit": "w287716156",
+        "blocked": "",
+        "span": [
+          958,
+          610
+        ]
+      },
+      "near": {
+        "eye": [
+          707.15,
+          2.99,
+          -262.12
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w287716156",
+        "blocked": "",
+        "span": [
+          5054,
+          5512
+        ]
+      },
+      "landing": [
+        690.5,
+        -265.5
+      ],
+      "legal": true
+    },
+    {
+      "id": "w287716157",
+      "name": "青年教师公寓1~3号",
+      "overview": {
+        "eye": [
+          628.58,
+          32.68,
+          -191.96
+        ],
+        "height": 5.78,
+        "range": 57.1662,
+        "centreVisible": true,
+        "centreHit": "w287716157",
+        "blocked": "",
+        "span": [
+          667,
+          713
+        ]
+      },
+      "near": {
+        "eye": [
+          676.29,
+          2.99,
+          -193.1
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w287716157",
+        "blocked": "",
+        "span": [
+          2098,
+          853
+        ]
+      },
+      "landing": [
+        645.7,
+        -201.44
+      ],
+      "legal": true
+    },
+    {
+      "id": "w287716158",
+      "name": "青年教师公寓4~6号",
+      "overview": {
+        "eye": [
+          623.32,
+          32.14,
+          -164.79
+        ],
+        "height": 5.78,
+        "range": 56.01960000000005,
+        "centreVisible": true,
+        "centreHit": "w287716158",
+        "blocked": "",
+        "span": [
+          1044,
+          460
+        ]
+      },
+      "near": {
+        "eye": [
+          621.12,
+          2.99,
+          -187.51
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w287716158",
+        "blocked": "",
+        "span": [
+          2351,
+          1335
+        ]
+      },
+      "landing": [
+        607.62,
+        -198.57
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288190683",
+      "name": "第三教学楼",
+      "overview": {
+        "eye": [
+          -351.13,
+          45,
+          339.18
+        ],
+        "height": 7,
+        "range": 122.83729075488436,
+        "centreVisible": true,
+        "centreHit": "w288190683",
+        "blocked": "",
+        "span": [
+          1070,
+          308
+        ]
+      },
+      "near": {
+        "eye": [
+          -342.35,
+          2.15,
+          197.85
+        ],
+        "height": 4.65,
+        "range": 22.073740054644148,
+        "centreVisible": false,
+        "centreHit": "w288190683",
+        "blocked": "",
+        "span": [
+          8760499,
+          208180
+        ]
+      },
+      "landing": [
+        -348.63,
+        205.53
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288190684",
+      "name": "第四教学楼",
+      "overview": {
+        "eye": [
+          -425.1,
+          48,
+          78.5
+        ],
+        "height": 7,
+        "range": 114.48143954370946,
+        "centreVisible": true,
+        "centreHit": "w288190684",
+        "blocked": "",
+        "span": [
+          1129,
+          392
+        ]
+      },
+      "near": {
+        "eye": [
+          -342.44,
+          1.9,
+          197.51
+        ],
+        "height": 4.33,
+        "range": 22.133795426903177,
+        "centreVisible": true,
+        "centreHit": "w288190684",
+        "blocked": "",
+        "span": [
+          5936,
+          938
+        ]
+      },
+      "landing": [
+        -356.93,
+        184.55
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288190685",
+      "name": "化学楼",
+      "overview": {
+        "eye": [
+          -331.07,
+          70.39,
+          -85.4
+        ],
+        "height": 7.276,
+        "range": 134.1144,
+        "centreVisible": true,
+        "centreHit": "w288190685",
+        "blocked": "",
+        "span": [
+          1069,
+          406
+        ]
+      },
+      "near": {
+        "eye": [
+          -342.23,
+          2.99,
+          18.91
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": false,
+        "centreHit": "w288190685",
+        "blocked": "",
+        "span": [
+          30520,
+          11138
+        ]
+      },
+      "landing": [
+        -337.87,
+        13.8
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288190686",
+      "name": "实验D楼",
+      "overview": {
+        "eye": [
+          -390.62,
+          63.43,
+          -169.06
+        ],
+        "height": 7.514000000000001,
+        "range": 118.80539999999995,
+        "centreVisible": true,
+        "centreHit": "w288190686",
+        "blocked": "",
+        "span": [
+          848,
+          508
+        ]
+      },
+      "near": {
+        "eye": [
+          -339.25,
+          2.99,
+          -249.46
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": false,
+        "centreHit": "w288190686",
+        "blocked": "",
+        "span": [
+          40466,
+          11735
+        ]
+      },
+      "landing": [
+        -365.8,
+        -242
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288190687",
+      "name": "实验B楼",
+      "overview": {
+        "eye": [
+          -225.22,
+          59.48,
+          -138.62
+        ],
+        "height": 7.412000000000001,
+        "range": 110.62799999999999,
+        "centreVisible": true,
+        "centreHit": "w288190687",
+        "blocked": "",
+        "span": [
+          814,
+          640
+        ]
+      },
+      "near": {
+        "eye": [
+          -213.68,
+          2.99,
+          -171.88
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w288190687",
+        "blocked": "",
+        "span": [
+          2074,
+          1584
+        ]
+      },
+      "landing": [
+        -218.35,
+        -198.04
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288190688",
+      "name": "实验C楼",
+      "overview": {
+        "eye": [
+          -344.54,
+          54,
+          -230.74
+        ],
+        "height": 7.412000000000001,
+        "range": 98.99820000000003,
+        "centreVisible": true,
+        "centreHit": "w288190688",
+        "blocked": "",
+        "span": [
+          1160,
+          533
+        ]
+      },
+      "near": {
+        "eye": [
+          -298.77,
+          2.99,
+          -243.7
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w288190688",
+        "blocked": "",
+        "span": [
+          7336,
+          2688
+        ]
+      },
+      "landing": [
+        -287.06,
+        -248.9
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288190689",
+      "name": "实验A楼",
+      "overview": {
+        "eye": [
+          -283.47,
+          92.87,
+          -108.6
+        ],
+        "height": 7.616,
+        "range": 181.1502,
+        "centreVisible": true,
+        "centreHit": "w288190689",
+        "blocked": "",
+        "span": [
+          855,
+          636
+        ]
+      },
+      "near": {
+        "eye": [
+          -209.78,
+          2.99,
+          -154.89
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w288190689",
+        "blocked": "",
+        "span": [
+          3343,
+          1037
+        ]
+      },
+      "landing": [
+        -195.35,
+        -156.51
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288190690",
+      "name": "艺术楼",
+      "overview": {
+        "eye": [
+          -198.45,
+          58.83,
+          -55.05
+        ],
+        "height": 5.95,
+        "range": 112.36680000000001,
+        "centreVisible": true,
+        "centreHit": "w288190690",
+        "blocked": "",
+        "span": [
+          414,
+          618
+        ]
+      },
+      "near": {
+        "eye": [
+          -127.34,
+          2.99,
+          -104.43
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w288190690",
+        "blocked": "",
+        "span": [
+          2945,
+          1110
+        ]
+      },
+      "landing": [
+        -150.53,
+        -80.05
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288190691",
+      "name": "传播楼",
+      "overview": {
+        "eye": [
+          34.34,
+          68.88,
+          -188.36
+        ],
+        "height": 5.95,
+        "range": 133.72379999999998,
+        "centreVisible": true,
+        "centreHit": "w288190691",
+        "blocked": "",
+        "span": [
+          727,
+          490
+        ]
+      },
+      "near": {
+        "eye": [
+          9.94,
+          2.99,
+          -139.53
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w288190691",
+        "blocked": "",
+        "span": [
+          2254,
+          824
+        ]
+      },
+      "landing": [
+        5,
+        -134
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288190692",
+      "name": "第二教学楼",
+      "overview": {
+        "eye": [
+          18.61,
+          44,
+          146.31
+        ],
+        "height": 7,
+        "range": 126.9685000305194,
+        "centreVisible": true,
+        "centreHit": "w288190692",
+        "blocked": "",
+        "span": [
+          1242,
+          333
+        ]
+      },
+      "near": {
+        "eye": [
+          9.08,
+          1.86,
+          54.38
+        ],
+        "height": 4.23,
+        "range": 21.730220891652255,
+        "centreVisible": true,
+        "centreHit": "w288190692",
+        "blocked": "",
+        "span": [
+          11560,
+          1458
+        ]
+      },
+      "landing": [
+        7.6,
+        40.8
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288190693",
+      "name": "第一教学楼",
+      "overview": {
+        "eye": [
+          -46.4,
+          59,
+          47.74
+        ],
+        "height": 8,
+        "range": 124.17326604386308,
+        "centreVisible": true,
+        "centreHit": "w288190693",
+        "blocked": "",
+        "span": [
+          1516,
+          530
+        ]
+      },
+      "near": {
+        "eye": [
+          30.88,
+          2.05,
+          95.85
+        ],
+        "height": 3.86,
+        "range": 18.549601073877575,
+        "centreVisible": false,
+        "centreHit": "w288190693",
+        "blocked": "",
+        "span": [
+          7150,
+          1342
+        ]
+      },
+      "landing": [
+        32.98,
+        102.95
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288190696",
+      "name": "外语楼",
+      "overview": {
+        "eye": [
+          42,
+          36,
+          496
+        ],
+        "height": 7.7,
+        "range": 109.56132757501618,
+        "centreVisible": true,
+        "centreHit": "w288190696",
+        "blocked": "",
+        "span": [
+          848,
+          378
+        ]
+      },
+      "near": {
+        "eye": [
+          39.21,
+          2.8,
+          439.3
+        ],
+        "height": 8.8,
+        "range": 47.75981574503821,
+        "centreVisible": true,
+        "centreHit": "w288190696",
+        "blocked": "",
+        "span": [
+          942,
+          690
+        ]
+      },
+      "landing": [
+        97.25,
+        388.98
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288190697",
+      "name": "物理楼",
+      "overview": {
+        "eye": [
+          -157,
+          48,
+          575
+        ],
+        "height": 8.1,
+        "range": 116.34865706143754,
+        "centreVisible": true,
+        "centreHit": "w288190697",
+        "blocked": "",
+        "span": [
+          1415,
+          425
+        ]
+      },
+      "near": {
+        "eye": [
+          -192.77,
+          2.6,
+          520.22
+        ],
+        "height": 6,
+        "range": 27.213232075591392,
+        "centreVisible": true,
+        "centreHit": "w288190697",
+        "blocked": "",
+        "span": [
+          14859,
+          2804
+        ]
+      },
+      "landing": [
+        -192.94,
+        512.52
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288190699",
+      "name": "数统楼北楼",
+      "overview": {
+        "eye": [
+          -311.82,
+          61.38,
+          225.55
+        ],
+        "height": 5.848,
+        "range": 117.99899999999997,
+        "centreVisible": true,
+        "centreHit": "w288190699",
+        "blocked": "",
+        "span": [
+          921,
+          350
+        ]
+      },
+      "near": {
+        "eye": [
+          -288.77,
+          2.99,
+          291.15
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w288190699",
+        "blocked": "",
+        "span": [
+          3980,
+          1257
+        ]
+      },
+      "landing": [
+        -270.54,
+        288.79
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288190700",
+      "name": "数统楼南楼",
+      "overview": {
+        "eye": [
+          -163.39,
+          52.4,
+          321.9
+        ],
+        "height": 5.848,
+        "range": 98.90999999999997,
+        "centreVisible": true,
+        "centreHit": "w288190700",
+        "blocked": "",
+        "span": [
+          580,
+          603
+        ]
+      },
+      "near": {
+        "eye": [
+          -207.82,
+          2.99,
+          320.67
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": false,
+        "centreHit": "w288190700",
+        "blocked": "",
+        "span": [
+          7055,
+          1839
+        ]
+      },
+      "landing": [
+        -189.37,
+        348.38
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288190701",
+      "name": "行政办公楼",
+      "overview": {
+        "eye": [
+          57,
+          43,
+          598
+        ],
+        "height": 19,
+        "range": 104.79026672358458,
+        "centreVisible": true,
+        "centreHit": "w288190701",
+        "blocked": "",
+        "span": [
+          887,
+          636
+        ]
+      },
+      "near": {
+        "eye": [
+          126.44,
+          7,
+          587.53
+        ],
+        "height": 18,
+        "range": 63.78745958258571,
+        "centreVisible": true,
+        "centreHit": "w288190701",
+        "blocked": "",
+        "span": [
+          3339,
+          3155
+        ]
+      },
+      "landing": [
+        99.11,
+        556.29
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288190702",
+      "name": "体育馆",
+      "overview": {
+        "eye": [
+          -68,
+          67,
+          -230
+        ],
+        "height": 10,
+        "range": 166.07636797569967,
+        "centreVisible": true,
+        "centreHit": "w288190702",
+        "blocked": "",
+        "span": [
+          1017,
+          420
+        ]
+      },
+      "near": {
+        "eye": [
+          -26,
+          3.1,
+          -310
+        ],
+        "height": 7,
+        "range": 42.60528136276066,
+        "centreVisible": true,
+        "centreHit": "w288190702",
+        "blocked": "",
+        "span": [
+          36345,
+          7630
+        ]
+      },
+      "landing": [
+        14.16,
+        -310.71
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288190703",
+      "name": "大学生活动中心",
+      "overview": {
+        "eye": [
+          -60,
+          49,
+          -164
+        ],
+        "height": 6,
+        "range": 132.28378585450298,
+        "centreVisible": true,
+        "centreHit": "w288190703",
+        "blocked": "",
+        "span": [
+          1321,
+          356
+        ]
+      },
+      "near": {
+        "eye": [
+          -38.67,
+          14.31,
+          -212.27
+        ],
+        "height": 7,
+        "range": 58.29236656715869,
+        "centreVisible": true,
+        "centreHit": "w288190703",
+        "blocked": "",
+        "span": [
+          3538,
+          517
+        ]
+      },
+      "landing": [
+        10.6,
+        -314.4
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288190707",
+      "name": "冬月厅",
+      "overview": {
+        "eye": [
+          -280.89,
+          34.1,
+          -445.57
+        ],
+        "height": 4.692,
+        "range": 62.49600000000003,
+        "centreVisible": true,
+        "centreHit": "w288190707",
+        "blocked": "",
+        "span": [
+          907,
+          597
+        ]
+      },
+      "near": {
+        "eye": [
+          -307.51,
+          2.99,
+          -448.5
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w288190707",
+        "blocked": "",
+        "span": [
+          3870,
+          1370
+        ]
+      },
+      "landing": [
+        -306.15,
+        -430.45
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288190708",
+      "name": "学生共享空间",
+      "overview": {
+        "eye": [
+          -312.86,
+          38.19,
+          -549.29
+        ],
+        "height": 6.460000000000001,
+        "range": 67.42260000000006,
+        "centreVisible": true,
+        "centreHit": "w288190708",
+        "blocked": "",
+        "span": [
+          1025,
+          485
+        ]
+      },
+      "near": {
+        "eye": [
+          -354.92,
+          2.99,
+          -548.11
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w288190708",
+        "blocked": "",
+        "span": [
+          2994,
+          2071
+        ]
+      },
+      "landing": [
+        -332.92,
+        -514.23
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288194899",
+      "name": "本科生公寓7号楼",
+      "overview": {
+        "eye": [
+          -345.57,
+          43.6,
+          -497.4
+        ],
+        "height": 6.732000000000001,
+        "range": 78.33420000000002,
+        "centreVisible": true,
+        "centreHit": "w288194899",
+        "blocked": "",
+        "span": [
+          477,
+          832
+        ]
+      },
+      "near": {
+        "eye": [
+          -339.44,
+          2.99,
+          -563.53
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w288194899",
+        "blocked": "",
+        "span": [
+          2809,
+          1023
+        ]
+      },
+      "landing": [
+        -337.8,
+        -527.9
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288194903",
+      "name": "本科生公寓8号楼",
+      "overview": {
+        "eye": [
+          -353.66,
+          50.61,
+          -427.86
+        ],
+        "height": 6.732000000000001,
+        "range": 93.22740000000002,
+        "centreVisible": true,
+        "centreHit": "w288194903",
+        "blocked": "",
+        "span": [
+          536,
+          660
+        ]
+      },
+      "near": {
+        "eye": [
+          -285.62,
+          2.99,
+          -408.18
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w288194903",
+        "blocked": "",
+        "span": [
+          3997,
+          1780
+        ]
+      },
+      "landing": [
+        -310.32,
+        -444.62
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288194906",
+      "name": "本科生公寓9号楼",
+      "overview": {
+        "eye": [
+          -147.9,
+          47.2,
+          -574.18
+        ],
+        "height": 6.732000000000001,
+        "range": 85.995,
+        "centreVisible": true,
+        "centreHit": "w288194906",
+        "blocked": "",
+        "span": [
+          658,
+          661
+        ]
+      },
+      "near": {
+        "eye": [
+          -206.38,
+          2.99,
+          -570.13
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w288194906",
+        "blocked": "",
+        "span": [
+          286897,
+          322093
+        ]
+      },
+      "landing": [
+        -201.94,
+        -574.41
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288194907",
+      "name": "本科生公寓10号楼",
+      "overview": {
+        "eye": [
+          -211.3,
+          39.83,
+          -597.54
+        ],
+        "height": 6.732000000000001,
+        "range": 70.33320000000003,
+        "centreVisible": true,
+        "centreHit": "w288194907",
+        "blocked": "",
+        "span": [
+          1029,
+          514
+        ]
+      },
+      "near": {
+        "eye": [
+          -221.03,
+          2.99,
+          -561.37
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w288194907",
+        "blocked": "",
+        "span": [
+          5702,
+          2842
+        ]
+      },
+      "landing": [
+        -207.31,
+        -552.5
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288194908",
+      "name": "本科生公寓12号楼",
+      "overview": {
+        "eye": [
+          -126.58,
+          50.76,
+          -387.2
+        ],
+        "height": 6.732000000000001,
+        "range": 93.555,
+        "centreVisible": true,
+        "centreHit": "w288194908",
+        "blocked": "",
+        "span": [
+          624,
+          532
+        ]
+      },
+      "near": {
+        "eye": [
+          -223.65,
+          2.99,
+          -434.51
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w288194908",
+        "blocked": "",
+        "span": [
+          49227,
+          18508
+        ]
+      },
+      "landing": [
+        -183.76,
+        -422.04
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288194909",
+      "name": "本科生公寓11号楼",
+      "overview": {
+        "eye": [
+          -112.75,
+          41.35,
+          -515.31
+        ],
+        "height": 6.732000000000001,
+        "range": 73.55879999999999,
+        "centreVisible": true,
+        "centreHit": "w288194909",
+        "blocked": "",
+        "span": [
+          692,
+          684
+        ]
+      },
+      "near": {
+        "eye": [
+          -145,
+          2.99,
+          -517.02
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w288194909",
+        "blocked": "",
+        "span": [
+          1872,
+          1097
+        ]
+      },
+      "landing": [
+        -142.29,
+        -495.02
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288194910",
+      "name": "本科生公寓16号楼",
+      "overview": {
+        "eye": [
+          -46.34,
+          50.46,
+          -396.26
+        ],
+        "height": 6.732000000000001,
+        "range": 92.925,
+        "centreVisible": true,
+        "centreHit": "w288194910",
+        "blocked": "",
+        "span": [
+          674,
+          515
+        ]
+      },
+      "near": {
+        "eye": [
+          -121.76,
+          2.99,
+          -427.24
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w288194910",
+        "blocked": "",
+        "span": [
+          2732,
+          1310
+        ]
+      },
+      "landing": [
+        -93.82,
+        -434.39
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288194911",
+      "name": "本科生公寓19号楼",
+      "overview": {
+        "eye": [
+          4.15,
+          44.08,
+          -469.22
+        ],
+        "height": 6.732000000000001,
+        "range": 79.36739999999999,
+        "centreVisible": true,
+        "centreHit": "w288194911",
+        "blocked": "",
+        "span": [
+          942,
+          561
+        ]
+      },
+      "near": {
+        "eye": [
+          -37.01,
+          2.99,
+          -503.97
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w288194911",
+        "blocked": "",
+        "span": [
+          15647,
+          6682
+        ]
+      },
+      "landing": [
+        -23.72,
+        -510.45
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288194912",
+      "name": "本科生公寓20号楼",
+      "overview": {
+        "eye": [
+          -28,
+          50.16,
+          -548.65
+        ],
+        "height": 6.732000000000001,
+        "range": 92.2698,
+        "centreVisible": true,
+        "centreHit": "w288194912",
+        "blocked": "",
+        "span": [
+          992,
+          461
+        ]
+      },
+      "near": {
+        "eye": [
+          -2.01,
+          2.99,
+          -489.3
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": false,
+        "centreHit": "w288194912",
+        "blocked": "",
+        "span": [
+          5748,
+          5078
+        ]
+      },
+      "landing": [
+        -11.94,
+        -481.4
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288194913",
+      "name": "本科生公寓21号楼",
+      "overview": {
+        "eye": [
+          -18.56,
+          44.99,
+          -509.52
+        ],
+        "height": 6.732000000000001,
+        "range": 81.2952,
+        "centreVisible": true,
+        "centreHit": "w288194913",
+        "blocked": "",
+        "span": [
+          597,
+          681
+        ]
+      },
+      "near": {
+        "eye": [
+          0.04,
+          2.99,
+          -561.25
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w288194913",
+        "blocked": "",
+        "span": [
+          1390,
+          952
+        ]
+      },
+      "landing": [
+        9.95,
+        -537.71
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288194914",
+      "name": "本科生公寓22号楼",
+      "overview": {
+        "eye": [
+          13.94,
+          50.77,
+          -546
+        ],
+        "height": 6.732000000000001,
+        "range": 93.56760000000001,
+        "centreVisible": true,
+        "centreHit": "w288194914",
+        "blocked": "",
+        "span": [
+          825,
+          544
+        ]
+      },
+      "near": {
+        "eye": [
+          40.55,
+          2.99,
+          -503.75
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w288194914",
+        "blocked": "",
+        "span": [
+          30145,
+          14255
+        ]
+      },
+      "landing": [
+        57.97,
+        -494.9
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288194915",
+      "name": "学生发展空间",
+      "overview": {
+        "eye": [
+          -429.67,
+          36.92,
+          -443.81
+        ],
+        "height": 6.392,
+        "range": 64.86480000000002,
+        "centreVisible": true,
+        "centreHit": "w288194915",
+        "blocked": "",
+        "span": [
+          735,
+          780
+        ]
+      },
+      "near": {
+        "eye": [
+          -466.4,
+          2.99,
+          -451.24
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w288194915",
+        "blocked": "",
+        "span": [
+          2241,
+          2080
+        ]
+      },
+      "landing": [
+        -450.55,
+        -456.61
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288194917",
+      "name": "冬日厅",
+      "overview": {
+        "eye": [
+          -439.36,
+          31.59,
+          -457.76
+        ],
+        "height": 4.692,
+        "range": 57.15360000000002,
+        "centreVisible": true,
+        "centreHit": "w288194917",
+        "blocked": "",
+        "span": [
+          844,
+          785
+        ]
+      },
+      "near": {
+        "eye": [
+          -410.89,
+          2.99,
+          -419.21
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w288194917",
+        "blocked": "",
+        "span": [
+          1916,
+          690
+        ]
+      },
+      "landing": [
+        -434,
+        -437.33
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288194918",
+      "name": "本科生公寓1号楼",
+      "overview": {
+        "eye": [
+          -652.8,
+          35.58,
+          -457.88
+        ],
+        "height": 6.732000000000001,
+        "range": 61.29900000000011,
+        "centreVisible": true,
+        "centreHit": "w288194918",
+        "blocked": "",
+        "span": [
+          672,
+          856
+        ]
+      },
+      "near": {
+        "eye": [
+          -673.31,
+          2.99,
+          -419.66
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w288194918",
+        "blocked": "",
+        "span": [
+          22363,
+          27405
+        ]
+      },
+      "landing": [
+        -658,
+        -435
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288194919",
+      "name": "本科生公寓2号楼",
+      "overview": {
+        "eye": [
+          -729.89,
+          38.62,
+          -393.21
+        ],
+        "height": 6.732000000000001,
+        "range": 67.75019999999998,
+        "centreVisible": true,
+        "centreHit": "w288194919",
+        "blocked": "",
+        "span": [
+          699,
+          755
+        ]
+      },
+      "near": {
+        "eye": [
+          -686.82,
+          2.99,
+          -394.33
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w288194919",
+        "blocked": "",
+        "span": [
+          4430,
+          2619
+        ]
+      },
+      "landing": [
+        -697.14,
+        -386.43
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288194920",
+      "name": "本科生公寓3号楼",
+      "overview": {
+        "eye": [
+          -549.84,
+          44.39,
+          -421.21
+        ],
+        "height": 6.732000000000001,
+        "range": 80.02259999999998,
+        "centreVisible": true,
+        "centreHit": "w288194920",
+        "blocked": "",
+        "span": [
+          659,
+          650
+        ]
+      },
+      "near": {
+        "eye": [
+          -608.16,
+          2.99,
+          -416.21
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w288194920",
+        "blocked": "",
+        "span": [
+          15647,
+          7922
+        ]
+      },
+      "landing": [
+        -594.5,
+        -425.75
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288194921",
+      "name": "本科生公寓4号楼",
+      "overview": {
+        "eye": [
+          -549.36,
+          45.3,
+          -427.16
+        ],
+        "height": 6.732000000000001,
+        "range": 81.9504000000001,
+        "centreVisible": true,
+        "centreHit": "w288194921",
+        "blocked": "",
+        "span": [
+          582,
+          672
+        ]
+      },
+      "near": {
+        "eye": [
+          -609.8,
+          2.99,
+          -408.93
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w288194921",
+        "blocked": "",
+        "span": [
+          6230,
+          2960
+        ]
+      },
+      "landing": [
+        -572,
+        -395
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288194922",
+      "name": "本科生公寓5号楼",
+      "overview": {
+        "eye": [
+          -559.59,
+          51.07,
+          -388.51
+        ],
+        "height": 6.732000000000001,
+        "range": 94.21020000000004,
+        "centreVisible": true,
+        "centreHit": "w288194922",
+        "blocked": "",
+        "span": [
+          917,
+          548
+        ]
+      },
+      "near": {
+        "eye": [
+          -540.35,
+          2.99,
+          -436.65
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w288194922",
+        "blocked": "",
+        "span": [
+          4379,
+          1630
+        ]
+      },
+      "landing": [
+        -560.78,
+        -432.67
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288194923",
+      "name": "本科生公寓6号楼",
+      "overview": {
+        "eye": [
+          -613.05,
+          54.11,
+          -379.23
+        ],
+        "height": 6.732000000000001,
+        "range": 100.67399999999998,
+        "centreVisible": true,
+        "centreHit": "w288194923",
+        "blocked": "",
+        "span": [
+          484,
+          646
+        ]
+      },
+      "near": {
+        "eye": [
+          -539.81,
+          2.99,
+          -365.46
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w288194923",
+        "blocked": "",
+        "span": [
+          3034,
+          1365
+        ]
+      },
+      "landing": [
+        -569.75,
+        -401.25
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288194924",
+      "name": "秋实阁",
+      "overview": {
+        "eye": [
+          -282.46,
+          47.41,
+          356
+        ],
+        "height": 3.5020000000000007,
+        "range": 93.29040000000002,
+        "centreVisible": true,
+        "centreHit": "w288194924",
+        "blocked": "",
+        "span": [
+          958,
+          369
+        ]
+      },
+      "near": {
+        "eye": [
+          -322.14,
+          2.99,
+          381.87
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w288194924",
+        "blocked": "",
+        "span": [
+          3518,
+          611
+        ]
+      },
+      "landing": [
+        -325.78,
+        385.38
+      ],
+      "legal": true
+    },
+    {
+      "id": "w293675409",
+      "name": "东操场看台",
+      "overview": {
+        "eye": [
+          255,
+          39,
+          -302
+        ],
+        "height": 5,
+        "range": 120.05303203168171,
+        "centreVisible": true,
+        "centreHit": "w293675409",
+        "blocked": "",
+        "span": [
+          1087,
+          307
+        ]
+      },
+      "near": {
+        "eye": [
+          211,
+          4,
+          -325
+        ],
+        "height": 5,
+        "range": 65.64351072269064,
+        "centreVisible": true,
+        "centreHit": "w293675409",
+        "blocked": "",
+        "span": [
+          2375,
+          440
+        ]
+      },
+      "landing": [
+        137,
+        -319
+      ],
+      "legal": true
+    },
+    {
+      "id": "w293675413",
+      "name": "夏雨厅",
+      "overview": {
+        "eye": [
+          37,
+          28,
+          -99
+        ],
+        "height": 6,
+        "range": 104.78549517943787,
+        "centreVisible": true,
+        "centreHit": "w293675413",
+        "blocked": "",
+        "span": [
+          733,
+          310
+        ]
+      },
+      "near": {
+        "eye": [
+          69,
+          6,
+          -121
+        ],
+        "height": 7,
+        "range": 44.56455991031438,
+        "centreVisible": true,
+        "centreHit": "w293675413",
+        "blocked": "",
+        "span": [
+          1364,
+          507
+        ]
+      },
+      "landing": [
+        89,
+        -139
+      ],
+      "legal": true
+    },
+    {
+      "id": "w293675414",
+      "name": "西门附属用房",
+      "overview": {
+        "eye": [
+          -458.2,
+          20.34,
+          329.3
+        ],
+        "height": 1.36,
+        "range": 40.32,
+        "centreVisible": true,
+        "centreHit": "w293675414",
+        "blocked": "",
+        "span": [
+          370,
+          301
+        ]
+      },
+      "near": {
+        "eye": [
+          -458.78,
+          1.94,
+          366.65
+        ],
+        "height": 2.28,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w293675414",
+        "blocked": "",
+        "span": [
+          644,
+          182
+        ]
+      },
+      "landing": [
+        -440.52,
+        340.96
+      ],
+      "legal": true
+    },
+    {
+      "id": "w305096510",
+      "name": "本科生公寓15号楼",
+      "overview": {
+        "eye": [
+          -61.88,
+          39.25,
+          -458.66
+        ],
+        "height": 6.732000000000001,
+        "range": 69.0984,
+        "centreVisible": true,
+        "centreHit": "w305096510",
+        "blocked": "",
+        "span": [
+          747,
+          682
+        ]
+      },
+      "near": {
+        "eye": [
+          -116.22,
+          2.99,
+          -482.85
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w305096510",
+        "blocked": "",
+        "span": [
+          36921,
+          13185
+        ]
+      },
+      "landing": [
+        -96.53,
+        -490.4
+      ],
+      "legal": true
+    },
+    {
+      "id": "w406357877",
+      "name": "本科生公寓13号楼",
+      "overview": {
+        "eye": [
+          -103.08,
+          50.16,
+          -694.22
+        ],
+        "height": 6.732000000000001,
+        "range": 92.2698,
+        "centreVisible": true,
+        "centreHit": "w406357877",
+        "blocked": "",
+        "span": [
+          806,
+          649
+        ]
+      },
+      "near": {
+        "eye": [
+          -101.34,
+          2.99,
+          -655.3
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w406357877",
+        "blocked": "",
+        "span": [
+          1190,
+          1052
+        ]
+      },
+      "landing": [
+        -110.35,
+        -658.32
+      ],
+      "legal": true
+    },
+    {
+      "id": "w406357878",
+      "name": "本科生公寓14号楼",
+      "overview": {
+        "eye": [
+          -196.88,
+          49.55,
+          -533.68
+        ],
+        "height": 6.732000000000001,
+        "range": 90.98459999999999,
+        "centreVisible": true,
+        "centreHit": "w406357878",
+        "blocked": "",
+        "span": [
+          700,
+          622
+        ]
+      },
+      "near": {
+        "eye": [
+          -186.26,
+          2.99,
+          -566.47
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w406357878",
+        "blocked": "",
+        "span": [
+          1612,
+          1270
+        ]
+      },
+      "landing": [
+        -171,
+        -574.55
+      ],
+      "legal": true
+    },
+    {
+      "id": "w443577553",
+      "name": "校医院",
+      "overview": {
+        "eye": [
+          -483.68,
+          29.63,
+          -297.64
+        ],
+        "height": 4.216,
+        "range": 53.99100000000003,
+        "centreVisible": true,
+        "centreHit": "w443577553",
+        "blocked": "",
+        "span": [
+          1049,
+          384
+        ]
+      },
+      "near": {
+        "eye": [
+          -454.24,
+          2.99,
+          -269.69
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w443577553",
+        "blocked": "",
+        "span": [
+          1174,
+          780
+        ]
+      },
+      "landing": [
+        -449,
+        -307
+      ],
+      "legal": true
+    },
+    {
+      "id": "w445063532",
+      "name": "资环楼",
+      "overview": {
+        "eye": [
+          -500.21,
+          86.45,
+          -164.4
+        ],
+        "height": 8.704,
+        "range": 165.19860000000003,
+        "centreVisible": true,
+        "centreHit": "w445063532",
+        "blocked": "",
+        "span": [
+          911,
+          678
+        ]
+      },
+      "near": {
+        "eye": [
+          -455.35,
+          3.98,
+          -134.64
+        ],
+        "height": 6.15,
+        "range": 32,
+        "centreVisible": true,
+        "centreHit": "w445063532",
+        "blocked": "",
+        "span": [
+          3035,
+          935
+        ]
+      },
+      "landing": [
+        -443.37,
+        -182.64
+      ],
+      "legal": true
+    },
+    {
+      "id": "w445063532-life",
+      "name": "生科楼",
+      "overview": {
+        "eye": [
+          -276.54,
+          79.44,
+          58.16
+        ],
+        "height": 7.378,
+        "range": 153.1152,
+        "centreVisible": true,
+        "centreHit": "w445063532-life",
+        "blocked": "",
+        "span": [
+          821,
+          675
+        ]
+      },
+      "near": {
+        "eye": [
+          -356.64,
+          3.98,
+          -18.01
+        ],
+        "height": 6.15,
+        "range": 32,
+        "centreVisible": false,
+        "centreHit": "w445063532-life",
+        "blocked": "",
+        "span": [
+          38898,
+          12386
+        ]
+      },
+      "landing": [
+        -337.87,
+        13.8
+      ],
+      "legal": true
+    },
+    {
+      "id": "w446630729",
+      "name": "体育馆西侧附楼",
+      "overview": {
+        "eye": [
+          -32.81,
+          39.15,
+          -427.91
+        ],
+        "height": 2.8560000000000003,
+        "range": 77.112,
+        "centreVisible": true,
+        "centreHit": "w446630729",
+        "blocked": "",
+        "span": [
+          589,
+          594
+        ]
+      },
+      "near": {
+        "eye": [
+          -89.84,
+          2.99,
+          -377.2
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": false,
+        "centreHit": "w446630729",
+        "blocked": "",
+        "span": [
+          44840,
+          17618
+        ]
+      },
+      "landing": [
+        -51.28,
+        -403.01
+      ],
+      "legal": true
+    },
+    {
+      "id": "w517197781",
+      "name": "生物实验室",
+      "overview": {
+        "eye": [
+          -89.71,
+          65.29,
+          -375.62
+        ],
+        "height": 3.3320000000000003,
+        "range": 131.64480000000003,
+        "centreVisible": true,
+        "centreHit": "w517197781",
+        "blocked": "",
+        "span": [
+          365,
+          537
+        ]
+      },
+      "near": {
+        "eye": [
+          -147.2,
+          2.99,
+          -367.02
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "w517197781",
+        "blocked": "",
+        "span": [
+          1744,
+          686
+        ]
+      },
+      "landing": [
+        -174.65,
+        -370.81
+      ],
+      "legal": true
+    },
+    {
+      "id": "w535583343",
+      "name": "光学大楼",
+      "overview": {
+        "eye": [
+          -489,
+          31,
+          -202
+        ],
+        "height": 11.4,
+        "range": 111.29312647239273,
+        "centreVisible": true,
+        "centreHit": "w535583343",
+        "blocked": "",
+        "span": [
+          713,
+          431
+        ]
+      },
+      "near": {
+        "eye": [
+          -436.6,
+          4.2,
+          -194.75
+        ],
+        "height": 7.6,
+        "range": 39.19897957855537,
+        "centreVisible": true,
+        "centreHit": "w535583343",
+        "blocked": "",
+        "span": [
+          2214,
+          1339
+        ]
+      },
+      "landing": [
+        -373.4,
+        -242
+      ],
+      "legal": true
+    },
+    {
+      "id": "w539852471",
+      "name": "河口海岸大楼 A 楼",
+      "overview": {
+        "eye": [
+          -376,
+          53,
+          693
+        ],
+        "height": 18,
+        "range": 129.82238635921001,
+        "centreVisible": true,
+        "centreHit": "w539852471",
+        "blocked": "",
+        "span": [
+          518,
+          639
+        ]
+      },
+      "near": {
+        "eye": [
+          -243,
+          5,
+          565
+        ],
+        "height": 14,
+        "range": 67.3291318821207,
+        "centreVisible": true,
+        "centreHit": "w539852471",
+        "blocked": "",
+        "span": [
+          1685,
+          1975
+        ]
+      },
+      "landing": [
+        -262,
+        596
+      ],
+      "legal": true
+    },
+    {
+      "id": "w539852472",
+      "name": "河口海岸大楼 B 楼",
+      "overview": {
+        "eye": [
+          -376,
+          53,
+          693
+        ],
+        "height": 18,
+        "range": 125.302563820538,
+        "centreVisible": true,
+        "centreHit": "w539852472",
+        "blocked": "",
+        "span": [
+          418,
+          428
+        ]
+      },
+      "near": {
+        "eye": [
+          -201.38,
+          23.98,
+          577.78
+        ],
+        "height": 14,
+        "range": 118.73193546809551,
+        "centreVisible": true,
+        "centreHit": "w539852472",
+        "blocked": "",
+        "span": [
+          634,
+          301
+        ]
+      },
+      "landing": [
+        -210.22,
+        682.69
+      ],
+      "legal": true
+    },
+    {
+      "id": "w541887328",
+      "name": "法学楼",
+      "overview": {
+        "eye": [
+          -419.75,
+          49.49,
+          -340.97
+        ],
+        "height": 5.712000000000001,
+        "range": 93.02580000000005,
+        "centreVisible": true,
+        "centreHit": "w541887328",
+        "blocked": "",
+        "span": [
+          572,
+          731
+        ]
+      },
+      "near": {
+        "eye": [
+          -481.23,
+          2.99,
+          -298.13
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": false,
+        "centreHit": "w541887328",
+        "blocked": "",
+        "span": [
+          8125,
+          6355
+        ]
+      },
+      "landing": [
+        -449,
+        -314
+      ],
+      "legal": true
+    },
+    {
+      "id": "w544282891",
+      "name": "图书馆",
+      "overview": {
+        "eye": [
+          -66.6,
+          49,
+          314.71
+        ],
+        "height": 18,
+        "range": 146.85366866374162,
+        "centreVisible": true,
+        "centreHit": "w544282891",
+        "blocked": "",
+        "span": [
+          1098,
+          574
+        ]
+      },
+      "near": {
+        "eye": [
+          -106.58,
+          4.9,
+          276.25
+        ],
+        "height": 16,
+        "range": 81.41381946573932,
+        "centreVisible": true,
+        "centreHit": "",
+        "blocked": "",
+        "span": [
+          2309,
+          1206
+        ]
+      },
+      "landing": [
+        -138,
+        226
+      ],
+      "legal": true
+    },
+    {
+      "id": "w1165002247",
+      "name": "绿色化学材料大楼",
+      "overview": {
+        "eye": [
+          34.56,
+          75,
+          730.51
+        ],
+        "height": 16,
+        "range": 199.48433522459854,
+        "centreVisible": true,
+        "centreHit": "w1165002247",
+        "blocked": "",
+        "span": [
+          811,
+          497
+        ]
+      },
+      "near": {
+        "eye": [
+          -47.43,
+          11,
+          682.69
+        ],
+        "height": 19,
+        "range": 77.35631842325486,
+        "centreVisible": true,
+        "centreHit": "w1165002247",
+        "blocked": "",
+        "span": [
+          1828,
+          1546
+        ]
+      },
+      "landing": [
+        -64,
+        594
+      ],
+      "legal": true
+    },
+    {
+      "id": "w1580412780",
+      "name": "大零号湾文化艺术中心",
+      "overview": {
+        "eye": [
+          246,
+          37,
+          -691
+        ],
+        "height": 10,
+        "range": 99.76973488989535,
+        "centreVisible": true,
+        "centreHit": "w1580412780",
+        "blocked": "",
+        "span": [
+          1074,
+          445
+        ]
+      },
+      "near": {
+        "eye": [
+          193.11,
+          4.8,
+          -692.61
+        ],
+        "height": 8.2,
+        "range": 34.373827252722386,
+        "centreVisible": true,
+        "centreHit": "w1580412780",
+        "blocked": "",
+        "span": [
+          3047,
+          1085
+        ]
+      },
+      "landing": [
+        102,
+        -624.5
+      ],
+      "legal": true
+    },
+    {
+      "id": "r3900454",
+      "name": "人文楼",
+      "overview": {
+        "eye": [
+          -55,
+          48,
+          282
+        ],
+        "height": 9,
+        "range": 139.91783303067555,
+        "centreVisible": true,
+        "centreHit": "r3900454",
+        "blocked": "",
+        "span": [
+          914,
+          418
+        ]
+      },
+      "near": {
+        "eye": [
+          -13.02,
+          20.38,
+          240.12
+        ],
+        "height": 9.1,
+        "range": 49.67142035416343,
+        "centreVisible": true,
+        "centreHit": "r3900454",
+        "blocked": "",
+        "span": [
+          1895,
+          545
+        ]
+      },
+      "landing": [
+        0.29,
+        256.3
+      ],
+      "legal": true
+    },
+    {
+      "id": "r7102102",
+      "name": "法商楼",
+      "overview": {
+        "eye": [
+          -17,
+          52,
+          417
+        ],
+        "height": 9,
+        "range": 137.0072990756332,
+        "centreVisible": true,
+        "centreHit": "r7102102",
+        "blocked": "",
+        "span": [
+          719,
+          514
+        ]
+      },
+      "near": {
+        "eye": [
+          30.08,
+          9.58,
+          360.98
+        ],
+        "height": 6,
+        "range": 38.687982630269055,
+        "centreVisible": true,
+        "centreHit": "r7102102",
+        "blocked": "",
+        "span": [
+          4598,
+          1995
+        ]
+      },
+      "landing": [
+        27.99,
+        354.35
+      ],
+      "legal": true
+    },
+    {
+      "id": "r8209808",
+      "name": "信息楼",
+      "overview": {
+        "eye": [
+          -143.93,
+          78.39,
+          327.86
+        ],
+        "height": 7.276,
+        "range": 151.0992,
+        "centreVisible": true,
+        "centreHit": "r8209808",
+        "blocked": "",
+        "span": [
+          552,
+          661
+        ]
+      },
+      "near": {
+        "eye": [
+          -179.43,
+          2.99,
+          362.73
+        ],
+        "height": 4.55,
+        "range": 23,
+        "centreVisible": true,
+        "centreHit": "r8209808",
+        "blocked": "",
+        "span": [
+          1692,
+          1308
+        ]
+      },
+      "landing": [
+        -178.22,
+        388.59
+      ],
+      "legal": true
+    },
+    {
+      "id": "r9119286",
+      "name": "河口海岸大楼裙楼",
+      "overview": {
+        "eye": [
+          -376,
+          53,
+          693
+        ],
+        "height": 18,
+        "range": 121.97919904639474,
+        "centreVisible": true,
+        "centreHit": "r9119286",
+        "blocked": "",
+        "span": [
+          359,
+          342
+        ]
+      },
+      "near": {
+        "eye": [
+          -191.63,
+          20.17,
+          596.83
+        ],
+        "height": 14,
+        "range": 94.93800608818373,
+        "centreVisible": true,
+        "centreHit": "",
+        "blocked": "",
+        "span": [
+          632,
+          303
+        ]
+      },
+      "landing": [
+        -214.1,
+        653.81
+      ],
+      "legal": true
+    },
+    {
+      "id": "southgate",
+      "name": "南门",
+      "overview": {
+        "eye": [
+          41.86,
+          7.5,
+          706.23
+        ],
+        "height": 3.2,
+        "range": 52.64494277706075,
+        "centreVisible": true,
+        "centreHit": "southgate",
+        "blocked": "",
+        "span": [
+          3717,
+          352
+        ]
+      },
+      "near": {
+        "eye": [
+          27.74,
+          3.15,
+          682.44
+        ],
+        "height": 2.05,
+        "range": 25.044160996128472,
+        "centreVisible": true,
+        "centreHit": "southgate",
+        "blocked": "",
+        "span": [
+          26265,
+          2782
+        ]
+      },
+      "landing": [
+        -3.99,
+        665.14
+      ],
+      "legal": true
+    },
+    {
+      "id": "westgate",
+      "name": "光华门",
+      "overview": {
+        "eye": [
+          -437.81,
+          13,
+          345.28
+        ],
+        "height": 4.7,
+        "range": 52.52513683942195,
+        "centreVisible": false,
+        "centreHit": "westgate",
+        "blocked": "",
+        "span": [
+          113945,
+          23500
+        ]
+      },
+      "near": {
+        "eye": [
+          -416.25,
+          3.6,
+          323.19
+        ],
+        "height": 5,
+        "range": 24.371294590152566,
+        "centreVisible": false,
+        "centreHit": "westgate",
+        "blocked": "",
+        "span": [
+          1715,
+          705
+        ]
+      },
+      "landing": [
+        -446.65,
+        330.45
+      ],
+      "legal": true
+    },
+    {
+      "id": "eastgate",
+      "name": "大夏门",
+      "overview": {
+        "eye": [
+          375.23,
+          6,
+          -180.67
+        ],
+        "height": 2.7,
+        "range": 26.662708039507184,
+        "centreVisible": true,
+        "centreHit": "eastgate",
+        "blocked": "",
+        "span": [
+          963,
+          281
+        ]
+      },
+      "near": {
+        "eye": [
+          365.96,
+          2.15,
+          -173.57
+        ],
+        "height": 2.7,
+        "range": 15.043354014314787,
+        "centreVisible": true,
+        "centreHit": "eastgate",
+        "blocked": "",
+        "span": [
+          1751,
+          496
+        ]
+      },
+      "landing": [
+        344.13,
+        -174.53
+      ],
+      "legal": true
+    },
+    {
+      "id": "northgate",
+      "name": "北门",
+      "overview": {
+        "eye": [
+          -129.61,
+          4,
+          -695.07
+        ],
+        "height": 2.6,
+        "range": 24.371294590152587,
+        "centreVisible": true,
+        "centreHit": "northgate",
+        "blocked": "",
+        "span": [
+          588,
+          249
+        ]
+      },
+      "near": {
+        "eye": [
+          -125.92,
+          4,
+          -684.71
+        ],
+        "height": 2.6,
+        "range": 13.673331708109757,
+        "centreVisible": true,
+        "centreHit": "northgate",
+        "blocked": "",
+        "span": [
+          1071,
+          504
+        ]
+      },
+      "landing": [
+        -113.3,
+        -664.6
+      ],
+      "legal": true
+    },
+    {
+      "id": "gradgate",
+      "name": "研究生公寓门",
+      "overview": {
+        "eye": [
+          340.66,
+          4,
+          -342.64
+        ],
+        "height": 2.6,
+        "range": 24.371294590152583,
+        "centreVisible": true,
+        "centreHit": "gradgate",
+        "blocked": "",
+        "span": [
+          587,
+          214
+        ]
+      },
+      "near": {
+        "eye": [
+          351.58,
+          4,
+          -343.96
+        ],
+        "height": 2.6,
+        "range": 13.673331708109787,
+        "centreVisible": true,
+        "centreHit": "gradgate",
+        "blocked": "",
+        "span": [
+          1064,
+          431
+        ]
+      },
+      "landing": [
+        371.83,
+        -351.33
+      ],
+      "legal": true
+    },
+    {
+      "id": "w249854308",
+      "name": "东操场",
+      "overview": {
+        "eye": [
+          330.45,
+          112,
+          -190.73
+        ],
+        "height": 0,
+        "range": 226.78624296901262,
+        "centreVisible": true,
+        "centreHit": "w249854308",
+        "blocked": "",
+        "span": [
+          841,
+          485
+        ]
+      },
+      "near": {
+        "eye": [
+          244.41,
+          13,
+          -285.61
+        ],
+        "height": 3,
+        "range": 71.81225522151492,
+        "centreVisible": true,
+        "centreHit": "w249854308",
+        "blocked": "",
+        "span": [
+          32190,
+          8537
+        ]
+      },
+      "landing": [
+        171,
+        -268
+      ],
+      "legal": true
+    },
+    {
+      "id": "w249854310",
+      "name": "西操场",
+      "overview": {
+        "eye": [
+          -411.98,
+          112,
+          -70.38
+        ],
+        "height": 0,
+        "range": 226.78624296901256,
+        "centreVisible": true,
+        "centreHit": "w249854310",
+        "blocked": "",
+        "span": [
+          711,
+          415
+        ]
+      },
+      "near": {
+        "eye": [
+          -511.29,
+          13,
+          -151.26
+        ],
+        "height": 3,
+        "range": 71.81225522151495,
+        "centreVisible": true,
+        "centreHit": "w249854310",
+        "blocked": "",
+        "span": [
+          106766,
+          67989
+        ]
+      },
+      "landing": [
+        -505.5,
+        -236.26
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288194900",
+      "name": "东篮球场",
+      "overview": {
+        "eye": [
+          206.23,
+          58.72,
+          -411.8
+        ],
+        "height": 0.10200000000000001,
+        "range": 124.55100000000003,
+        "centreVisible": true,
+        "centreHit": "w288194900",
+        "blocked": "",
+        "span": [
+          1015,
+          424
+        ]
+      },
+      "near": {
+        "eye": [
+          136.08,
+          3.1,
+          -372.67
+        ],
+        "height": 0.126,
+        "range": 31.8062132452136,
+        "centreVisible": true,
+        "centreHit": "w288194900",
+        "blocked": "",
+        "span": [
+          75199,
+          4986
+        ]
+      },
+      "landing": [
+        136.08,
+        -372.67
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288194901",
+      "name": "东网球场",
+      "overview": {
+        "eye": [
+          174.59,
+          44.02,
+          -319.53
+        ],
+        "height": 0.10200000000000001,
+        "range": 93.32820000000002,
+        "centreVisible": true,
+        "centreHit": "w288194901",
+        "blocked": "",
+        "span": [
+          1097,
+          531
+        ]
+      },
+      "near": {
+        "eye": [
+          137,
+          3.1,
+          -283
+        ],
+        "height": 0.126,
+        "range": 32.55609199520114,
+        "centreVisible": true,
+        "centreHit": "w288194901",
+        "blocked": "",
+        "span": [
+          10018,
+          1109
+        ]
+      },
+      "landing": [
+        137,
+        -283
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288194902",
+      "name": "东排球场",
+      "overview": {
+        "eye": [
+          182.7,
+          35.35,
+          -314.77
+        ],
+        "height": 0.10200000000000001,
+        "range": 74.8944,
+        "centreVisible": true,
+        "centreHit": "w288194902",
+        "blocked": "",
+        "span": [
+          1013,
+          220
+        ]
+      },
+      "near": {
+        "eye": [
+          181,
+          3.1,
+          -264
+        ],
+        "height": 0.126,
+        "range": 16.578317194456144,
+        "centreVisible": true,
+        "centreHit": "w288194902",
+        "blocked": "",
+        "span": [
+          6441,
+          750
+        ]
+      },
+      "landing": [
+        176,
+        -266
+      ],
+      "legal": true
+    },
+    {
+      "id": "w130800163",
+      "name": "西篮球场",
+      "overview": {
+        "eye": [
+          -436.14,
+          51.24,
+          -136.22
+        ],
+        "height": 0.10200000000000001,
+        "range": 108.64979999999996,
+        "centreVisible": true,
+        "centreHit": "w130800163",
+        "blocked": "",
+        "span": [
+          1022,
+          566
+        ]
+      },
+      "near": {
+        "eye": [
+          -477.82,
+          3.1,
+          -97.12
+        ],
+        "height": 0.126,
+        "range": 42.302646796624884,
+        "centreVisible": true,
+        "centreHit": "w130800163",
+        "blocked": "",
+        "span": [
+          36709,
+          2564
+        ]
+      },
+      "landing": [
+        -477.82,
+        -97.12
+      ],
+      "legal": true
+    },
+    {
+      "id": "w130800175",
+      "name": "西网球场",
+      "overview": {
+        "eye": [
+          -571.02,
+          48.69,
+          39.61
+        ],
+        "height": 0.10200000000000001,
+        "range": 103.2444,
+        "centreVisible": true,
+        "centreHit": "w130800175",
+        "blocked": "",
+        "span": [
+          978,
+          448
+        ]
+      },
+      "near": {
+        "eye": [
+          -521.12,
+          3.1,
+          2.11
+        ],
+        "height": 0.126,
+        "range": 31.00400137079087,
+        "centreVisible": true,
+        "centreHit": "w130800175",
+        "blocked": "",
+        "span": [
+          36756,
+          2032
+        ]
+      },
+      "landing": [
+        -521.12,
+        2.11
+      ],
+      "legal": true
+    },
+    {
+      "id": "w288194925",
+      "name": "西笼式足球场与排球场",
+      "overview": {
+        "eye": [
+          -569.66,
+          51.51,
+          -187.42
+        ],
+        "height": 0.10200000000000001,
+        "range": 109.2294,
+        "centreVisible": true,
+        "centreHit": "w288194925",
+        "blocked": "",
+        "span": [
+          982,
+          282
+        ]
+      },
+      "near": {
+        "eye": [
+          -502.35,
+          3.1,
+          -213.1
+        ],
+        "height": 0.126,
+        "range": 26.18019482356847,
+        "centreVisible": true,
+        "centreHit": "w288194925",
+        "blocked": "",
+        "span": [
+          16451,
+          1552
+        ]
+      },
+      "landing": [
+        -502.35,
+        -213.1
+      ],
+      "legal": true
+    },
+    {
+      "id": "w1373300022",
+      "name": "图书馆前广场",
+      "overview": {
+        "eye": [
+          -51.7,
+          97.25,
+          398.74
+        ],
+        "height": 1,
+        "range": 173,
+        "centreVisible": true,
+        "centreHit": "",
+        "blocked": "",
+        "span": [
+          154,
+          87
+        ]
+      },
+      "near": {
+        "eye": [
+          -77.64,
+          20.25,
+          339.06
+        ],
+        "height": 1,
+        "range": 81,
+        "centreVisible": true,
+        "centreHit": "",
+        "blocked": "",
+        "span": [
+          332,
+          84
+        ]
+      },
+      "landing": [
+        -114,
+        262
+      ],
+      "legal": true
+    },
+    {
+      "id": "lawn",
+      "name": "图书馆前大草坪",
+      "overview": {
+        "eye": [
+          -20.7,
+          97.25,
+          491.84
+        ],
+        "height": 1,
+        "range": 173,
+        "centreVisible": true,
+        "centreHit": "",
+        "blocked": "",
+        "span": [
+          154,
+          87
+        ]
+      },
+      "near": {
+        "eye": [
+          -46.64,
+          20.25,
+          432.16
+        ],
+        "height": 1,
+        "range": 81,
+        "centreVisible": true,
+        "centreHit": "",
+        "blocked": "",
+        "span": [
+          332,
+          84
+        ]
+      },
+      "landing": [
+        -80.85,
+        371.77
+      ],
+      "legal": true
+    },
+    {
+      "id": "r3905613",
+      "name": "樱桃河",
+      "overview": {
+        "eye": [
+          -53.6,
+          97.25,
+          137.28
+        ],
+        "height": 1,
+        "range": 173,
+        "centreVisible": true,
+        "centreHit": "",
+        "blocked": "",
+        "span": [
+          154,
+          87
+        ]
+      },
+      "near": {
+        "eye": [
+          -100.89,
+          20.25,
+          76.48
+        ],
+        "height": 1,
+        "range": 81,
+        "centreVisible": true,
+        "centreHit": "",
+        "blocked": "",
+        "span": [
+          332,
+          84
+        ]
+      },
+      "legal": true
+    },
+    {
+      "id": "w293675428",
+      "name": "樱桃河生态岛",
+      "overview": {
+        "eye": [
+          -102.3,
+          97.25,
+          141.04
+        ],
+        "height": 1,
+        "range": 173,
+        "centreVisible": true,
+        "centreHit": "",
+        "blocked": "",
+        "span": [
+          154,
+          87
+        ]
+      },
+      "near": {
+        "eye": [
+          -156.45,
+          20.25,
+          87.82
+        ],
+        "height": 1,
+        "range": 81,
+        "centreVisible": true,
+        "centreHit": "",
+        "blocked": "",
+        "span": [
+          333,
+          84
+        ]
+      },
+      "legal": true
+    },
+    {
+      "id": "w351181085",
+      "name": "紫竹源",
+      "overview": {
+        "eye": [
+          -137.5,
+          97.25,
+          773.74
+        ],
+        "height": 1,
+        "range": 173,
+        "centreVisible": true,
+        "centreHit": "",
+        "blocked": "",
+        "span": [
+          154,
+          87
+        ]
+      },
+      "near": {
+        "eye": [
+          -163.44,
+          20.25,
+          714.06
+        ],
+        "height": 1,
+        "range": 81,
+        "centreVisible": true,
+        "centreHit": "",
+        "blocked": "",
+        "span": [
+          333,
+          84
+        ]
+      },
+      "legal": true
+    },
+    {
+      "id": "w351181088",
+      "name": "尚义桥",
+      "overview": {
+        "eye": [
+          -184.2,
+          15.33,
+          631.35
+        ],
+        "height": 1.12,
+        "range": 32,
+        "centreVisible": true,
+        "centreHit": "w351181088",
+        "blocked": "",
+        "span": [
+          721,
+          196
+        ]
+      },
+      "near": {
+        "eye": [
+          -191.75,
+          3.76,
+          618.47
+        ],
+        "height": 1.12,
+        "range": 14,
+        "centreVisible": true,
+        "centreHit": "w351181088",
+        "blocked": "",
+        "span": [
+          1832,
+          299
+        ]
+      },
+      "landing": [
+        -195.36,
+        605.87
+      ],
+      "legal": true
+    },
+    {
+      "id": "hongmei-bank",
+      "name": "虹梅南路东侧桥段",
+      "overview": {
+        "eye": [
+          413.33,
+          37.8,
+          -254.71
+        ],
+        "height": 1.3,
+        "range": 71,
+        "centreVisible": true,
+        "centreHit": "hongmei-bank",
+        "blocked": "",
+        "span": [
+          306,
+          304
+        ]
+      },
+      "near": {
+        "eye": [
+          381.81,
+          7.35,
+          -271.99
+        ],
+        "height": 1.3,
+        "range": 29,
+        "centreVisible": true,
+        "centreHit": "hongmei-bank",
+        "blocked": "",
+        "span": [
+          387,
+          560
+        ]
+      },
+      "landing": [
+        371.6,
+        -294.6
+      ],
+      "legal": true
+    },
+    {
+      "id": "w1013082420",
+      "name": "杏林西路跨河段",
+      "overview": {
+        "eye": [
+          -32.47,
+          37.8,
+          527.27
+        ],
+        "height": 1.3,
+        "range": 71,
+        "centreVisible": true,
+        "centreHit": "w1013082420",
+        "blocked": "",
+        "span": [
+          331,
+          279
+        ]
+      },
+      "near": {
+        "eye": [
+          -51.9,
+          7.35,
+          500.01
+        ],
+        "height": 1.3,
+        "range": 29,
+        "centreVisible": true,
+        "centreHit": "w1013082420",
+        "blocked": "",
+        "span": [
+          1046,
+          407
+        ]
+      },
+      "landing": [
+        -75.3,
+        483.98
+      ],
+      "legal": true
+    },
+    {
+      "id": "w1013082422",
+      "name": "杏林东路跨河段",
+      "overview": {
+        "eye": [
+          35.06,
+          37.8,
+          503.26
+        ],
+        "height": 1.3,
+        "range": 71,
+        "centreVisible": true,
+        "centreHit": "w1013082422",
+        "blocked": "",
+        "span": [
+          384,
+          286
+        ]
+      },
+      "near": {
+        "eye": [
+          20.31,
+          7.35,
+          463.95
+        ],
+        "height": 1.3,
+        "range": 29,
+        "centreVisible": true,
+        "centreHit": "w1013082422",
+        "blocked": "",
+        "span": [
+          1318,
+          269
+        ]
+      },
+      "landing": [
+        -7.77,
+        459.97
+      ],
+      "legal": true
+    },
+    {
+      "id": "w293675423",
+      "name": "行政楼西侧桥段",
+      "overview": {
+        "eye": [
+          106.85,
+          37.8,
+          610.19
+        ],
+        "height": 1.3,
+        "range": 71,
+        "centreVisible": true,
+        "centreHit": "w293675423",
+        "blocked": "",
+        "span": [
+          463,
+          190
+        ]
+      },
+      "near": {
+        "eye": [
+          79.8,
+          7.35,
+          590.47
+        ],
+        "height": 1.3,
+        "range": 29,
+        "centreVisible": true,
+        "centreHit": "w293675423",
+        "blocked": "",
+        "span": [
+          1244,
+          209
+        ]
+      },
+      "landing": [
+        64.02,
+        566.9
+      ],
+      "legal": true
+    },
+    {
+      "id": "w131648501",
+      "name": "南区路口东侧桥段",
+      "overview": {
+        "eye": [
+          79.89,
+          37.8,
+          535.64
+        ],
+        "height": 1.3,
+        "range": 71,
+        "centreVisible": true,
+        "centreHit": "w131648501",
+        "blocked": "",
+        "span": [
+          529,
+          241
+        ]
+      },
+      "near": {
+        "eye": [
+          52.84,
+          7.35,
+          515.92
+        ],
+        "height": 1.3,
+        "range": 29,
+        "centreVisible": true,
+        "centreHit": "w131648501",
+        "blocked": "",
+        "span": [
+          1485,
+          272
+        ]
+      },
+      "landing": [
+        33.59,
+        492.96
+      ],
+      "legal": true
+    },
+    {
+      "id": "w131648552",
+      "name": "大夏路南端桥段",
+      "overview": {
+        "eye": [
+          220.3,
+          37.8,
+          473.71
+        ],
+        "height": 1.3,
+        "range": 71,
+        "centreVisible": true,
+        "centreHit": "w131648552",
+        "blocked": "",
+        "span": [
+          734,
+          128
+        ]
+      },
+      "near": {
+        "eye": [
+          198.15,
+          7.35,
+          443.26
+        ],
+        "height": 1.3,
+        "range": 29,
+        "centreVisible": true,
+        "centreHit": "w131648552",
+        "blocked": "",
+        "span": [
+          1806,
+          253
+        ]
+      },
+      "landing": [
+        169.61,
+        440.09
+      ],
+      "legal": true
+    },
+    {
+      "id": "w131648538",
+      "name": "物理楼西南桥段",
+      "overview": {
+        "eye": [
+          -209.18,
+          37.8,
+          612.58
+        ],
+        "height": 1.3,
+        "range": 71,
+        "centreVisible": true,
+        "centreHit": "w131648538",
+        "blocked": "",
+        "span": [
+          544,
+          334
+        ]
+      },
+      "near": {
+        "eye": [
+          -217.17,
+          7.35,
+          573.57
+        ],
+        "height": 1.3,
+        "range": 29,
+        "centreVisible": true,
+        "centreHit": "w131648538",
+        "blocked": "",
+        "span": [
+          1125,
+          878
+        ]
+      },
+      "landing": [
+        -242.97,
+        562
+      ],
+      "legal": true
+    },
+    {
+      "id": "w130799775",
+      "name": "西操场南侧桥段",
+      "overview": {
+        "eye": [
+          -392.75,
+          37.8,
+          115.5
+        ],
+        "height": 1.3,
+        "range": 71,
+        "centreVisible": true,
+        "centreHit": "w130799775",
+        "blocked": "",
+        "span": [
+          542,
+          250
+        ]
+      },
+      "near": {
+        "eye": [
+          -407.5,
+          7.35,
+          76.19
+        ],
+        "height": 1.3,
+        "range": 29,
+        "centreVisible": true,
+        "centreHit": "w130799775",
+        "blocked": "",
+        "span": [
+          1613,
+          141
+        ]
+      },
+      "landing": [
+        -434.95,
+        68.62
+      ],
+      "legal": true
+    },
+    {
+      "id": "w838958910",
+      "name": "四教东北桥段",
+      "overview": {
+        "eye": [
+          -215.01,
+          37.8,
+          128.99
+        ],
+        "height": 1.3,
+        "range": 71,
+        "centreVisible": true,
+        "centreHit": "w838958910",
+        "blocked": "",
+        "span": [
+          682,
+          507
+        ]
+      },
+      "near": {
+        "eye": [
+          -237.89,
+          7.35,
+          105.86
+        ],
+        "height": 1.3,
+        "range": 29,
+        "centreVisible": true,
+        "centreHit": "w838958910",
+        "blocked": "",
+        "span": [
+          6144,
+          2541
+        ]
+      },
+      "landing": [
+        -257.84,
+        85.7
+      ],
+      "legal": true
+    },
+    {
+      "id": "w838958906",
+      "name": "文脉廊小木桥（北段）",
+      "overview": {
+        "eye": [
+          -102.74,
+          37.8,
+          16.62
+        ],
+        "height": 1.3,
+        "range": 71,
+        "centreVisible": true,
+        "centreHit": "w838958906",
+        "blocked": "",
+        "span": [
+          130,
+          227
+        ]
+      },
+      "near": {
+        "eye": [
+          -125.62,
+          7.35,
+          -6.51
+        ],
+        "height": 1.3,
+        "range": 29,
+        "centreVisible": true,
+        "centreHit": "w838958906",
+        "blocked": "",
+        "span": [
+          369,
+          322
+        ]
+      },
+      "landing": [
+        -145.57,
+        -26.67
+      ],
+      "legal": true
+    },
+    {
+      "id": "w838958908",
+      "name": "文脉廊小木桥（南段）",
+      "overview": {
+        "eye": [
+          -71.95,
+          37.8,
+          63.16
+        ],
+        "height": 1.3,
+        "range": 71,
+        "centreVisible": true,
+        "centreHit": "w838958908",
+        "blocked": "",
+        "span": [
+          107,
+          171
+        ]
+      },
+      "near": {
+        "eye": [
+          -94.83,
+          7.35,
+          40.03
+        ],
+        "height": 1.3,
+        "range": 29,
+        "centreVisible": true,
+        "centreHit": "w838958908",
+        "blocked": "",
+        "span": [
+          282,
+          234
+        ]
+      },
+      "landing": [
+        -113.15,
+        22.32
+      ],
+      "legal": true
+    },
+    {
+      "id": "w131648506",
+      "name": "大夏路北端桥段",
+      "overview": {
+        "eye": [
+          73.78,
+          37.8,
+          -81.96
+        ],
+        "height": 1.3,
+        "range": 71,
+        "centreVisible": true,
+        "centreHit": "w131648506",
+        "blocked": "",
+        "span": [
+          219,
+          358
+        ]
+      },
+      "near": {
+        "eye": [
+          46.73,
+          7.35,
+          -101.68
+        ],
+        "height": 1.3,
+        "range": 29,
+        "centreVisible": true,
+        "centreHit": "w131648506",
+        "blocked": "",
+        "span": [
+          835,
+          656
+        ]
+      },
+      "landing": [
+        33.21,
+        -122.15
+      ],
+      "legal": true
+    },
+    {
+      "id": "w131648536",
+      "name": "大学生活动中心南侧桥段",
+      "overview": {
+        "eye": [
+          59.73,
+          37.8,
+          -147.04
+        ],
+        "height": 1.3,
+        "range": 71,
+        "centreVisible": true,
+        "centreHit": "w131648536",
+        "blocked": "",
+        "span": [
+          693,
+          86
+        ]
+      },
+      "near": {
+        "eye": [
+          36.85,
+          7.35,
+          -170.17
+        ],
+        "height": 1.3,
+        "range": 29,
+        "centreVisible": true,
+        "centreHit": "w131648536",
+        "blocked": "",
+        "span": [
+          1834,
+          135
+        ]
+      },
+      "landing": [
+        18.06,
+        -191.43
+      ],
+      "legal": true
+    },
+    {
+      "id": "w131648543",
+      "name": "体育馆西南桥段",
+      "overview": {
+        "eye": [
+          -50.23,
+          37.8,
+          -236.26
+        ],
+        "height": 1.3,
+        "range": 71,
+        "centreVisible": true,
+        "centreHit": "w131648543",
+        "blocked": "",
+        "span": [
+          476,
+          160
+        ]
+      },
+      "near": {
+        "eye": [
+          -73.11,
+          7.35,
+          -259.39
+        ],
+        "height": 1.3,
+        "range": 29,
+        "centreVisible": true,
+        "centreHit": "w131648543",
+        "blocked": "",
+        "span": [
+          1236,
+          217
+        ]
+      },
+      "landing": [
+        -93.5,
+        -278.69
+      ],
+      "legal": true
+    },
+    {
+      "id": "w131648511",
+      "name": "东操场东南桥段",
+      "overview": {
+        "eye": [
+          326.73,
+          37.8,
+          -225.81
+        ],
+        "height": 1.3,
+        "range": 71,
+        "centreVisible": true,
+        "centreHit": "w131648511",
+        "blocked": "",
+        "span": [
+          250,
+          214
+        ]
+      },
+      "near": {
+        "eye": [
+          311.39,
+          7.35,
+          -276.1
+        ],
+        "height": 1.3,
+        "range": 29,
+        "centreVisible": true,
+        "centreHit": "w131648511",
+        "blocked": "",
+        "span": [
+          990,
+          120
+        ]
+      },
+      "landing": [
+        282.77,
+        -272.82
+      ],
+      "legal": true
+    },
+    {
+      "id": "w131648499",
+      "name": "校医院北侧桥段",
+      "overview": {
+        "eye": [
+          -356.85,
+          37.8,
+          -301.09
+        ],
+        "height": 1.3,
+        "range": 71,
+        "centreVisible": true,
+        "centreHit": "w131648499",
+        "blocked": "",
+        "span": [
+          431,
+          275
+        ]
+      },
+      "near": {
+        "eye": [
+          -396,
+          7.35,
+          -316.26
+        ],
+        "height": 1.3,
+        "range": 29,
+        "centreVisible": true,
+        "centreHit": "w131648499",
+        "blocked": "",
+        "span": [
+          659,
+          487
+        ]
+      },
+      "landing": [
+        -399.4,
+        -341.11
+      ],
+      "legal": true
+    },
+    {
+      "id": "w130799787",
+      "name": "本科生公寓间桥段",
+      "overview": {
+        "eye": [
+          -343.64,
+          37.8,
+          -419.87
+        ],
+        "height": 1.3,
+        "range": 71,
+        "centreVisible": true,
+        "centreHit": "w130799787",
+        "blocked": "",
+        "span": [
+          527,
+          221
+        ]
+      },
+      "near": {
+        "eye": [
+          -375.16,
+          7.35,
+          -437.15
+        ],
+        "height": 1.3,
+        "range": 29,
+        "centreVisible": true,
+        "centreHit": "w130799787",
+        "blocked": "",
+        "span": [
+          1501,
+          181
+        ]
+      },
+      "landing": [
+        -389.78,
+        -462.33
+      ],
+      "legal": true
+    },
+    {
+      "id": "guanghua",
+      "name": "光华门桥面",
+      "overview": {
+        "eye": [
+          -381.38,
+          37.8,
+          365.22
+        ],
+        "height": 1.3,
+        "range": 71,
+        "centreVisible": true,
+        "centreHit": "guanghua",
+        "blocked": "",
+        "span": [
+          915,
+          475
+        ]
+      },
+      "near": {
+        "eye": [
+          -404.26,
+          7.35,
+          342.09
+        ],
+        "height": 1.3,
+        "range": 29,
+        "centreVisible": true,
+        "centreHit": "guanghua",
+        "blocked": "",
+        "span": [
+          5640,
+          1820
+        ]
+      },
+      "landing": [
+        -420.84,
+        320.66
+      ],
+      "legal": true
+    },
+    {
+      "id": "underpass-west",
+      "name": "学林路下穿通道",
+      "overview": {
+        "eye": [
+          -433.2,
+          17,
+          -418.88
+        ],
+        "height": 1.9,
+        "range": 52.34510483321244,
+        "centreVisible": true,
+        "centreHit": "underpass-west",
+        "blocked": "",
+        "span": [
+          495,
+          290
+        ]
+      },
+      "near": {
+        "eye": [
+          -406.32,
+          2.4,
+          -399.31
+        ],
+        "height": 0.35,
+        "range": 21.09982227413305,
+        "centreVisible": true,
+        "centreHit": "underpass-west",
+        "blocked": "",
+        "span": [
+          1668,
+          810
+        ]
+      },
+      "landing": [
+        -405.75,
+        -395.24
+      ],
+      "legal": true
+    },
+    {
+      "id": "underpass-east",
+      "name": "体育馆北侧下穿通道",
+      "overview": {
+        "eye": [
+          -72.47,
+          17,
+          -473.14
+        ],
+        "height": 1.9,
+        "range": 52.34510483321242,
+        "centreVisible": true,
+        "centreHit": "underpass-east",
+        "blocked": "",
+        "span": [
+          533,
+          362
+        ]
+      },
+      "near": {
+        "eye": [
+          -54.35,
+          2.4,
+          -448.25
+        ],
+        "height": 0.35,
+        "range": 21.099822274133018,
+        "centreVisible": true,
+        "centreHit": "underpass-east",
+        "blocked": "",
+        "span": [
+          26935,
+          5882
+        ]
+      },
+      "landing": [
+        -54.23,
+        -447.75
+      ],
+      "legal": true
+    },
+    {
+      "id": "mastergate",
+      "name": "大师门",
+      "overview": {
+        "eye": [
+          19,
+          5.6,
+          -121
+        ],
+        "height": 3.46,
+        "range": 24.70019433121934,
+        "centreVisible": true,
+        "centreHit": "mastergate",
+        "blocked": "",
+        "span": [
+          651,
+          394
+        ]
+      },
+      "near": {
+        "eye": [
+          11,
+          2.1,
+          -127
+        ],
+        "height": 3.46,
+        "range": 14.83811308758631,
+        "centreVisible": true,
+        "centreHit": "mastergate",
+        "blocked": "",
+        "span": [
+          1264,
+          724
+        ]
+      },
+      "landing": [
+        8,
+        -135
+      ],
+      "legal": true
+    },
+    {
+      "id": "blossom",
+      "name": "樱花步道",
+      "overview": {
+        "eye": [
+          18,
+          29,
+          -170
+        ],
+        "height": 2.2,
+        "range": 111.21258921543011,
+        "centreVisible": true,
+        "centreHit": "",
+        "blocked": "",
+        "span": [
+          9104,
+          29065
+        ]
+      },
+      "near": {
+        "eye": [
+          -17.33,
+          7.8,
+          -217.54
+        ],
+        "height": 1.6,
+        "range": 59.08464775218687,
+        "centreVisible": true,
+        "centreHit": "",
+        "blocked": "",
+        "span": [
+          15503,
+          6810
+        ]
+      },
+      "landing": [
+        -63.42,
+        -235.12
+      ],
+      "legal": true
+    }
+  ]
+}

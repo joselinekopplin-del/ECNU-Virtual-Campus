@@ -1,0 +1,817 @@
+{
+  "map": "https://geo.ecnu.edu.cn/2c/a4/c43032a601252/page.htm",
+  "originalPixels": [
+    3884,
+    3426
+  ],
+  "localOrigin": [
+    121.44953,
+    31.03291
+  ],
+  "datum": "WGS84",
+  "purpose": "人工核对楼名。不是测绘精度估计，不据此移动 OSM 建筑或生成边线。",
+  "formula": "[x,z] = [u,v,1] @ matrix, u right, v down, x east and z south in local metres",
+  "matrix": [
+    [
+      0.58912257,
+      -0.0036837
+    ],
+    [
+      -0.00065154,
+      0.59512622
+    ],
+    [
+      -1080.42219293,
+      -965.65947829
+    ]
+  ],
+  "metrics": {
+    "count": 49,
+    "medianM": 3.87,
+    "p90M": 8.02,
+    "rmsM": 5.08,
+    "leaveOneOutMedianM": 4.07,
+    "leaveOneOutP90M": 8.59,
+    "leaveOneOutMaxM": 12.05
+  },
+  "controls": [
+    {
+      "name": "法商楼",
+      "osm": "r7102102",
+      "labelPixel": [
+        1998,
+        2217
+      ],
+      "osmCentroid": [
+        90.22,
+        349.7
+      ],
+      "residualM": 5.99,
+      "leaveOneOutM": 7.1
+    },
+    {
+      "name": "数统楼北楼",
+      "osm": "w288190699",
+      "labelPixel": [
+        1396,
+        2173
+      ],
+      "osmCentroid": [
+        -264.37,
+        320.18
+      ],
+      "residualM": 5.42,
+      "leaveOneOutM": 6.42
+    },
+    {
+      "name": "数统楼南楼",
+      "osm": "w288190700",
+      "labelPixel": [
+        1417,
+        2225
+      ],
+      "osmCentroid": [
+        -248.17,
+        350.72
+      ],
+      "residualM": 2.78,
+      "leaveOneOutM": 3.33
+    },
+    {
+      "name": "第二教学楼",
+      "osm": "w288190692",
+      "labelPixel": [
+        1826,
+        1682
+      ],
+      "osmCentroid": [
+        1.76,
+        25.74
+      ],
+      "residualM": 8.07,
+      "leaveOneOutM": 8.55
+    },
+    {
+      "name": "第三教学楼",
+      "osm": "w288190683",
+      "labelPixel": [
+        1275,
+        2015
+      ],
+      "osmCentroid": [
+        -323.59,
+        225.66
+      ],
+      "residualM": 7.7,
+      "leaveOneOutM": 8.8
+    },
+    {
+      "name": "光学大楼",
+      "osm": "w535583343",
+      "labelPixel": [
+        1235,
+        1276
+      ],
+      "osmCentroid": [
+        -351.58,
+        -209.42
+      ],
+      "residualM": 2.54,
+      "leaveOneOutM": 2.63
+    },
+    {
+      "name": "学生发展空间",
+      "osm": "w288194915",
+      "labelPixel": [
+        1053,
+        799
+      ],
+      "osmCentroid": [
+        -459.1,
+        -488.16
+      ],
+      "residualM": 6.06,
+      "leaveOneOutM": 6.39
+    },
+    {
+      "name": "学生共享空间",
+      "osm": "w288190708",
+      "labelPixel": [
+        1209,
+        758
+      ],
+      "osmCentroid": [
+        -368.44,
+        -518.33
+      ],
+      "residualM": 0.72,
+      "leaveOneOutM": 0.75
+    },
+    {
+      "name": "体育馆",
+      "osm": "w288190702",
+      "labelPixel": [
+        1856,
+        1018
+      ],
+      "osmCentroid": [
+        16.56,
+        -361.08
+      ],
+      "residualM": 7.0,
+      "leaveOneOutM": 7.16
+    },
+    {
+      "name": "冬日厅",
+      "osm": "w288194917",
+      "labelPixel": [
+        1064,
+        942
+      ],
+      "osmCentroid": [
+        -450.8,
+        -407.14
+      ],
+      "residualM": 3.87,
+      "leaveOneOutM": 4.05
+    },
+    {
+      "name": "冬月厅",
+      "osm": "w288190707",
+      "labelPixel": [
+        1268,
+        916
+      ],
+      "osmCentroid": [
+        -339.2,
+        -431.84
+      ],
+      "residualM": 8.43,
+      "leaveOneOutM": 8.74
+    },
+    {
+      "name": "夏雨厅",
+      "osm": "w293675413",
+      "labelPixel": [
+        2048,
+        1366
+      ],
+      "osmCentroid": [
+        124.8,
+        -162.68
+      ],
+      "residualM": 2.46,
+      "leaveOneOutM": 2.53
+    },
+    {
+      "name": "秋实阁",
+      "osm": "w288194924",
+      "labelPixel": [
+        1224,
+        2281
+      ],
+      "osmCentroid": [
+        -357.26,
+        389.04
+      ],
+      "residualM": 3.96,
+      "leaveOneOutM": 4.89
+    },
+    {
+      "name": "春华阁",
+      "osm": "w287716139",
+      "labelPixel": [
+        2479,
+        929
+      ],
+      "osmCentroid": [
+        388.49,
+        -420.44
+      ],
+      "residualM": 9.2,
+      "leaveOneOutM": 9.63
+    },
+    {
+      "name": "东操场",
+      "osm": "w249854308",
+      "labelPixel": [
+        2198,
+        1060
+      ],
+      "osmCentroid": [
+        214.06,
+        -349.92
+      ],
+      "residualM": 7.0,
+      "leaveOneOutM": 7.2
+    },
+    {
+      "name": "西操场",
+      "osm": "w249854310",
+      "labelPixel": [
+        905,
+        1266
+      ],
+      "osmCentroid": [
+        -550.95,
+        -210.3
+      ],
+      "residualM": 5.99,
+      "leaveOneOutM": 6.34
+    },
+    {
+      "name": "本科生公寓1号楼",
+      "osm": "w288194918",
+      "labelPixel": [
+        672,
+        918
+      ],
+      "osmCentroid": [
+        -690.92,
+        -419.58
+      ],
+      "residualM": 6.2,
+      "leaveOneOutM": 6.68
+    },
+    {
+      "name": "本科生公寓2号楼",
+      "osm": "w288194919",
+      "labelPixel": [
+        692,
+        1006
+      ],
+      "osmCentroid": [
+        -677.6,
+        -366.98
+      ],
+      "residualM": 4.9,
+      "leaveOneOutM": 5.26
+    },
+    {
+      "name": "本科生公寓3号楼",
+      "osm": "w288194920",
+      "labelPixel": [
+        792,
+        887
+      ],
+      "osmCentroid": [
+        -617.45,
+        -442.86
+      ],
+      "residualM": 3.73,
+      "leaveOneOutM": 3.98
+    },
+    {
+      "name": "本科生公寓4号楼",
+      "osm": "w288194921",
+      "labelPixel": [
+        812,
+        986
+      ],
+      "osmCentroid": [
+        -603.63,
+        -381.26
+      ],
+      "residualM": 1.11,
+      "leaveOneOutM": 1.18
+    },
+    {
+      "name": "本科生公寓5号楼",
+      "osm": "w288194922",
+      "labelPixel": [
+        926,
+        842
+      ],
+      "osmCentroid": [
+        -537.4,
+        -470.45
+      ],
+      "residualM": 3.16,
+      "leaveOneOutM": 3.34
+    },
+    {
+      "name": "本科生公寓6号楼",
+      "osm": "w288194923",
+      "labelPixel": [
+        952,
+        960
+      ],
+      "osmCentroid": [
+        -523.42,
+        -396.36
+      ],
+      "residualM": 3.55,
+      "leaveOneOutM": 3.73
+    },
+    {
+      "name": "本科生公寓7号楼",
+      "osm": "w288194899",
+      "labelPixel": [
+        1320,
+        703
+      ],
+      "osmCentroid": [
+        -304.56,
+        -554.78
+      ],
+      "residualM": 2.94,
+      "leaveOneOutM": 3.08
+    },
+    {
+      "name": "本科生公寓8号楼",
+      "osm": "w288194903",
+      "labelPixel": [
+        1370,
+        894
+      ],
+      "osmCentroid": [
+        -269.83,
+        -436.34
+      ],
+      "residualM": 4.69,
+      "leaveOneOutM": 4.85
+    },
+    {
+      "name": "本科生公寓9号楼",
+      "osm": "w288194906",
+      "labelPixel": [
+        1454,
+        650
+      ],
+      "osmCentroid": [
+        -223.0,
+        -587.12
+      ],
+      "residualM": 3.19,
+      "leaveOneOutM": 3.35
+    },
+    {
+      "name": "本科生公寓10号楼",
+      "osm": "w288194907",
+      "labelPixel": [
+        1473,
+        733
+      ],
+      "osmCentroid": [
+        -212.14,
+        -534.61
+      ],
+      "residualM": 1.02,
+      "leaveOneOutM": 1.06
+    },
+    {
+      "name": "本科生公寓11号楼",
+      "osm": "w288194909",
+      "labelPixel": [
+        1536,
+        796
+      ],
+      "osmCentroid": [
+        -175.14,
+        -494.77
+      ],
+      "residualM": 2.97,
+      "leaveOneOutM": 3.07
+    },
+    {
+      "name": "本科生公寓12号楼",
+      "osm": "w288194908",
+      "labelPixel": [
+        1521,
+        881
+      ],
+      "osmCentroid": [
+        -187.14,
+        -442.54
+      ],
+      "residualM": 4.94,
+      "leaveOneOutM": 5.08
+    },
+    {
+      "name": "本科生公寓13号楼",
+      "osm": "w406357877",
+      "labelPixel": [
+        1582,
+        591
+      ],
+      "osmCentroid": [
+        -151.92,
+        -630.76
+      ],
+      "residualM": 11.43,
+      "leaveOneOutM": 12.05
+    },
+    {
+      "name": "本科生公寓14号楼",
+      "osm": "w406357878",
+      "labelPixel": [
+        1604,
+        657
+      ],
+      "osmCentroid": [
+        -139.08,
+        -588.88
+      ],
+      "residualM": 8.9,
+      "leaveOneOutM": 9.32
+    },
+    {
+      "name": "本科生公寓15号楼",
+      "osm": "w305096510",
+      "labelPixel": [
+        1647,
+        779
+      ],
+      "osmCentroid": [
+        -102.9,
+        -506.08
+      ],
+      "residualM": 8.01,
+      "leaveOneOutM": 8.29
+    },
+    {
+      "name": "本科生公寓16号楼",
+      "osm": "w288194910",
+      "labelPixel": [
+        1660,
+        868
+      ],
+      "osmCentroid": [
+        -103.82,
+        -454.64
+      ],
+      "residualM": 0.96,
+      "leaveOneOutM": 0.98
+    },
+    {
+      "name": "本科生公寓19号楼",
+      "osm": "w288194911",
+      "labelPixel": [
+        1786,
+        742
+      ],
+      "osmCentroid": [
+        -28.26,
+        -530.12
+      ],
+      "residualM": 0.72,
+      "leaveOneOutM": 0.74
+    },
+    {
+      "name": "本科生公寓20号楼",
+      "osm": "w288194912",
+      "labelPixel": [
+        1807,
+        842
+      ],
+      "osmCentroid": [
+        -10.96,
+        -468.6
+      ],
+      "residualM": 6.05,
+      "leaveOneOutM": 6.23
+    },
+    {
+      "name": "本科生公寓21号楼",
+      "osm": "w288194913",
+      "labelPixel": [
+        1902,
+        722
+      ],
+      "osmCentroid": [
+        40.84,
+        -544.69
+      ],
+      "residualM": 2.09,
+      "leaveOneOutM": 2.18
+    },
+    {
+      "name": "本科生公寓22号楼",
+      "osm": "w288194914",
+      "labelPixel": [
+        1941,
+        822
+      ],
+      "osmCentroid": [
+        67.23,
+        -480.1
+      ],
+      "residualM": 5.87,
+      "leaveOneOutM": 6.06
+    },
+    {
+      "name": "研究生公寓11号楼",
+      "osm": "w287716147",
+      "labelPixel": [
+        2746,
+        1053
+      ],
+      "osmCentroid": [
+        538.05,
+        -346.42
+      ],
+      "residualM": 3.05,
+      "leaveOneOutM": 3.24
+    },
+    {
+      "name": "研究生公寓12号楼",
+      "osm": "w287716148",
+      "labelPixel": [
+        2873,
+        1051
+      ],
+      "osmCentroid": [
+        610.46,
+        -350.7
+      ],
+      "residualM": 0.99,
+      "leaveOneOutM": 1.06
+    },
+    {
+      "name": "研究生公寓13号楼",
+      "osm": "w287716149",
+      "labelPixel": [
+        3006,
+        1026
+      ],
+      "osmCentroid": [
+        686.72,
+        -363.73
+      ],
+      "residualM": 3.92,
+      "leaveOneOutM": 4.26
+    },
+    {
+      "name": "研究生公寓14号楼",
+      "osm": "w287716146",
+      "labelPixel": [
+        2623,
+        1084
+      ],
+      "osmCentroid": [
+        462.91,
+        -327.38
+      ],
+      "residualM": 3.08,
+      "leaveOneOutM": 3.23
+    },
+    {
+      "name": "研究生公寓15号楼",
+      "osm": "w287716150",
+      "labelPixel": [
+        2730,
+        1125
+      ],
+      "osmCentroid": [
+        528.76,
+        -305.65
+      ],
+      "residualM": 1.7,
+      "leaveOneOutM": 1.8
+    },
+    {
+      "name": "研究生公寓16号楼",
+      "osm": "w287716151",
+      "labelPixel": [
+        2859,
+        1121
+      ],
+      "osmCentroid": [
+        603.43,
+        -307.88
+      ],
+      "residualM": 1.21,
+      "leaveOneOutM": 1.29
+    },
+    {
+      "name": "研究生公寓17号楼",
+      "osm": "w287716152",
+      "labelPixel": [
+        2994,
+        1102
+      ],
+      "osmCentroid": [
+        678.71,
+        -318.77
+      ],
+      "residualM": 4.5,
+      "leaveOneOutM": 4.88
+    },
+    {
+      "name": "青年教师公寓1–3号",
+      "osm": "w287716157",
+      "labelPixel": [
+        2973,
+        1277
+      ],
+      "osmCentroid": [
+        670.38,
+        -220.38
+      ],
+      "residualM": 3.75,
+      "leaveOneOutM": 4.07
+    },
+    {
+      "name": "青年教师公寓4–6号",
+      "osm": "w287716158",
+      "labelPixel": [
+        2866,
+        1290
+      ],
+      "osmCentroid": [
+        607.29,
+        -211.48
+      ],
+      "residualM": 2.98,
+      "leaveOneOutM": 3.2
+    },
+    {
+      "name": "青年教师公寓7–9号",
+      "osm": "w287716156",
+      "labelPixel": [
+        3004,
+        1223
+      ],
+      "osmCentroid": [
+        686.26,
+        -250.26
+      ],
+      "residualM": 2.63,
+      "leaveOneOutM": 2.85
+    },
+    {
+      "name": "青年教师公寓10–12号",
+      "osm": "w287716155",
+      "labelPixel": [
+        2905,
+        1230
+      ],
+      "osmCentroid": [
+        625.98,
+        -243.61
+      ],
+      "residualM": 4.26,
+      "leaveOneOutM": 4.58
+    },
+    {
+      "name": "青年教师公寓13–15号",
+      "osm": "w287716154",
+      "labelPixel": [
+        2808,
+        1231
+      ],
+      "osmCentroid": [
+        566.23,
+        -240.88
+      ],
+      "residualM": 7.25,
+      "leaveOneOutM": 7.73
+    },
+    {
+      "name": "樱桃河生态岛",
+      "osm": "w293675428",
+      "labelPixel": [
+        1561,
+        1651
+      ],
+      "osmCentroid": [
+        -159.59,
+        9.2
+      ],
+      "residualM": 3.0,
+      "leaveOneOutM": 3.18
+    }
+  ],
+  "entrances": [
+    {
+      "name": "南门（正门）",
+      "mapPixel": [
+        1859,
+        2730
+      ],
+      "diagramApprox": [
+        12.98,
+        652.19
+      ],
+      "estimate": [
+        12,
+        646
+      ]
+    },
+    {
+      "name": "光华门（西门）",
+      "mapPixel": [
+        1058,
+        2191
+      ],
+      "diagramApprox": [
+        -458.56,
+        334.36
+      ],
+      "estimate": [
+        -455.5,
+        333.4
+      ]
+    },
+    {
+      "name": "大夏门（东门）",
+      "mapPixel": [
+        2471,
+        1339
+      ],
+      "diagramApprox": [
+        374.43,
+        -177.89
+      ],
+      "estimate": [
+        353,
+        -161
+      ]
+    },
+    {
+      "name": "北门",
+      "mapPixel": [
+        1621,
+        495
+      ],
+      "diagramApprox": [
+        -125.78,
+        -677.04
+      ],
+      "estimate": [
+        -119.9,
+        -679.9
+      ]
+    },
+    {
+      "name": "研究生公寓门",
+      "mapPixel": [
+        2431,
+        1046
+      ],
+      "diagramApprox": [
+        351.05,
+        -352.11
+      ],
+      "estimate": [
+        360,
+        -350.2
+      ]
+    },
+    {
+      "name": "河西公寓西侧出入口",
+      "mapPixel": [
+        605,
+        990
+      ],
+      "diagramApprox": [
+        -724.65,
+        -378.71
+      ],
+      "estimate": [
+        -727,
+        -388
+      ]
+    }
+  ]
+}

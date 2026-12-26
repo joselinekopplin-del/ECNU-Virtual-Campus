@@ -1,0 +1,17 @@
+{
+  "status": "ok",
+  "windowsLauncher": "启动数字校园.cmd --no-open",
+  "newPort": true,
+  "extractedArchive": true,
+  "served": [
+    "index.html",
+    "data/campus.json",
+    "models/manifest.json",
+    "lib/basis/basis_transcoder.wasm",
+    "textures/structure.ktx2"
+  ],
+  "serviceRuntime": [
+    "conhost.exe",
+    "node.exe"
+  ]
+}

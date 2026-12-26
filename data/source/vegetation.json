@@ -1,0 +1,14 @@
+{
+  "attribution": "Contains modified Copernicus Sentinel data 2025",
+  "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/51/R/UQ/2025/9/S2B_51RUQ_20250916_0_L2A/",
+  "product": "S2B_51RUQ_20250916_0_L2A",
+  "boundsXZ": [
+    -1200,
+    -1200,
+    1200,
+    1200
+  ],
+  "resolutionM": 10,
+  "normalization": "8 bit clamp((B08-B04)/(B08+B04),0,1) (BOA offset already applied by the COG producer)",
+  "purpose": "broad vegetation coverage only, not building boundaries"
+}

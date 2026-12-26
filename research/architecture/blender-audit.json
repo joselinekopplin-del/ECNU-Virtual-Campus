@@ -1,0 +1,236 @@
+{
+  "blender": "5.2.3 LTS",
+  "importer": "bpy.ops.import_scene.gltf",
+  "axes": [
+    "east",
+    "north",
+    "up"
+  ],
+  "scope": "GLB round-trip. Re-opened in background Blender and checked evaluated mesh bounds, triangle counts, vertex colours and embedded lettering.",
+  "records": {
+    "library": {
+      "file": "library.glb",
+      "objects": 4,
+      "triangles": 32935,
+      "vertices": 65121,
+      "colorAttributesOnMeshes": 4,
+      "degenerateTriangles": 0,
+      "boundsLocalBlenderM": [
+        [
+          -205.9633,
+          -244.0684,
+          -0.18
+        ],
+        [
+          -80.5771,
+          -113.736,
+          52.0
+        ]
+      ],
+      "maxBoundingErrorM": 4.06e-05,
+      "lettering": [
+        {
+          "name": "Image_0",
+          "size": [
+            2048,
+            640
+          ],
+          "packed": true
+        }
+      ],
+      "passed": true
+    },
+    "physics": {
+      "file": "physics.glb",
+      "objects": 4,
+      "triangles": 15052,
+      "vertices": 29960,
+      "colorAttributesOnMeshes": 4,
+      "degenerateTriangles": 0,
+      "boundsLocalBlenderM": [
+        [
+          -276.3158,
+          -534.3268,
+          -0.15
+        ],
+        [
+          -155.2825,
+          -427.2024,
+          18.608
+        ]
+      ],
+      "maxBoundingErrorM": 3.46e-05,
+      "lettering": [
+        {
+          "name": "Image_0",
+          "size": [
+            2048,
+            160
+          ],
+          "packed": true
+        }
+      ],
+      "passed": true
+    },
+    "optics": {
+      "file": "optics.glb",
+      "objects": 4,
+      "triangles": 24888,
+      "vertices": 49560,
+      "colorAttributesOnMeshes": 4,
+      "degenerateTriangles": 0,
+      "boundsLocalBlenderM": [
+        [
+          -417.3046,
+          180.1961,
+          -0.109
+        ],
+        [
+          -294.0387,
+          244.192,
+          24.699
+        ]
+      ],
+      "maxBoundingErrorM": 3.65e-05,
+      "lettering": [
+        {
+          "name": "Image_0",
+          "size": [
+            2048,
+            320
+          ],
+          "packed": true
+        }
+      ],
+      "passed": true
+    },
+    "southgate": {
+      "file": "southgate.glb",
+      "objects": 5,
+      "triangles": 12014,
+      "vertices": 25112,
+      "colorAttributesOnMeshes": 5,
+      "degenerateTriangles": 0,
+      "boundsLocalBlenderM": [
+        [
+          -28.1881,
+          -694.2485,
+          -0.17
+        ],
+        [
+          77.27,
+          -641.9233,
+          8.355
+        ]
+      ],
+      "maxBoundingErrorM": 4.15e-05,
+      "lettering": [
+        {
+          "name": "Image_0",
+          "size": [
+            2048,
+            480
+          ],
+          "packed": true
+        }
+      ],
+      "passed": true
+    },
+    "westgate": {
+      "file": "westgate.glb",
+      "objects": 5,
+      "triangles": 36752,
+      "vertices": 69656,
+      "colorAttributesOnMeshes": 5,
+      "degenerateTriangles": 0,
+      "boundsLocalBlenderM": [
+        [
+          -468.9161,
+          -360.4377,
+          -0.095
+        ],
+        [
+          -390.0827,
+          -301.3509,
+          11.3453
+        ]
+      ],
+      "maxBoundingErrorM": 4.74e-05,
+      "lettering": [
+        {
+          "name": "Image_0",
+          "size": [
+            2048,
+            480
+          ],
+          "packed": true
+        }
+      ],
+      "passed": true
+    },
+    "union": {
+      "file": "union.glb",
+      "objects": 4,
+      "triangles": 20948,
+      "vertices": 40756,
+      "colorAttributesOnMeshes": 4,
+      "degenerateTriangles": 0,
+      "boundsLocalBlenderM": [
+        [
+          -56.757,
+          206.8283,
+          -0.4062
+        ],
+        [
+          90.1006,
+          310.2143,
+          14.2269
+        ]
+      ],
+      "maxBoundingErrorM": 6.14e-05,
+      "lettering": [
+        {
+          "name": "Image_0",
+          "size": [
+            2048,
+            160
+          ],
+          "packed": true
+        }
+      ],
+      "passed": true
+    },
+    "xiayu": {
+      "file": "xiayu.glb",
+      "objects": 5,
+      "triangles": 16909,
+      "vertices": 33061,
+      "colorAttributesOnMeshes": 5,
+      "degenerateTriangles": 0,
+      "boundsLocalBlenderM": [
+        [
+          80.8551,
+          134.427,
+          -0.115
+        ],
+        [
+          168.6918,
+          187.7486,
+          15.434
+        ]
+      ],
+      "maxBoundingErrorM": 2.86e-05,
+      "lettering": [
+        {
+          "name": "Image_0",
+          "size": [
+            2048,
+            160
+          ],
+          "packed": true
+        }
+      ],
+      "passed": true
+    }
+  }
+}

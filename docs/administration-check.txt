@@ -1,0 +1,16 @@
+Clearances in metres {
+  laneToBuilding: 3.178,
+  laneToBays: 0.692,
+  laneToCars: 1.104,
+  walkToBody: 6.768,
+  walkToCars: 4.104
+}
+{
+  spaces: 90,
+  parked: 34,
+  accessible: 2,
+  reachableEmptySpaces: 56,
+  approaches: 2
+}
+Node geometry { lod: 0, batches: 3, triangles: 17850, heightM: 47.2 }
+Node geometry { lod: 1, batches: 4, triangles: 86010, heightM: 47.2 }

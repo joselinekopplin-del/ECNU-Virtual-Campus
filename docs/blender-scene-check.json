@@ -1,0 +1,73 @@
+{
+  "blender": "5.2.3 LTS",
+  "file": "ECNU-Minhang.glb",
+  "bytes": 160918688,
+  "modelGroupsChecked": 85,
+  "missingGroups": [],
+  "objectCount": 15610,
+  "meshObjects": 15481,
+  "uniqueMeshes": 223,
+  "images": 33,
+  "materials": 132,
+  "nonfiniteBounds": [],
+  "anchorComparison": {
+    "westgate": [
+      "光华门 · westgate",
+      [
+        -456.0,
+        -334.0,
+        0.0
+      ]
+    ],
+    "w535583343": [
+      "光学大楼 · w535583343",
+      [
+        -351.58,
+        209.41,
+        0.0
+      ]
+    ],
+    "southgate": [
+      "南门 · southgate",
+      [
+        19.0,
+        -659.0,
+        0.0
+      ]
+    ],
+    "w544282891": [
+      "图书馆 · w544282891",
+      [
+        -178.76,
+        -226.26,
+        0.0
+      ]
+    ],
+    "w288190697": [
+      "物理楼 · w288190697",
+      [
+        -209.34,
+        -479.35,
+        0.0
+      ]
+    ],
+    "w288190693": [
+      "第一教学楼 · w288190693",
+      [
+        55.03,
+        -99.43,
+        0.0
+      ]
+    ],
+    "w288190701": [
+      "行政办公楼 · w288190701",
+      [
+        130.0,
+        -524.8,
+        0.0
+      ]
+    ]
+  },
+  "sceneAxes": "X east, Y north, Z up (Blender)",
+  "elapsedSeconds": 13.829
+}

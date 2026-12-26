@@ -1,0 +1,15 @@
+{
+  "bytes": 160918688,
+  "buildingGroups": 85,
+  "stadiumGroups": 2,
+  "baseTriangles": 2244956,
+  "plants": 9404,
+  "originWgs84": [
+    121.44953,
+    31.03291
+  ],
+  "axes": "X east, Y up, Z south",
+  "units": "metre",
+  "attribution": "© OpenStreetMap contributors · ODbL 1.0 · https://www.openstreetmap.org/copyright",
+  "staticRepresentation": true
+}

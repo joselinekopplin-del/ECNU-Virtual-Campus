@@ -1,0 +1,22 @@
+{
+  "sites": 123,
+  "reachable": 120,
+  "buildings": 87,
+  "pictures": 11,
+  "externalLinks": 34,
+  "shots": 30,
+  "models": 59,
+  "siteBatches": 19,
+  "sectorCount": 20,
+  "wholeCampus": {
+    "meshes": 223,
+    "images": 33,
+    "bytes": 160918688,
+    "nodes": 344
+  },
+  "standalone": 7,
+  "distFiles": 92,
+  "distSize": 45102507,
+  "verified": true,
+  "webAssetsVerified": true
+}

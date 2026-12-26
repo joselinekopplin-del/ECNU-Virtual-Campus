@@ -1,0 +1,50 @@
+{
+  "records": 9,
+  "walls": 30,
+  "edges": 3429,
+  "nearestEdge": 2.962945318224694,
+  "detail": [
+    {
+      "lod": 0,
+      "triangles": 58492,
+      "batches": 7,
+      "passages": [
+        {
+          "id": "w541887456",
+          "samples": 1120,
+          "minHeight": 4.541000127792358,
+          "largestDifference": 0.011942867504326493,
+          "maxGrade": 0.19237496651031405
+        },
+        {
+          "id": "w131648496",
+          "samples": 1120,
+          "minHeight": 4.541000127792358,
+          "largestDifference": 0.01883257020217277,
+          "maxGrade": 0.211988149725465
+        }
+      ]
+    },
+    {
+      "lod": 1,
+      "triangles": 139780,
+      "batches": 10,
+      "passages": [
+        {
+          "id": "w541887456",
+          "samples": 1120,
+          "minHeight": 4.541000127792358,
+          "largestDifference": 0.018000116348266815,
+          "maxGrade": 0.19237496651031405
+        },
+        {
+          "id": "w131648496",
+          "samples": 1120,
+          "minHeight": 4.541000127792358,
+          "largestDifference": 0.018000116348266815,
+          "maxGrade": 0.211988149725465
+        }
+      ]
+    }
+  ]
+}

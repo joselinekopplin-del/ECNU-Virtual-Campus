@@ -1,0 +1,9 @@
+* -text
+*.cmd text eol=crlf
+*.glb binary
+*.ktx2 binary
+*.wasm binary
+*.jpg binary
+*.png binary
+*.webp binary
+*.gz binary

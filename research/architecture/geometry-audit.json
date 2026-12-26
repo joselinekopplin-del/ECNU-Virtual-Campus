@@ -1,0 +1,145 @@
+{
+  "description": "Geometry checks for both reference levels. Node has no canvas. Label triangles counted separately from the renderer-specific GLB.",
+  "records": {
+    "library": {
+      "far": {
+        "triangles": 8251,
+        "meshBatches": 4,
+        "signTriangles": 8,
+        "degenerate": 0,
+        "duplicates": 0,
+        "reversed": 0,
+        "probeCount": 2
+      },
+      "near": {
+        "triangles": 32935,
+        "meshBatches": 4,
+        "signTriangles": 16,
+        "degenerate": 0,
+        "duplicates": 0,
+        "reversed": 0,
+        "probeCount": 2
+      }
+    },
+    "physics": {
+      "far": {
+        "triangles": 2392,
+        "meshBatches": 4,
+        "signTriangles": 2,
+        "degenerate": 0,
+        "duplicates": 0,
+        "reversed": 0,
+        "probeCount": 2
+      },
+      "near": {
+        "triangles": 15052,
+        "meshBatches": 4,
+        "signTriangles": 4,
+        "degenerate": 0,
+        "duplicates": 0,
+        "reversed": 0,
+        "probeCount": 2
+      }
+    },
+    "optics": {
+      "far": {
+        "triangles": 5016,
+        "meshBatches": 4,
+        "signTriangles": 4,
+        "degenerate": 0,
+        "duplicates": 0,
+        "reversed": 0,
+        "probeCount": 2
+      },
+      "near": {
+        "triangles": 24888,
+        "meshBatches": 4,
+        "signTriangles": 4,
+        "degenerate": 0,
+        "duplicates": 0,
+        "reversed": 0,
+        "probeCount": 2
+      }
+    },
+    "southgate": {
+      "far": {
+        "triangles": 3066,
+        "meshBatches": 5,
+        "signTriangles": 6,
+        "degenerate": 0,
+        "duplicates": 0,
+        "reversed": 0,
+        "probeCount": 4
+      },
+      "near": {
+        "triangles": 12014,
+        "meshBatches": 5,
+        "signTriangles": 8,
+        "degenerate": 0,
+        "duplicates": 0,
+        "reversed": 0,
+        "probeCount": 4
+      }
+    },
+    "westgate": {
+      "far": {
+        "triangles": 7074,
+        "meshBatches": 4,
+        "signTriangles": 6,
+        "degenerate": 0,
+        "duplicates": 0,
+        "reversed": 0,
+        "probeCount": 6
+      },
+      "near": {
+        "triangles": 36752,
+        "meshBatches": 5,
+        "signTriangles": 12,
+        "degenerate": 0,
+        "duplicates": 0,
+        "reversed": 0,
+        "probeCount": 6
+      }
+    },
+    "union": {
+      "far": {
+        "triangles": 4806,
+        "meshBatches": 4,
+        "signTriangles": 2,
+        "degenerate": 0,
+        "duplicates": 0,
+        "reversed": 0,
+        "probeCount": 3
+      },
+      "near": {
+        "triangles": 20948,
+        "meshBatches": 4,
+        "signTriangles": 2,
+        "degenerate": 0,
+        "duplicates": 0,
+        "reversed": 0,
+        "probeCount": 3
+      }
+    },
+    "xiayu": {
+      "far": {
+        "triangles": 3737,
+        "meshBatches": 5,
+        "signTriangles": 2,
+        "degenerate": 0,
+        "duplicates": 0,
+        "reversed": 0,
+        "probeCount": 3
+      },
+      "near": {
+        "triangles": 16909,
+        "meshBatches": 5,
+        "signTriangles": 2,
+        "degenerate": 0,
+        "duplicates": 0,
+        "reversed": 0,
+        "probeCount": 3
+      }
+    }
+  }
+}
