@@ -1,0 +1,465 @@
+{
+  "version": "159.0.4402.78",
+  "gl": {
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vendor": "Google Inc. (NVIDIA)",
+    "maxTexture": 16384,
+    "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+  },
+  "width": 1920,
+  "height": 1080,
+  "frames": [
+    {
+      "src": "01-overview.jpg",
+      "title": "闵行校区全景",
+      "hour": 15.5,
+      "season": "春季",
+      "weather": "晴天",
+      "mode": "orbit",
+      "eye": [
+        -417.93,
+        433.92,
+        667.81
+      ],
+      "quality": 2,
+      "nearModels": 0
+    },
+    {
+      "src": "02-library.jpg",
+      "title": "图书馆主楼、裙楼与实拍信息卡",
+      "hour": 15.5,
+      "season": "春季",
+      "weather": "晴天",
+      "mode": "orbit",
+      "eye": [
+        -66.6,
+        49,
+        314.71
+      ],
+      "quality": 2,
+      "nearModels": 22
+    },
+    {
+      "src": "03-route.jpg",
+      "title": "从南门到图书馆的步行导航",
+      "hour": 15.5,
+      "season": "春季",
+      "weather": "晴天",
+      "mode": "orbit",
+      "eye": [
+        -82.81,
+        745.9,
+        769.6
+      ],
+      "quality": 2,
+      "nearModels": 0
+    },
+    {
+      "src": "04-walking.jpg",
+      "title": "第一人称沿杏林路步行",
+      "hour": 15.5,
+      "season": "春季",
+      "weather": "晴天",
+      "mode": "walk",
+      "eye": [
+        -9.46,
+        1.77,
+        651.23
+      ],
+      "quality": 2,
+      "nearModels": 12
+    },
+    {
+      "src": "05-south.jpg",
+      "title": "东川路南门",
+      "hour": 15.5,
+      "season": "春季",
+      "weather": "晴天",
+      "mode": "orbit",
+      "eye": [
+        27.74,
+        3.15,
+        682.44
+      ],
+      "quality": 2,
+      "nearModels": 12
+    },
+    {
+      "src": "06-west.jpg",
+      "title": "西门内侧的光华门",
+      "hour": 15.5,
+      "season": "春季",
+      "weather": "晴天",
+      "mode": "orbit",
+      "eye": [
+        -416.25,
+        3.6,
+        323.19
+      ],
+      "quality": 2,
+      "nearModels": 16
+    },
+    {
+      "src": "07-teaching.jpg",
+      "title": "第一教学楼与围合庭院",
+      "hour": 15.5,
+      "season": "春季",
+      "weather": "晴天",
+      "mode": "orbit",
+      "eye": [
+        -46.4,
+        59,
+        47.74
+      ],
+      "quality": 2,
+      "nearModels": 18
+    },
+    {
+      "src": "08-lecture.jpg",
+      "title": "第二教学楼入口",
+      "hour": 15.5,
+      "season": "春季",
+      "weather": "晴天",
+      "mode": "orbit",
+      "eye": [
+        9.08,
+        1.86,
+        54.38
+      ],
+      "quality": 2,
+      "nearModels": 18
+    },
+    {
+      "src": "09-physics.jpg",
+      "title": "物理楼南侧入口",
+      "hour": 15.5,
+      "season": "春季",
+      "weather": "晴天",
+      "mode": "orbit",
+      "eye": [
+        -192.77,
+        2.6,
+        520.22
+      ],
+      "quality": 2,
+      "nearModels": 18
+    },
+    {
+      "src": "10-optics.jpg",
+      "title": "光学大楼与科研区",
+      "hour": 15.5,
+      "season": "春季",
+      "weather": "晴天",
+      "mode": "orbit",
+      "eye": [
+        -489,
+        31,
+        -202
+      ],
+      "quality": 2,
+      "nearModels": 10
+    },
+    {
+      "src": "11-dormitories.jpg",
+      "title": "河东本科生公寓",
+      "hour": 15.5,
+      "season": "春季",
+      "weather": "晴天",
+      "mode": "orbit",
+      "eye": [
+        -46.34,
+        50.46,
+        -396.26
+      ],
+      "quality": 2,
+      "nearModels": 15
+    },
+    {
+      "src": "12-waterfront.jpg",
+      "title": "樱花步道与亲水平台",
+      "hour": 15.5,
+      "season": "春季",
+      "weather": "晴天",
+      "mode": "orbit",
+      "eye": [
+        -17.33,
+        7.8,
+        -217.54
+      ],
+      "quality": 2,
+      "nearModels": 16
+    },
+    {
+      "src": "13-activity.jpg",
+      "title": "大学生活动中心屋顶花园",
+      "hour": 15.5,
+      "season": "春季",
+      "weather": "晴天",
+      "mode": "orbit",
+      "eye": [
+        -60,
+        49,
+        -164
+      ],
+      "quality": 2,
+      "nearModels": 14
+    },
+    {
+      "src": "14-xiayu.jpg",
+      "title": "夏雨厅与圆形花坛",
+      "hour": 15.5,
+      "season": "春季",
+      "weather": "晴天",
+      "mode": "orbit",
+      "eye": [
+        37,
+        28,
+        -99
+      ],
+      "quality": 2,
+      "nearModels": 15
+    },
+    {
+      "src": "15-bridge.jpg",
+      "title": "尚义桥与紫竹源",
+      "hour": 15.5,
+      "season": "春季",
+      "weather": "晴天",
+      "mode": "orbit",
+      "eye": [
+        -191.75,
+        3.76,
+        618.47
+      ],
+      "quality": 2,
+      "nearModels": 15
+    },
+    {
+      "src": "16-stadium.jpg",
+      "title": "东操场和体育馆",
+      "hour": 15.5,
+      "season": "春季",
+      "weather": "晴天",
+      "mode": "orbit",
+      "eye": [
+        330.45,
+        112,
+        -190.73
+      ],
+      "quality": 2,
+      "nearModels": 8
+    },
+    {
+      "src": "17-office.jpg",
+      "title": "行政办公楼与楼前环路",
+      "hour": 15.5,
+      "season": "春季",
+      "weather": "晴天",
+      "mode": "orbit",
+      "eye": [
+        57,
+        43,
+        598
+      ],
+      "quality": 2,
+      "nearModels": 15
+    },
+    {
+      "src": "18-humanities.jpg",
+      "title": "人文楼圆厅和内院",
+      "hour": 15.5,
+      "season": "春季",
+      "weather": "晴天",
+      "mode": "orbit",
+      "eye": [
+        -55,
+        48,
+        282
+      ],
+      "quality": 2,
+      "nearModels": 19
+    },
+    {
+      "src": "19-chemistry.jpg",
+      "title": "绿色化学材料大楼",
+      "hour": 15.5,
+      "season": "春季",
+      "weather": "晴天",
+      "mode": "orbit",
+      "eye": [
+        34.56,
+        75,
+        730.51
+      ],
+      "quality": 2,
+      "nearModels": 12
+    },
+    {
+      "src": "20-rail.jpg",
+      "title": "学林路下穿通道",
+      "hour": 15.5,
+      "season": "春季",
+      "weather": "晴天",
+      "mode": "orbit",
+      "eye": [
+        -406.32,
+        2.4,
+        -399.31
+      ],
+      "quality": 2,
+      "nearModels": 13
+    },
+    {
+      "src": "21-autumn.jpg",
+      "title": "秋季黄昏的图书馆",
+      "hour": 17.5,
+      "season": "秋季",
+      "weather": "晴天",
+      "mode": "orbit",
+      "eye": [
+        -66.6,
+        49,
+        314.71
+      ],
+      "quality": 2,
+      "nearModels": 19
+    },
+    {
+      "src": "22-night.jpg",
+      "title": "夜间运动场",
+      "hour": 20.5,
+      "season": "夏季",
+      "weather": "晴天",
+      "mode": "orbit",
+      "eye": [
+        330.45,
+        112,
+        -190.73
+      ],
+      "quality": 2,
+      "nearModels": 10
+    },
+    {
+      "src": "23-lit-gate.jpg",
+      "title": "夜间的光华门",
+      "hour": 20.5,
+      "season": "夏季",
+      "weather": "晴天",
+      "mode": "orbit",
+      "eye": [
+        -437.81,
+        13,
+        345.28
+      ],
+      "quality": 2,
+      "nearModels": 15
+    },
+    {
+      "src": "24-rain.jpg",
+      "title": "小雨中的滨水步道",
+      "hour": 15.5,
+      "season": "春季",
+      "weather": "小雨",
+      "mode": "orbit",
+      "eye": [
+        -17.33,
+        7.8,
+        -217.54
+      ],
+      "quality": 2,
+      "nearModels": 15
+    },
+    {
+      "src": "25-winter.jpg",
+      "title": "冬季的第三教学楼",
+      "hour": 10,
+      "season": "冬季",
+      "weather": "多云",
+      "mode": "orbit",
+      "eye": [
+        -351.13,
+        45,
+        339.18
+      ],
+      "quality": 2,
+      "nearModels": 17
+    },
+    {
+      "src": "26-plan.jpg",
+      "title": "全校垂直俯瞰",
+      "hour": 11,
+      "season": "夏季",
+      "weather": "晴天",
+      "mode": "orbit",
+      "eye": [
+        0,
+        2131.78,
+        33.68
+      ],
+      "quality": 2,
+      "nearModels": 0
+    },
+    {
+      "src": "27-flight.jpg",
+      "title": "飞行模式俯视教学区",
+      "hour": 11,
+      "season": "夏季",
+      "weather": "晴天",
+      "mode": "fly",
+      "eye": [
+        36,
+        118,
+        339
+      ],
+      "quality": 2,
+      "nearModels": 16
+    },
+    {
+      "src": "28-guide.jpg",
+      "title": "实时导览与暂停控制",
+      "hour": 11,
+      "season": "夏季",
+      "weather": "晴天",
+      "mode": "tour",
+      "eye": [
+        -15.25,
+        6.29,
+        430.82
+      ],
+      "quality": 2,
+      "nearModels": 18
+    },
+    {
+      "src": "29-settings.jpg",
+      "title": "深色界面与四档画质",
+      "hour": 11,
+      "season": "夏季",
+      "weather": "晴天",
+      "mode": "orbit",
+      "eye": [
+        -417.93,
+        433.92,
+        667.81
+      ],
+      "quality": 2,
+      "nearModels": 0
+    },
+    {
+      "src": "30-environment.jpg",
+      "title": "时间、季节与天气控制",
+      "hour": 11,
+      "season": "夏季",
+      "weather": "晴天",
+      "mode": "orbit",
+      "eye": [
+        -417.93,
+        433.92,
+        667.81
+      ],
+      "quality": 2,
+      "nearModels": 0
+    }
+  ],
+  "errors": [],
+  "warnings": []
+}
